@@ -10,6 +10,7 @@ script never invents or relabels examples:
 * corpus        = every document of the selected examples, one .txt file per unique
                   document (named by content hash, so duplicates collapse)
 * relevant docs = documents whose sentence keys appear in all_relevant_sentence_keys
+* documents     = every document the response was generated from (for --context documents)
 
 The per-sentence fully_supported flag is not used as the label: in the configs
 annotated by gpt-4-turbo it is null, while unsupported_response_sentence_keys is
@@ -85,6 +86,7 @@ def convert(example: dict) -> tuple[dict | None, str | None]:
     return {
         "question": example["question"],
         "relevant_sources": [doc_name(documents[i]) for i in sorted(relevant)],
+        "documents": [doc_name(d) for d in documents],
         "claims": [
             {"text": text, "hallucinated": key in unsupported}
             for key, text in sentences

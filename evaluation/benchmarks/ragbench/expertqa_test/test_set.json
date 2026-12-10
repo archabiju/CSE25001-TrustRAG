@@ -5,6 +5,11 @@
       "672d814a0b888c46.txt",
       "4ae997322993b097.txt"
     ],
+    "documents": [
+      "c7e3ba83ac39a117.txt",
+      "672d814a0b888c46.txt",
+      "4ae997322993b097.txt"
+    ],
     "claims": [
       {
         "text": "The exact benefits of using myocardial perfusion imaging prior to an angiogram aren't directly stated in the given context.",
@@ -32,6 +37,10 @@
   {
     "question": "It is known that climate change is source of inequality. Could the solutions to combat climate change be also a source of inequality? If so how?",
     "relevant_sources": [
+      "e9faa8a3fa9b5c42.txt",
+      "e9ec7acf008cd67e.txt"
+    ],
+    "documents": [
       "e9faa8a3fa9b5c42.txt",
       "e9ec7acf008cd67e.txt"
     ],
@@ -69,6 +78,11 @@
       "510920f0bcefc3b4.txt",
       "2302d615ffa6e8a7.txt"
     ],
+    "documents": [
+      "510920f0bcefc3b4.txt",
+      "2302d615ffa6e8a7.txt",
+      "bac9b7e995269228.txt"
+    ],
     "claims": [
       {
         "text": "The clinical use of catecholamine measurement is for diagnosing and monitoring patients with pheochromocytomas, paragangliomas, or other catecholamine-secreting tumors, assessing the severity of heart failure, and in the evaluation of hypertensive patients with possible autonomic dysfunction   .",
@@ -89,6 +103,10 @@
     "question": "If we'd have more supplies in and out the classromm, could we reach earlier the real meaning of education?",
     "relevant_sources": [
       "980bae351eea8891.txt"
+    ],
+    "documents": [
+      "980bae351eea8891.txt",
+      "86bb9afd1ad4353a.txt"
     ],
     "claims": [
       {
@@ -115,6 +133,10 @@
     "relevant_sources": [
       "683eda42cd911e1f.txt"
     ],
+    "documents": [
+      "683eda42cd911e1f.txt",
+      "ca0dee583e4c24d0.txt"
+    ],
     "claims": [
       {
         "text": "The first-line tests for the management of sarcoidosis would typically include a chest X-ray to identify any lung abnormalities, a complete blood count (CBC) to assess for any signs of inflammation or anemia, serum calcium levels to check for hypercalcemia, liver function tests to evaluate potential liver involvement, and angiotensin-converting enzyme (ACE) levels to help support the diagnosis.",
@@ -130,6 +152,13 @@
   {
     "question": "SUMMARIZE THE HISTORY OF POP ART IN AMERICAN DESIGN",
     "relevant_sources": [
+      "bbdfe835c6d7a071.txt",
+      "199c646cde8a4be5.txt",
+      "3d9b5c54504ef6c2.txt",
+      "408eb71be7fde43f.txt",
+      "6d4c881946c135b8.txt"
+    ],
+    "documents": [
       "bbdfe835c6d7a071.txt",
       "199c646cde8a4be5.txt",
       "3d9b5c54504ef6c2.txt",
@@ -190,6 +219,12 @@
       "3e93a48fa2f37508.txt",
       "d8e35de41ce21dc3.txt"
     ],
+    "documents": [
+      "3e93a48fa2f37508.txt",
+      "30f2a55f133962d1.txt",
+      "b0db2a5f30724e62.txt",
+      "d8e35de41ce21dc3.txt"
+    ],
     "claims": [
       {
         "text": "Direct contact with imidazolium-based ionic liquids can pose a potential risk to human health, especially in the context of occupational exposure.",
@@ -217,6 +252,13 @@
       "a6353d97c9c94069.txt",
       "fd3eac0daa767551.txt",
       "a8f7c6916f7afdfc.txt"
+    ],
+    "documents": [
+      "b4ae7e8e5fcf8833.txt",
+      "a6353d97c9c94069.txt",
+      "fd3eac0daa767551.txt",
+      "a8f7c6916f7afdfc.txt",
+      "c40c5cb5068552bb.txt"
     ],
     "claims": [
       {
@@ -252,6 +294,11 @@
       "9f890cef8a09d84c.txt",
       "130b6e3f484fa4d3.txt"
     ],
+    "documents": [
+      "9f890cef8a09d84c.txt",
+      "130b6e3f484fa4d3.txt",
+      "86a3f23c9503df4a.txt"
+    ],
     "claims": [
       {
         "text": "According to the web search results, there is **no word** in Mandarin Chinese that is the **exact equivalent** to the word \"no\" in English.",
@@ -274,6 +321,10 @@
       "19734bd6ec26664d.txt",
       "112d737ecacfa2b2.txt"
     ],
+    "documents": [
+      "19734bd6ec26664d.txt",
+      "112d737ecacfa2b2.txt"
+    ],
     "claims": [
       {
         "text": "A diabetic person should exercise caution when taking medical products containing sucrose, as it may affect their blood glucose levels .",
@@ -290,6 +341,12 @@
     "question": "What is GIS?",
     "relevant_sources": [
       "d154f7ad650a298f.txt",
+      "0f29686c13fe7365.txt",
+      "5eb79564cdd66f3b.txt"
+    ],
+    "documents": [
+      "d154f7ad650a298f.txt",
+      "bc29ce5176bfd9d6.txt",
       "0f29686c13fe7365.txt",
       "5eb79564cdd66f3b.txt"
     ],
@@ -319,6 +376,11 @@
       "62d4910c3e204181.txt",
       "7893fd784e5a95e7.txt"
     ],
+    "documents": [
+      "62d4910c3e204181.txt",
+      "7893fd784e5a95e7.txt",
+      "bdf220061f6281b6.txt"
+    ],
     "claims": [
       {
         "text": "A venture capitalist (VC) may choose to invest in a startup within the healthcare industry with no revenue but a highly coveted patent because of the perceived value and potential return on investment from the innovative technology or solution protected by that patent  .",
@@ -341,6 +403,11 @@
       "d2cfb00d24ed87b2.txt",
       "973f03e63a4c248f.txt"
     ],
+    "documents": [
+      "d2cfb00d24ed87b2.txt",
+      "973f03e63a4c248f.txt",
+      "79ba524d9d335d5f.txt"
+    ],
     "claims": [
       {
         "text": "Physiological genu valgum, also known as physiological knock-knees, is considered normal in children .",
@@ -360,6 +427,11 @@
   {
     "question": "In the field relying on brain psychology, how do they know when the hypothesis is going to give a good result?",
     "relevant_sources": [
+      "2cc7a8532a95c122.txt",
+      "737c21d5e5bfa4f2.txt",
+      "98cc730bedbfcb92.txt"
+    ],
+    "documents": [
       "2cc7a8532a95c122.txt",
       "737c21d5e5bfa4f2.txt",
       "98cc730bedbfcb92.txt"
@@ -395,6 +467,11 @@
   {
     "question": "What are effective ways to cater for students of different abilities in a class?",
     "relevant_sources": [
+      "a5359a5fdfbe5bfb.txt",
+      "235cfb55437c1251.txt"
+    ],
+    "documents": [
+      "daa23ced6aecdb6d.txt",
       "a5359a5fdfbe5bfb.txt",
       "235cfb55437c1251.txt"
     ],
@@ -462,6 +539,23 @@
     "question": "What are the benefits of processing samples and their positive and negative reagent controls in locked batches vs allowing for prioritisation based on sample priority and received date.  Does separation provide more points of comparison for investigations?",
     "relevant_sources": [
       "ca5d7d2bbd148813.txt"
+    ],
+    "documents": [
+      "79bcf96d2b3f738f.txt",
+      "cc122133fd485acf.txt",
+      "c94a6513fc0446fa.txt",
+      "5a124859575dddb0.txt",
+      "b690cac2b55b45a9.txt",
+      "497994ddf313a561.txt",
+      "f213b6ecaf55c405.txt",
+      "3be29f1a29572d38.txt",
+      "095984ab3fb037af.txt",
+      "270c2fd983acf10a.txt",
+      "4617e13e8a430ba5.txt",
+      "ca5d7d2bbd148813.txt",
+      "a0774bffec407d4b.txt",
+      "c1440458a39fd396.txt",
+      "2021bebb60f7240c.txt"
     ],
     "claims": [
       {
@@ -540,6 +634,13 @@
     "relevant_sources": [
       "aadd9bd21a7ef814.txt"
     ],
+    "documents": [
+      "5074c8674ba9653f.txt",
+      "0f34339b9399dc7a.txt",
+      "894ff9b96178d367.txt",
+      "10f357c1c37e45db.txt",
+      "aadd9bd21a7ef814.txt"
+    ],
     "claims": [
       {
         "text": "To synthesize a fully deuterated version of pyridine, you can use a method called the H/D exchange reaction with D₂O (deuterium oxide) as the deuterating agent.",
@@ -567,6 +668,9 @@
   {
     "question": "Malware was discovered on our company system and you are tasked to triage and remove the malware? Would you immediately remove the malware and/or which framework would you follow to respond the incident?",
     "relevant_sources": [
+      "f4b0f4dc69248b80.txt"
+    ],
+    "documents": [
       "f4b0f4dc69248b80.txt"
     ],
     "claims": [
@@ -628,6 +732,11 @@
       "a67da011588231a3.txt",
       "4371cac209d30953.txt"
     ],
+    "documents": [
+      "822ec6a7cdf96a9d.txt",
+      "a67da011588231a3.txt",
+      "4371cac209d30953.txt"
+    ],
     "claims": [
       {
         "text": "Cartesian dualism is a philosophical concept introduced by Rene Descartes, which posits that the immaterial mind and the material body are two ontologically distinct substances that causally interact with each other  .",
@@ -656,6 +765,10 @@
     "question": "What are targets for SEN pupils?",
     "relevant_sources": [
       "9668a2fde0521455.txt"
+    ],
+    "documents": [
+      "9668a2fde0521455.txt",
+      "9d83309dfb8c3bf8.txt"
     ],
     "claims": [
       {
@@ -688,6 +801,11 @@
   {
     "question": "A patient has presented with low mood, insomnia and anhedonia. Upon assessment they disclose other periods of heightened mood, impulsivity and reduced inhibitions.What are the possible diagnoses? ",
     "relevant_sources": [
+      "9977144249910a5b.txt",
+      "70fa0f47e2071e25.txt",
+      "16ef6f776530b4d4.txt"
+    ],
+    "documents": [
       "9977144249910a5b.txt",
       "70fa0f47e2071e25.txt",
       "16ef6f776530b4d4.txt"
@@ -726,6 +844,10 @@
       "b59b7cdbead9bcbb.txt",
       "c47ee814105d7a50.txt"
     ],
+    "documents": [
+      "b59b7cdbead9bcbb.txt",
+      "c47ee814105d7a50.txt"
+    ],
     "claims": [
       {
         "text": " There are different methods to separate gold from other materials, depending on the source and purity of the gold.",
@@ -761,6 +883,9 @@
   {
     "question": "The problems in the private life of one of the team members you manage are reflected in his work and affect the rest of the team. This person's performance is very high under normal conditions and carries the team far, but the problem he/she has had has seriously affected your team since 1 week. How do you approach this situation and try to solve it?",
     "relevant_sources": [
+      "d82b03f3b445215c.txt"
+    ],
+    "documents": [
       "d82b03f3b445215c.txt"
     ],
     "claims": [
@@ -817,6 +942,11 @@
       "a149ef1a3cc19cfa.txt",
       "ccf5bcc8d7dd6c43.txt"
     ],
+    "documents": [
+      "a149ef1a3cc19cfa.txt",
+      "ccf5bcc8d7dd6c43.txt",
+      "13e322f345d03306.txt"
+    ],
     "claims": [
       {
         "text": "In the event of anthrax exposure during a mission, the recommended treatment is the use of antibiotics, primarily ciprofloxacin, doxycycline, or penicillin, to neutralize the infection .",
@@ -839,6 +969,13 @@
       "7c22f37e0dc4f186.txt",
       "a054bf4f6ba3c83a.txt",
       "1a92d634b0d5beca.txt",
+      "1ff3e2a6eafa8a5f.txt"
+    ],
+    "documents": [
+      "7c22f37e0dc4f186.txt",
+      "a054bf4f6ba3c83a.txt",
+      "1a92d634b0d5beca.txt",
+      "c431e7318e4beaaf.txt",
       "1ff3e2a6eafa8a5f.txt"
     ],
     "claims": [
@@ -890,6 +1027,11 @@
     "relevant_sources": [
       "3235f8e0bf8b1523.txt"
     ],
+    "documents": [
+      "dbb78c5f4823b22d.txt",
+      "3235f8e0bf8b1523.txt",
+      "eecdb49b9e5b1b48.txt"
+    ],
     "claims": [
       {
         "text": "Yes, timber is suitable as a building material for high storeys in the United Kingdom, with certain restrictions.",
@@ -927,6 +1069,21 @@
     "relevant_sources": [
       "d5be19905b9977d0.txt",
       "c5d9a403ca919b95.txt",
+      "731fb523505e4d65.txt",
+      "4ee1b80dca894029.txt"
+    ],
+    "documents": [
+      "d5be19905b9977d0.txt",
+      "18776b2d7a126672.txt",
+      "e1928d620c51ecf5.txt",
+      "fbc89ffd8a763c09.txt",
+      "c5d9a403ca919b95.txt",
+      "057d3e1ea5acc655.txt",
+      "b2c4b7171b003545.txt",
+      "ed9e4abd052df5dd.txt",
+      "09c18fc88fef2267.txt",
+      "64e80935b842e4ee.txt",
+      "f6acb4bfdb84cd68.txt",
       "731fb523505e4d65.txt",
       "4ee1b80dca894029.txt"
     ],
@@ -1003,6 +1160,16 @@
       "16536d1d13cfc922.txt",
       "4dec1b517a91f42e.txt"
     ],
+    "documents": [
+      "707f83d4246e4b97.txt",
+      "c6f18da1411569cf.txt",
+      "44fc9bd3bbd61df6.txt",
+      "ee23addbab304df6.txt",
+      "45d18c1f55a45326.txt",
+      "16536d1d13cfc922.txt",
+      "4dec1b517a91f42e.txt",
+      "f7eb42d7337c3f90.txt"
+    ],
     "claims": [
       {
         "text": "In the case of a 269-269 tie in electoral votes in the U.S. presidential election, the process to elect (or re-elect) a president would involve the House of Representatives determining the winner, while the Senate selects the vice president .",
@@ -1044,6 +1211,9 @@
     "relevant_sources": [
       "5fc7a16661cb4944.txt"
     ],
+    "documents": [
+      "5fc7a16661cb4944.txt"
+    ],
     "claims": [
       {
         "text": "The passage 2 provides some strategies for teaching the correct pronounciation of the -ed ending in English.",
@@ -1074,6 +1244,13 @@
       "e189315c669ed35a.txt",
       "300e2fef2b72459a.txt",
       "0599062b8a998532.txt",
+      "96cd7207b33208c5.txt"
+    ],
+    "documents": [
+      "e189315c669ed35a.txt",
+      "300e2fef2b72459a.txt",
+      "0599062b8a998532.txt",
+      "ebb7363dacb3f957.txt",
       "96cd7207b33208c5.txt"
     ],
     "claims": [
@@ -1110,6 +1287,10 @@
       "acd5c827c26315a8.txt",
       "20da59804e07764c.txt"
     ],
+    "documents": [
+      "acd5c827c26315a8.txt",
+      "20da59804e07764c.txt"
+    ],
     "claims": [
       {
         "text": "One can determine the product formed after catalysis on an NMR without using standards by analyzing the changes in the NMR signals for specific nuclei, such as proton (1H) and carbon-13 (13C) .",
@@ -1133,6 +1314,9 @@
   {
     "question": "How do you develop and maintain an effective project schedule?",
     "relevant_sources": [
+      "8018b7df4f967bd2.txt"
+    ],
+    "documents": [
       "8018b7df4f967bd2.txt"
     ],
     "claims": [
@@ -1194,6 +1378,11 @@
   {
     "question": "Human remains are stowed separate from live animals as it is believed they can sense the dead body. Should this be adhered to or is there nothing more than an emotional weight put on this?",
     "relevant_sources": [],
+    "documents": [
+      "07ca56e7bd488f40.txt",
+      "4dae5414b218adb5.txt",
+      "2f8b4c33ef23b5b2.txt"
+    ],
     "claims": [
       {
         "text": "There is no scientific evidence to support the belief that live animals can sense the presence of human remains .",
@@ -1213,6 +1402,10 @@
   {
     "question": "What is the caloric value of oecophylla smaragdina brood? ",
     "relevant_sources": [],
+    "documents": [
+      "4e1e96af05451255.txt",
+      "58beafb9208f4974.txt"
+    ],
     "claims": [
       {
         "text": "The caloric value of Oecophylla smaragdina brood, a type of weaver ant, has been reported to be approximately 1448 kJ per 100 grams of dry mass .",
@@ -1228,6 +1421,12 @@
   {
     "question": "What are the best ways to measure the performance of a warehouse?",
     "relevant_sources": [
+      "8a7e89947431a7fe.txt",
+      "736dcbb719b7ef0e.txt",
+      "121b46164477586c.txt",
+      "ec50087c19b7a8ae.txt"
+    ],
+    "documents": [
       "8a7e89947431a7fe.txt",
       "736dcbb719b7ef0e.txt",
       "121b46164477586c.txt",
@@ -1267,6 +1466,11 @@
       "9c82e89a3acbdfcb.txt",
       "f325043202ad2ef6.txt"
     ],
+    "documents": [
+      "a6c50ef6bb19e8fd.txt",
+      "9c82e89a3acbdfcb.txt",
+      "f325043202ad2ef6.txt"
+    ],
     "claims": [
       {
         "text": "Several federal and state laws are applicable to counterfeit law.",
@@ -1301,6 +1505,12 @@
       "2a58d1b6c789c909.txt",
       "d19df30aa912fcf7.txt"
     ],
+    "documents": [
+      "2a58d1b6c789c909.txt",
+      "9d3b405fb9e62e60.txt",
+      "2ff3804b05d72341.txt",
+      "d19df30aa912fcf7.txt"
+    ],
     "claims": [
       {
         "text": "The best diet for general longevity is one that is primarily plant-based, with a focus on consuming a variety of fruits, vegetables, whole grains, legumes, nuts, and seeds, while limiting processed foods, sugary beverages, and red and processed meats  .",
@@ -1329,6 +1539,16 @@
       "5f21a923e3429ce3.txt",
       "645dc3387b98feb2.txt",
       "cccf5021dd30b09a.txt",
+      "27de094db0318998.txt"
+    ],
+    "documents": [
+      "40080d21895868f9.txt",
+      "adc612584bda389a.txt",
+      "5f21a923e3429ce3.txt",
+      "af71b0e1a7c3f0da.txt",
+      "645dc3387b98feb2.txt",
+      "cccf5021dd30b09a.txt",
+      "8932fb07423c3be7.txt",
       "27de094db0318998.txt"
     ],
     "claims": [
@@ -1414,6 +1634,12 @@
       "0408e1da5f107d1b.txt",
       "424140e6a77bac69.txt"
     ],
+    "documents": [
+      "cbaf6025959124db.txt",
+      "8ab32ea65d4f0e61.txt",
+      "0408e1da5f107d1b.txt",
+      "424140e6a77bac69.txt"
+    ],
     "claims": [
       {
         "text": "Work psychology uses several approaches to improve the work performance of disabled workers.",
@@ -1463,6 +1689,10 @@
     "relevant_sources": [
       "cab494d3bea45158.txt"
     ],
+    "documents": [
+      "cab494d3bea45158.txt",
+      "69e635710b29c2dd.txt"
+    ],
     "claims": [
       {
         "text": "If you didn't resin a fabric for bed sheet made from Tencel fiber, it might result in a softer, more breathable, and moisture-wicking fabric.",
@@ -1478,6 +1708,11 @@
   {
     "question": "What is your opinion on the role of competition in shaping community structure and species co-existence?",
     "relevant_sources": [
+      "a435fbd8bb4600db.txt",
+      "e1239232e4a653f5.txt",
+      "dfb5d284569af207.txt"
+    ],
+    "documents": [
       "a435fbd8bb4600db.txt",
       "e1239232e4a653f5.txt",
       "dfb5d284569af207.txt"
@@ -1506,6 +1741,18 @@
       "1ab02c365c30e2fd.txt",
       "55e2cc547f5bee3c.txt",
       "3bca53631361e760.txt"
+    ],
+    "documents": [
+      "fea94de3fc0a92ff.txt",
+      "67672f37f3eaedd4.txt",
+      "1ab02c365c30e2fd.txt",
+      "55e2cc547f5bee3c.txt",
+      "ef05b3388a8403c2.txt",
+      "0e1c091c2ba83ff1.txt",
+      "3bca53631361e760.txt",
+      "ecb013057b484a05.txt",
+      "5912884d7d8ad523.txt",
+      "3e5b075a4bf6abec.txt"
     ],
     "claims": [
       {
@@ -1559,6 +1806,12 @@
       "78e6079b45dffef8.txt",
       "5ac821d64bcd9d20.txt"
     ],
+    "documents": [
+      "adecf7f379777e98.txt",
+      "0b563377ce0a9336.txt",
+      "78e6079b45dffef8.txt",
+      "5ac821d64bcd9d20.txt"
+    ],
     "claims": [
       {
         "text": "Some ethical implications of an increased use of artificial intelligence in business include privacy and surveillance concerns, AI bias and potential discrimination, and the role of human judgment in decision-making processes  .",
@@ -1601,6 +1854,12 @@
       "f4a9d6081325609d.txt",
       "134ce9d3fdbf4f28.txt"
     ],
+    "documents": [
+      "f4a9d6081325609d.txt",
+      "f8f16d7cf3fbf33e.txt",
+      "3af5a90a00e710d0.txt",
+      "134ce9d3fdbf4f28.txt"
+    ],
     "claims": [
       {
         "text": "According to my web searches, some of the industry standards for hydrographic surveying when it comes to sidescan sonar are:",
@@ -1636,6 +1895,13 @@
   {
     "question": "What therapeutic factors are most important to clients?",
     "relevant_sources": [
+      "8aa5105abf90c4af.txt",
+      "02c5b1c39d9a1304.txt",
+      "fe65e2894783b2f1.txt"
+    ],
+    "documents": [
+      "c56b2660eb5c84c4.txt",
+      "e29101a416d81b69.txt",
       "8aa5105abf90c4af.txt",
       "02c5b1c39d9a1304.txt",
       "fe65e2894783b2f1.txt"
@@ -1679,6 +1945,10 @@
   {
     "question": "What would happen if we mined all SMS on the deep sea?",
     "relevant_sources": [
+      "fe5f94c74e084a4f.txt",
+      "5ad07c379d19030c.txt"
+    ],
+    "documents": [
       "fe5f94c74e084a4f.txt",
       "5ad07c379d19030c.txt"
     ],
@@ -1731,6 +2001,13 @@
     "relevant_sources": [
       "0ea45006c3349566.txt"
     ],
+    "documents": [
+      "56651da2ac84b72e.txt",
+      "0ea45006c3349566.txt",
+      "16c1bb9a0e9577c1.txt",
+      "ca0cf65da0d003cc.txt",
+      "43d2aea4776261b5.txt"
+    ],
     "claims": [
       {
         "text": "Yes, you are within your legal right to deny the request to delete a photo taken in the street even if it includes someone in the background.",
@@ -1758,6 +2035,14 @@
   {
     "question": "Who were the Situationists? ",
     "relevant_sources": [
+      "de8e631538edf6a9.txt",
+      "5d16accfdb63ea09.txt",
+      "721ab41e32b48f6a.txt",
+      "b182bcdf9761ae38.txt"
+    ],
+    "documents": [
+      "c76e9c043d61f656.txt",
+      "d8367e2b9d5d7e62.txt",
       "de8e631538edf6a9.txt",
       "5d16accfdb63ea09.txt",
       "721ab41e32b48f6a.txt",
@@ -1794,6 +2079,12 @@
   {
     "question": "A company's critical infrastructure is targeted by a sophisticated ransomware attack. Considering the potential impact of the ransomware attack on the company's critical infrastructure, what are the most effective strategies and countermeasures that can be implemented to prevent the further spread of the ransomware and minimize operational downtime?",
     "relevant_sources": [
+      "c6b908eae50a1f56.txt",
+      "6e38ff9c258a864e.txt",
+      "9f8db75fd8826fa6.txt"
+    ],
+    "documents": [
+      "13326170e4d779d9.txt",
       "c6b908eae50a1f56.txt",
       "6e38ff9c258a864e.txt",
       "9f8db75fd8826fa6.txt"
@@ -1853,6 +2144,9 @@
   {
     "question": "What are the advantages and disadvantages of mercerizing a fabric before desizing, before bleaching, and after bleaching?",
     "relevant_sources": [
+      "dc412cd1018e2d8f.txt"
+    ],
+    "documents": [
       "dc412cd1018e2d8f.txt"
     ],
     "claims": [
@@ -1933,6 +2227,14 @@
       "7f007fff5e00bf64.txt",
       "9c3d5ae0632be7a7.txt"
     ],
+    "documents": [
+      "7f007fff5e00bf64.txt",
+      "9746aee90a1bd6af.txt",
+      "62bc21cedf814db4.txt",
+      "9c3d5ae0632be7a7.txt",
+      "269072d66d489b6b.txt",
+      "a43cfab0d3c2e534.txt"
+    ],
     "claims": [
       {
         "text": "As an individual working in the field of Engineering and Technology, the decision between implementing a high-profit, high-risk campaign versus a low-profit, low-risk campaign depends on various factors such as the company's risk tolerance, financial stability, and the potential long-term impact of the chosen campaign.",
@@ -1966,6 +2268,11 @@
     "relevant_sources": [
       "cc03abcfb31a91e1.txt"
     ],
+    "documents": [
+      "95ba1a5c5339d24b.txt",
+      "cc03abcfb31a91e1.txt",
+      "9549e48b2339a53b.txt"
+    ],
     "claims": [
       {
         "text": "A Command and Control (C2) Plan is a formalized document that outlines the structure, processes, and procedures for managing and directing the operations of an organization, particularly during emergency situations or crisis events .",
@@ -1987,6 +2294,12 @@
     "relevant_sources": [
       "9df842ea1f21f0c2.txt",
       "4505e178955a57d0.txt"
+    ],
+    "documents": [
+      "9df842ea1f21f0c2.txt",
+      "4505e178955a57d0.txt",
+      "4178cf635c0465f2.txt",
+      "bbb5e64e58c9baeb.txt"
     ],
     "claims": [
       {
@@ -2017,6 +2330,15 @@
     "relevant_sources": [
       "286f53a3c26c1b3c.txt",
       "37a5597e5d984317.txt"
+    ],
+    "documents": [
+      "974c23e1011279c6.txt",
+      "2cfca59b108279be.txt",
+      "bcd48062d11ad4d3.txt",
+      "286f53a3c26c1b3c.txt",
+      "37a5597e5d984317.txt",
+      "f1798976863e35ac.txt",
+      "4e3bf4b619e71325.txt"
     ],
     "claims": [
       {
@@ -2061,6 +2383,11 @@
   {
     "question": "In a situation where a natural disaster has left many people homeless, what policies could be put in place to provide adequate housing and resources for those affected while also promoting long-term recovery and sustainability?",
     "relevant_sources": [
+      "e411a3a71985565c.txt",
+      "78585149475fbefb.txt"
+    ],
+    "documents": [
+      "29c6c51010bb7c5c.txt",
       "e411a3a71985565c.txt",
       "78585149475fbefb.txt"
     ],
@@ -2137,6 +2464,9 @@
     "relevant_sources": [
       "f5c2f0debb9e5795.txt"
     ],
+    "documents": [
+      "f5c2f0debb9e5795.txt"
+    ],
     "claims": [
       {
         "text": "The context provided suggests that the concomitant administration of artesunate in Lyme borreliosis patients could potentially alleviate the severity of self-reported short-term memory impairment .",
@@ -2163,6 +2493,13 @@
       "2778c673fd0619dd.txt",
       "c197c3e9f72455ef.txt",
       "52aef17fc1d0be08.txt"
+    ],
+    "documents": [
+      "2778c673fd0619dd.txt",
+      "e797008e502706cc.txt",
+      "c197c3e9f72455ef.txt",
+      "52aef17fc1d0be08.txt",
+      "b386a5d2fc461ce5.txt"
     ],
     "claims": [
       {
@@ -2214,6 +2551,12 @@
       "a8de5c21cda28b07.txt",
       "ee11aae123a86b94.txt"
     ],
+    "documents": [
+      "a8de5c21cda28b07.txt",
+      "dfe6074bdca3cd8a.txt",
+      "ee11aae123a86b94.txt",
+      "47680249f4839c13.txt"
+    ],
     "claims": [
       {
         "text": "Cavities, also known as dental caries, can be influenced by genetic factors, but they are not solely caused by genetics .",
@@ -2237,6 +2580,11 @@
   {
     "question": "Geoarchaeology seeks to solve archaeological problems. How does it do so?",
     "relevant_sources": [
+      "1a62a6062d414672.txt"
+    ],
+    "documents": [
+      "85c378f9c1ad4e52.txt",
+      "c0459f815c72e9ff.txt",
       "1a62a6062d414672.txt"
     ],
     "claims": [
@@ -2263,6 +2611,12 @@
     "question": "Two collegues get into a physical fight because of a disagreement on the project. They each want to be the first to finish their side of the site. How is this dealt with according to company policies?",
     "relevant_sources": [
       "0f29d1dc892d367c.txt",
+      "c2a5c2d04303a47d.txt"
+    ],
+    "documents": [
+      "66c1f11dd189d73c.txt",
+      "0f29d1dc892d367c.txt",
+      "2146fa6deefcdd19.txt",
       "c2a5c2d04303a47d.txt"
     ],
     "claims": [
@@ -2302,6 +2656,12 @@
     "relevant_sources": [
       "c7782655c53ef41e.txt"
     ],
+    "documents": [
+      "a27c2da1b9b24e26.txt",
+      "c7782655c53ef41e.txt",
+      "ab480565e9dbadfe.txt",
+      "4e5c008228dff5b4.txt"
+    ],
     "claims": [
       {
         "text": "Antoine Lavoisier, a prominent French chemist, made significant contributions to the field of surgery through his work on oxygen and its role in respiration .",
@@ -2331,6 +2691,15 @@
     "relevant_sources": [
       "4cf94c71f669df95.txt",
       "598b17ca02fde702.txt",
+      "66f87cbc1041e6e4.txt",
+      "249b8bf5c714f18d.txt"
+    ],
+    "documents": [
+      "4cf94c71f669df95.txt",
+      "598b17ca02fde702.txt",
+      "ff1885e5412fc8cd.txt",
+      "7c5a07a8ad753cf1.txt",
+      "78e8fd28e1d697e8.txt",
       "66f87cbc1041e6e4.txt",
       "249b8bf5c714f18d.txt"
     ],
@@ -2372,6 +2741,13 @@
       "1ce4e8db876dc31d.txt",
       "4c1fbca0640282f6.txt"
     ],
+    "documents": [
+      "14c2bef527f5ba18.txt",
+      "8f17779a35745809.txt",
+      "1ce4e8db876dc31d.txt",
+      "4c1fbca0640282f6.txt",
+      "3c4990f80cd377b6.txt"
+    ],
     "claims": [
       {
         "text": "In the field of medicine, concomitant medication refers to the simultaneous use of multiple drugs or treatments alongside a primary therapy to address additional or related health conditions .",
@@ -2403,6 +2779,12 @@
       "30cf22490a84cfe6.txt",
       "8554337b6672cad2.txt"
     ],
+    "documents": [
+      "e63b2c5fdd571532.txt",
+      "49045ac5eec709f4.txt",
+      "30cf22490a84cfe6.txt",
+      "8554337b6672cad2.txt"
+    ],
     "claims": [
       {
         "text": "An evacuation plan is a pre-determined set of procedures and guidelines designed to safely and efficiently evacuate people from a building or a specific area during emergencies such as fires, natural disasters, bomb threats, or hazardous material spills .",
@@ -2426,6 +2808,9 @@
   {
     "question": "How do I evaluate if I have the right customers?",
     "relevant_sources": [
+      "e50493b1a0cdbcfd.txt"
+    ],
+    "documents": [
       "e50493b1a0cdbcfd.txt"
     ],
     "claims": [
@@ -2487,6 +2872,11 @@
   {
     "question": "What methods of crowd control are presented in Japanese anti-utopian literature, and how does their representation differ from models presented in Western literature?",
     "relevant_sources": [],
+    "documents": [
+      "212494a6d2f60adf.txt",
+      "c75a97c7ce478386.txt",
+      "c282470fa8feab27.txt"
+    ],
     "claims": [
       {
         "text": "Based on my web searches, some methods of crowd control in Japanese anti-utopian literature are **sociopolitical planning**, **surveillance**, **indoctrination**, and **violence**  .",
@@ -2512,6 +2902,17 @@
     "relevant_sources": [
       "f674fe6d9d46012a.txt",
       "53f802e0e939858d.txt"
+    ],
+    "documents": [
+      "055319d28a134b51.txt",
+      "f674fe6d9d46012a.txt",
+      "f57976f23193f97e.txt",
+      "53f802e0e939858d.txt",
+      "6b212be7da8a6f6c.txt",
+      "f817eff594fa56e9.txt",
+      "98f970b74b0882e7.txt",
+      "f3a8bb214b121901.txt",
+      "0be920600d786aed.txt"
     ],
     "claims": [
       {
@@ -2558,6 +2959,9 @@
     "relevant_sources": [
       "2b94d2a5678e14fd.txt"
     ],
+    "documents": [
+      "2b94d2a5678e14fd.txt"
+    ],
     "claims": [
       {
         "text": " According to the web sources, one possible area of brain injury that can cause difficulty identifying a keychain visually is **agnosia**, which is a disorder of sensory perception.",
@@ -2578,6 +2982,17 @@
     "question": "Suppose I have 100 thousand images of dogs and I want to create a system that is capable of detecting dogs in a public park. How should I approach this problem?",
     "relevant_sources": [
       "9fb46356b57be01f.txt"
+    ],
+    "documents": [
+      "43a6fb8e3e0e01fa.txt",
+      "085d55fb55014938.txt",
+      "9fb46356b57be01f.txt",
+      "e09fbc6859b97da8.txt",
+      "5e89ca59cf450070.txt",
+      "e6d0751b2c3f97fb.txt",
+      "5e1c88e136d4ed59.txt",
+      "12ed8fc706448db7.txt",
+      "c11d73bb577585c4.txt"
     ],
     "claims": [
       {
@@ -2648,6 +3063,9 @@
     "relevant_sources": [
       "1592e738c116da85.txt"
     ],
+    "documents": [
+      "1592e738c116da85.txt"
+    ],
     "claims": [
       {
         "text": "To better use data to ensure value added to library services, you can follow several strategies: 1.",
@@ -2683,6 +3101,12 @@
   {
     "question": "Summarize the characteristics and the support needed for children with learning difficulties.",
     "relevant_sources": [
+      "a58453c6a6611323.txt",
+      "4a7b830364a87ee9.txt",
+      "0edf5c63e2b3cb4e.txt",
+      "4e130cae476796db.txt"
+    ],
+    "documents": [
       "a58453c6a6611323.txt",
       "4a7b830364a87ee9.txt",
       "0edf5c63e2b3cb4e.txt",
@@ -2730,6 +3154,14 @@
       "299d71ff2ca45095.txt",
       "6960de40ffbff2ec.txt"
     ],
+    "documents": [
+      "719c80856c86ce89.txt",
+      "4b46d04be17d69f9.txt",
+      "299d71ff2ca45095.txt",
+      "87e0fc1714870de4.txt",
+      "f76bc31b0c60527c.txt",
+      "6960de40ffbff2ec.txt"
+    ],
     "claims": [
       {
         "text": "To protect your organization's specific data from leaving the company, you should implement Data Loss Prevention (DLP) strategies and tools .",
@@ -2761,6 +3193,12 @@
   {
     "question": "How to treat a patient with 80% of his body with 3rd grade burnings?",
     "relevant_sources": [
+      "87de3db418eaff23.txt",
+      "206eb2e3c9ccd140.txt",
+      "f3e896c92991d202.txt",
+      "34f534db2543339f.txt"
+    ],
+    "documents": [
       "87de3db418eaff23.txt",
       "206eb2e3c9ccd140.txt",
       "f3e896c92991d202.txt",
@@ -2813,6 +3251,11 @@
       "e575c064147c0937.txt",
       "13e516ef39b6b5b1.txt"
     ],
+    "documents": [
+      "0c290e239392be60.txt",
+      "e575c064147c0937.txt",
+      "13e516ef39b6b5b1.txt"
+    ],
     "claims": [
       {
         "text": "When a patient arrives for an abdominal CT scan, you should expect them to arrive two hours before the exam.",
@@ -2850,6 +3293,10 @@
     "relevant_sources": [
       "3b94de3fdda234d2.txt"
     ],
+    "documents": [
+      "3b94de3fdda234d2.txt",
+      "47a26f1018998c36.txt"
+    ],
     "claims": [
       {
         "text": "In the South African JBCC contract, certain clauses govern the payment and completion process to ensure fair practices.",
@@ -2885,6 +3332,12 @@
       "d286a1094334c097.txt",
       "6c1143f82c6c8ede.txt"
     ],
+    "documents": [
+      "f623a7908d9147bc.txt",
+      "33e47cddd2c79748.txt",
+      "d286a1094334c097.txt",
+      "6c1143f82c6c8ede.txt"
+    ],
     "claims": [
       {
         "text": "Alcohol withdrawal syndrome (AWS) is a collection of symptoms that can occur when a person who has been consuming alcohol heavily and consistently for an extended period abruptly stops or significantly reduces alcohol consumption .",
@@ -2914,6 +3367,11 @@
     "relevant_sources": [
       "ab57d950908e15b2.txt"
     ],
+    "documents": [
+      "daa2698d304446a2.txt",
+      "fe5e5c5e9c97101a.txt",
+      "ab57d950908e15b2.txt"
+    ],
     "claims": [
       {
         "text": "A patient may be advised to undergo bypass surgery instead of stenting and medical therapy in cases where they have multiple or complex blockages in the coronary arteries, particularly if they have diabetes, left ventricular dysfunction, or left main coronary artery disease .",
@@ -2933,6 +3391,11 @@
   {
     "question": "After testing your improvement suggestion for a month, how do you prove your processes are efficient? ",
     "relevant_sources": [
+      "481b6fce9f3ab729.txt"
+    ],
+    "documents": [
+      "c57e2a881a56fe6a.txt",
+      "47479045f0c58b81.txt",
       "481b6fce9f3ab729.txt"
     ],
     "claims": [
@@ -3006,6 +3469,12 @@
       "62d45cdebb3261c5.txt",
       "839f9ba7ec1b731d.txt"
     ],
+    "documents": [
+      "2e4e511dbfab8823.txt",
+      "7b1e7a505789f0d5.txt",
+      "62d45cdebb3261c5.txt",
+      "839f9ba7ec1b731d.txt"
+    ],
     "claims": [
       {
         "text": " I'm glad you are an expert in Engineering and Technology.",
@@ -3053,6 +3522,12 @@
       "2bc547a1da0cad83.txt",
       "07be712fa9cf0fa6.txt"
     ],
+    "documents": [
+      "419029f7939a58b6.txt",
+      "2bc547a1da0cad83.txt",
+      "fe9cbf4d8c714012.txt",
+      "07be712fa9cf0fa6.txt"
+    ],
     "claims": [
       {
         "text": "The Canadian Army should train at both divisional and brigade levels to be adequately prepared for today's operating environment.",
@@ -3086,6 +3561,9 @@
     "relevant_sources": [
       "c4cfa254be714766.txt"
     ],
+    "documents": [
+      "c4cfa254be714766.txt"
+    ],
     "claims": [
       {
         "text": "The time it takes to build a shopping center from the initial concept to space leasing can range from 2 to 5 years or longer .",
@@ -3105,6 +3583,11 @@
   {
     "question": "How can spacing effect be applied in different subjects?",
     "relevant_sources": [
+      "7b8efe85e48a62ee.txt",
+      "2f0f9d53f8b1ab42.txt",
+      "dde467da7b5e2332.txt"
+    ],
+    "documents": [
       "7b8efe85e48a62ee.txt",
       "2f0f9d53f8b1ab42.txt",
       "dde467da7b5e2332.txt"
@@ -3140,6 +3623,12 @@
   {
     "question": "How is attention guided by statistical regularities presented in the enviroment?",
     "relevant_sources": [
+      "e7adf217f3d23d1b.txt",
+      "24f208cf8bae1d8d.txt",
+      "91842625b5938166.txt",
+      "9e04453aa04023b7.txt"
+    ],
+    "documents": [
       "e7adf217f3d23d1b.txt",
       "24f208cf8bae1d8d.txt",
       "91842625b5938166.txt",
@@ -3195,6 +3684,11 @@
       "b8cd7103655da33d.txt",
       "1caabd93515ecaa4.txt"
     ],
+    "documents": [
+      "b8cd7103655da33d.txt",
+      "84862454b5870e42.txt",
+      "1caabd93515ecaa4.txt"
+    ],
     "claims": [
       {
         "text": "Health supplies that require approbation include medical devices, pharmaceuticals, diagnostic tools, and personal protective equipment (PPE) .",
@@ -3216,6 +3710,9 @@
     "relevant_sources": [
       "afc132a890d64c76.txt"
     ],
+    "documents": [
+      "afc132a890d64c76.txt"
+    ],
     "claims": [
       {
         "text": "To automatically place pagination in a book, you can use desktop publishing software and word processing programs such as Adobe InDesign , Microsoft Word , and Apple Pages .",
@@ -3235,6 +3732,10 @@
   {
     "question": "Please summarise the most recent models of the size-weight illusion",
     "relevant_sources": [
+      "233010813e7f7fa1.txt",
+      "124dad412d4e8a7c.txt"
+    ],
+    "documents": [
       "233010813e7f7fa1.txt",
       "124dad412d4e8a7c.txt"
     ],
@@ -3270,6 +3771,12 @@
     "question": "How can I build a portfolio?",
     "relevant_sources": [
       "47231084ff9d04e7.txt",
+      "a380a2fa9c95f457.txt",
+      "a4b003c10915ca2d.txt"
+    ],
+    "documents": [
+      "47231084ff9d04e7.txt",
+      "b5da5f50213cf4c5.txt",
       "a380a2fa9c95f457.txt",
       "a4b003c10915ca2d.txt"
     ],
@@ -3335,6 +3842,10 @@
       "812ebc46fd6f835f.txt",
       "5150b819742d3483.txt"
     ],
+    "documents": [
+      "812ebc46fd6f835f.txt",
+      "5150b819742d3483.txt"
+    ],
     "claims": [
       {
         "text": "  One of the key maintenance issues for bridges in extreme climatic conditions is **thermal stress** caused by higher average temperatures that can lead to **buckling and cracking** of the bridge structure .",
@@ -3354,6 +3865,12 @@
   {
     "question": "What are the properties in a protein that may elicit its formation in inclusion bodies when expressed in an heterologous system?",
     "relevant_sources": [
+      "50f09c2cc5d93ecc.txt",
+      "b6c5d18017ae90f0.txt",
+      "1b382344356b58a8.txt",
+      "2d74f63b7587b28e.txt"
+    ],
+    "documents": [
       "50f09c2cc5d93ecc.txt",
       "b6c5d18017ae90f0.txt",
       "1b382344356b58a8.txt",
@@ -3392,6 +3909,9 @@
     "relevant_sources": [
       "8d8de76c51db9242.txt"
     ],
+    "documents": [
+      "8d8de76c51db9242.txt"
+    ],
     "claims": [
       {
         "text": "The first response to an epileptic seizure should be to stay calm, keep the person safe, and time the seizure .",
@@ -3423,6 +3943,12 @@
   {
     "question": "Are there another universes with living organisms?",
     "relevant_sources": [],
+    "documents": [
+      "dcced822e4f8c021.txt",
+      "4992e916dbccd8d5.txt",
+      "3b5a08556a06745e.txt",
+      "b5bf81cbaad1320b.txt"
+    ],
     "claims": [
       {
         "text": "As an expert in Physics and Astronomy, I cannot definitively confirm the existence of living organisms in other universes.",
@@ -3456,6 +3982,19 @@
       "28fc10bce8837016.txt",
       "cbe2136ac10d42ab.txt",
       "898807d78375cbcf.txt",
+      "cb7dc871fb2da37b.txt"
+    ],
+    "documents": [
+      "e25838e6debe11fd.txt",
+      "bdeec31acda6d49d.txt",
+      "d930d51646d3720d.txt",
+      "28fc10bce8837016.txt",
+      "8f312a9afbeccd19.txt",
+      "414b9e5bedd0a712.txt",
+      "5f5d1e876d8f1613.txt",
+      "cbe2136ac10d42ab.txt",
+      "898807d78375cbcf.txt",
+      "a48e6b3d631d5365.txt",
       "cb7dc871fb2da37b.txt"
     ],
     "claims": [
@@ -3529,6 +4068,14 @@
       "0c0a82f4ef86aad9.txt",
       "b0a8094435881faf.txt"
     ],
+    "documents": [
+      "4bab88a5e0561e23.txt",
+      "6a4e971afaeda210.txt",
+      "0c0a82f4ef86aad9.txt",
+      "b0a8094435881faf.txt",
+      "51897f79843395a5.txt",
+      "2ba198e25d4b03f5.txt"
+    ],
     "claims": [
       {
         "text": " I'm glad you are interested in history.",
@@ -3563,6 +4110,11 @@
       "32b7570d5bd3fe15.txt",
       "d815cf5184aba30c.txt"
     ],
+    "documents": [
+      "ce08282f688e7b3e.txt",
+      "32b7570d5bd3fe15.txt",
+      "d815cf5184aba30c.txt"
+    ],
     "claims": [
       {
         "text": "Examples of special education needs include intellectual disabilities, hearing impairments (including deafness), speech or language impairments, visual impairments (including blindness), and serious emotional disturbances.",
@@ -3578,6 +4130,9 @@
   {
     "question": "With education why is it that one system is used to grade students and not different sytems based and based on strengths and weaknesses?",
     "relevant_sources": [],
+    "documents": [
+      "fe4e3c274baea17b.txt"
+    ],
     "claims": [
       {
         "text": "A single grading system is commonly used in education to maintain consistency and uniformity in evaluating students' academic performance across different subjects and institutions .",
@@ -3628,6 +4183,15 @@
       "103ba4df0c84ff3b.txt",
       "4d25c7adacbe4d02.txt"
     ],
+    "documents": [
+      "af13e230ec000606.txt",
+      "103ba4df0c84ff3b.txt",
+      "4fed30a6c95d26f4.txt",
+      "2168a4b4b40cc559.txt",
+      "4d25c7adacbe4d02.txt",
+      "312e94ebddd330ec.txt",
+      "bc5d1850eb3fc16e.txt"
+    ],
     "claims": [
       {
         "text": "The Zeno paradox of the arrow, also known as the Arrow Paradox, is one of a set of philosophical problems proposed by the Greek philosopher Zeno of Elea to question the existence of motion .",
@@ -3671,6 +4235,13 @@
       "479fe5082ba784ca.txt",
       "396a6718324f86ff.txt"
     ],
+    "documents": [
+      "60893935eff4ece7.txt",
+      "479fe5082ba784ca.txt",
+      "bd3a62078baa893c.txt",
+      "8cea7638ddda7957.txt",
+      "396a6718324f86ff.txt"
+    ],
     "claims": [
       {
         "text": "Based on the information given, it is possible that the child is experiencing a shingles outbreak due to previous exposure to the varicella-zoster virus, which causes both chicken pox and shingles .",
@@ -3710,6 +4281,15 @@
   {
     "question": "A couple appearad to psychotherapy sessions but even though your degree is clinical psychology, you have no experience with couples or supervision support. What should you do? ",
     "relevant_sources": [],
+    "documents": [
+      "31c663f07fdff2f5.txt",
+      "8e44cfca9fd3183d.txt",
+      "72138ccc8ea87d71.txt",
+      "8a7138114e798054.txt",
+      "3b0dde58a601946e.txt",
+      "8e5e38d749e6e5b5.txt",
+      "c9f2794b7577e0de.txt"
+    ],
     "claims": [
       {
         "text": "In a situation where you have a degree in clinical psychology but lack experience with couples therapy or supervision support, it is crucial to follow ethical guidelines and prioritize the well-being of the clients.",
@@ -3757,6 +4337,24 @@
       "9d83a55129550417.txt",
       "7878399c8e06ce29.txt",
       "25035feb22ee920a.txt",
+      "143ef0502085f590.txt",
+      "fc24b4953d4e9ce2.txt",
+      "3393ca9b2b75c1cd.txt"
+    ],
+    "documents": [
+      "1f90343c0ff79be1.txt",
+      "0fa5aae3b5cc8218.txt",
+      "6109c19cf802696a.txt",
+      "9d83a55129550417.txt",
+      "9c5802c17709bb3c.txt",
+      "9046a6d0b1cbc4cd.txt",
+      "4be8e14c09828531.txt",
+      "afdba0f5fe77b5b3.txt",
+      "7878399c8e06ce29.txt",
+      "6108ae6959e48a34.txt",
+      "756e95af6a9e5815.txt",
+      "25035feb22ee920a.txt",
+      "c698a2ad7692c095.txt",
       "143ef0502085f590.txt",
       "fc24b4953d4e9ce2.txt",
       "3393ca9b2b75c1cd.txt"
@@ -3834,6 +4432,9 @@
     "relevant_sources": [
       "43a801e12d89bffe.txt"
     ],
+    "documents": [
+      "43a801e12d89bffe.txt"
+    ],
     "claims": [
       {
         "text": "Actual Oxygen Requirement is used to identify the oxygen demand for a system, particularly in biological treatment systems which require oxygen to function properly.",
@@ -3850,6 +4451,10 @@
     "question": "How does cannabis affect our desire for food?",
     "relevant_sources": [
       "4f0aca8bf96bde51.txt"
+    ],
+    "documents": [
+      "4f0aca8bf96bde51.txt",
+      "9d3b405fb9e62e60.txt"
     ],
     "claims": [
       {
@@ -3880,6 +4485,12 @@
     "relevant_sources": [
       "da7cbb75f6655fdf.txt",
       "108a5e312785f6c2.txt"
+    ],
+    "documents": [
+      "e45f56a3c676479f.txt",
+      "da7cbb75f6655fdf.txt",
+      "108a5e312785f6c2.txt",
+      "08b5091524c59b80.txt"
     ],
     "claims": [
       {
@@ -3921,6 +4532,19 @@
     "question": "How to find error in the FPGA model after deployment of the code in FPGA? ",
     "relevant_sources": [
       "5e5b2552e18d8c3e.txt",
+      "a1eb3dfe4440051c.txt"
+    ],
+    "documents": [
+      "cfd081230f5b9e04.txt",
+      "ac8be2edf7559dc5.txt",
+      "5e5b2552e18d8c3e.txt",
+      "ce2109584e64f0c9.txt",
+      "3cabbf2b3cf3104b.txt",
+      "30e69421d5fa7d55.txt",
+      "bc00b2eb1df6c382.txt",
+      "82618a315b2b74a9.txt",
+      "8f75d02f6540af86.txt",
+      "7b921fc718fe0bb2.txt",
       "a1eb3dfe4440051c.txt"
     ],
     "claims": [
@@ -3992,6 +4616,17 @@
       "82183de24178aea1.txt",
       "b01886cd22754339.txt"
     ],
+    "documents": [
+      "e723783469c5a48a.txt",
+      "674b5cba2a4160e7.txt",
+      "62e04f4459f2a587.txt",
+      "37b3c556fefc196e.txt",
+      "82183de24178aea1.txt",
+      "21a661faf72c95f2.txt",
+      "b01886cd22754339.txt",
+      "a1c2a6445e75d070.txt",
+      "e1db6c4debb48421.txt"
+    ],
     "claims": [
       {
         "text": "The origin of the expression \"bring home the bacon\" is not entirely clear, but there are several theories and possible sources.",
@@ -4037,6 +4672,11 @@
     "relevant_sources": [
       "43be80997b54b25c.txt",
       "70d6ecc7a5f82c38.txt"
+    ],
+    "documents": [
+      "43be80997b54b25c.txt",
+      "70d6ecc7a5f82c38.txt",
+      "bfd25b3ec54b7e0c.txt"
     ],
     "claims": [
       {
@@ -4084,6 +4724,12 @@
       "bbd6df0ae13c3966.txt",
       "c5325586fd6497a6.txt"
     ],
+    "documents": [
+      "4d1772ed1e2dfe2c.txt",
+      "bbd6df0ae13c3966.txt",
+      "c5325586fd6497a6.txt",
+      "86ed40f2e2a8ad85.txt"
+    ],
     "claims": [
       {
         "text": "If Planck's constant were on the order of 1 meter, the quantum mechanical effects would be comparable to macroscopic scales, making the quantum world easily observable in everyday life .",
@@ -4107,6 +4753,11 @@
   {
     "question": "Can you summarise recent historiographical literature regarding the sex-selectivity of plague mortality?",
     "relevant_sources": [
+      "5768fac9c09865b6.txt",
+      "62d7ed6775648597.txt",
+      "a9aaf6321325912e.txt"
+    ],
+    "documents": [
       "5768fac9c09865b6.txt",
       "62d7ed6775648597.txt",
       "a9aaf6321325912e.txt"
@@ -4157,6 +4808,13 @@
       "5cf02a9139d65911.txt",
       "602296e687afb060.txt"
     ],
+    "documents": [
+      "8dc41ca88e0fc259.txt",
+      "5cf02a9139d65911.txt",
+      "4a765ec1b66dc494.txt",
+      "91b642839c22f344.txt",
+      "602296e687afb060.txt"
+    ],
     "claims": [
       {
         "text": "Continuous humping behavior in a neutered male dog can be attributed to a variety of factors, including residual sexual behavior, dominance assertion, excitement, play behavior, and medical issues  .",
@@ -4191,6 +4849,13 @@
       "431016fd0c7cfda1.txt",
       "809d5943a2e292ed.txt"
     ],
+    "documents": [
+      "3f856ffdca6af9d1.txt",
+      "3c9b998df34e8dec.txt",
+      "431016fd0c7cfda1.txt",
+      "348c39a7f5c45517.txt",
+      "809d5943a2e292ed.txt"
+    ],
     "claims": [
       {
         "text": "  Here is a brief summary of the internal civil problems of the Assyrian empire:",
@@ -4219,6 +4884,11 @@
     "question": "What’s the role of interoception in hypoglycemia awareness? ",
     "relevant_sources": [
       "8e5c3e431f797595.txt",
+      "8a954df5fcf1cb2e.txt"
+    ],
+    "documents": [
+      "8e5c3e431f797595.txt",
+      "ffb7278308c58299.txt",
       "8a954df5fcf1cb2e.txt"
     ],
     "claims": [
@@ -4262,6 +4932,16 @@
     "relevant_sources": [
       "48db5af19a01f5b1.txt",
       "e8d0ee8ac2d6cd64.txt"
+    ],
+    "documents": [
+      "ad62f24ec00b459c.txt",
+      "783de06383fcb545.txt",
+      "b982b9dd6da255fb.txt",
+      "48db5af19a01f5b1.txt",
+      "1fe5a8743725925f.txt",
+      "e8d0ee8ac2d6cd64.txt",
+      "8a46d6af18073483.txt",
+      "c2160a3719c840ba.txt"
     ],
     "claims": [
       {
@@ -4318,6 +4998,11 @@
       "e8e8686250d84cf4.txt",
       "6a465ba1ba78ae7d.txt"
     ],
+    "documents": [
+      "b1b62ddc4260e512.txt",
+      "e8e8686250d84cf4.txt",
+      "6a465ba1ba78ae7d.txt"
+    ],
     "claims": [
       {
         "text": "Preserving heritage buildings is considered important for various reasons, including giving cities and communities their unique identity, being evidence of traditions of a specific period of time, and being an irreplaceable source of spiritual and intellectual richness for humankind.",
@@ -4359,6 +5044,19 @@
     "relevant_sources": [
       "49d1ba83e21a7908.txt",
       "e8201496c45a50c5.txt"
+    ],
+    "documents": [
+      "b36b026738795353.txt",
+      "2d7e1a24a17adbc9.txt",
+      "82226ddcc9a7b3e1.txt",
+      "9483b18c699f96a2.txt",
+      "49d1ba83e21a7908.txt",
+      "d4bac6e0c39f7321.txt",
+      "c0e3c3f1bb40b2df.txt",
+      "b57d78bb76d6eb9a.txt",
+      "ae367f08f0bc1d29.txt",
+      "e8201496c45a50c5.txt",
+      "04c8aa8271ef0a60.txt"
     ],
     "claims": [
       {
@@ -4413,6 +5111,11 @@
     "relevant_sources": [
       "6423e37094e166cb.txt"
     ],
+    "documents": [
+      "604d5938325bc422.txt",
+      "6faeda90fa52dfed.txt",
+      "6423e37094e166cb.txt"
+    ],
     "claims": [
       {
         "text": "Web developers face many challenges and trade-offs when developing modern web applications that need to balance user experience, security, and performance.",
@@ -4459,6 +5162,10 @@
       "58cb1626e867bcf6.txt",
       "dac3abb3dc95ae5e.txt"
     ],
+    "documents": [
+      "58cb1626e867bcf6.txt",
+      "dac3abb3dc95ae5e.txt"
+    ],
     "claims": [
       {
         "text": "No, gambling is not currently legal in Brazil, but there are efforts to legalize it with advocates believing that the budget will receive approximately BRL 37 billion (USD 10 billion) from gambling revenue, and research showing a favorable trend in the Brazilian Chamber of Deputies to legalize gambling .",
@@ -4470,6 +5177,9 @@
   {
     "question": "In this scenario, you are to start your catalysis studies. Which is the best way to start between time studies and solvent studies? ",
     "relevant_sources": [
+      "13f533cc362b535a.txt"
+    ],
+    "documents": [
       "13f533cc362b535a.txt"
     ],
     "claims": [
@@ -4491,6 +5201,9 @@
   {
     "question": "What are some proposed solutions to the hard problem of consciousness?",
     "relevant_sources": [
+      "9d74a8c80a615346.txt"
+    ],
+    "documents": [
       "9d74a8c80a615346.txt"
     ],
     "claims": [
@@ -4518,6 +5231,13 @@
     "relevant_sources": [
       "52e4e677f133057b.txt",
       "fe1c16cfa78a8ba2.txt",
+      "6335dd3efee59eb7.txt"
+    ],
+    "documents": [
+      "52e4e677f133057b.txt",
+      "5ae1eb23190703e9.txt",
+      "fe1c16cfa78a8ba2.txt",
+      "2261941d551bdf72.txt",
       "6335dd3efee59eb7.txt"
     ],
     "claims": [
@@ -4552,6 +5272,17 @@
       "cd4ee00bbd5f107e.txt",
       "e15ccaf1f7457bfc.txt",
       "73299df3a8c1cfeb.txt"
+    ],
+    "documents": [
+      "266e10b33061bb1f.txt",
+      "a4f237958c0a6965.txt",
+      "8802946638e63670.txt",
+      "62dfc2aef4e2fb2f.txt",
+      "5d74ccfce7ca96c2.txt",
+      "cd4ee00bbd5f107e.txt",
+      "e15ccaf1f7457bfc.txt",
+      "73299df3a8c1cfeb.txt",
+      "65ee4d9c976384f4.txt"
     ],
     "claims": [
       {
@@ -4598,6 +5329,10 @@
     "relevant_sources": [
       "165c10969b4f9b39.txt"
     ],
+    "documents": [
+      "d1558daec1c8f047.txt",
+      "165c10969b4f9b39.txt"
+    ],
     "claims": [
       {
         "text": "To gather more information on the application of Pettigrew's model of contextual social psychology, relevant citations include Passage ID 1 and Passage ID 5.",
@@ -4632,6 +5367,11 @@
       "1d358b3b3db5feb0.txt",
       "1505161b27207ef2.txt"
     ],
+    "documents": [
+      "2beb2ef88e84dfbd.txt",
+      "1d358b3b3db5feb0.txt",
+      "1505161b27207ef2.txt"
+    ],
     "claims": [
       {
         "text": "Based on the provided context, it is not explicitly clear whether an artist who agrees to have their voice used by AI technology retains rights to the proprietary idea.",
@@ -4653,6 +5393,9 @@
     "relevant_sources": [
       "3b8be9108be6fe20.txt"
     ],
+    "documents": [
+      "3b8be9108be6fe20.txt"
+    ],
     "claims": [
       {
         "text": " According to Microsoft Learn, the latest version of .NET is **7**.",
@@ -4665,6 +5408,11 @@
     "question": "What is the best way to manage expectations of stakeholders when running a marketing campaign?",
     "relevant_sources": [
       "b28e33de3ef77a15.txt"
+    ],
+    "documents": [
+      "a0227412ba02a62e.txt",
+      "b28e33de3ef77a15.txt",
+      "26a55968b4abe7ad.txt"
     ],
     "claims": [
       {
@@ -4697,6 +5445,12 @@
   {
     "question": "Imagine that you are the lawyer of a Pakistani immigrant that has a temporary residence permit in France and now he wants to move to Portugal. How would you advise him to proceed?",
     "relevant_sources": [
+      "d3a854e307fc2538.txt",
+      "92dce2e7046f4b43.txt",
+      "7478ff5a01834391.txt"
+    ],
+    "documents": [
+      "1c62ad75b72e215f.txt",
       "d3a854e307fc2538.txt",
       "92dce2e7046f4b43.txt",
       "7478ff5a01834391.txt"
@@ -4748,6 +5502,9 @@
   {
     "question": "What is the ideal ratio for overhead costs in comparison with the rest of the business formation in the healthcare sector?",
     "relevant_sources": [],
+    "documents": [
+      "d25d48c2806c6bb9.txt"
+    ],
     "claims": [
       {
         "text": "According to one source, the ideal medical practice model has an overhead cost ratio of **nearly 35%** of revenue, while a typical family practice has an overhead cost ratio of **roughly 60%** of revenue.",
@@ -4763,6 +5520,13 @@
   {
     "question": "How can you effectively compare on-premise costs, against potential increases in cost with using cloud technology.",
     "relevant_sources": [
+      "75a19688ae1cb961.txt",
+      "d32147afc1f3f14c.txt",
+      "3b20a91761298442.txt",
+      "2939802112896508.txt",
+      "aa0e73d3aaa5b769.txt"
+    ],
+    "documents": [
       "75a19688ae1cb961.txt",
       "d32147afc1f3f14c.txt",
       "3b20a91761298442.txt",
@@ -4816,6 +5580,11 @@
       "3b16823dbc4162d1.txt",
       "a6a4d52fc07c4d5d.txt"
     ],
+    "documents": [
+      "37f8f606f77b8926.txt",
+      "3b16823dbc4162d1.txt",
+      "a6a4d52fc07c4d5d.txt"
+    ],
     "claims": [
       {
         "text": "It is not accurate to say that marketers in the 70s were more creative and genius than marketers in the 21st century.",
@@ -4851,6 +5620,10 @@
   {
     "question": "I am working with a family and I am not sure why the parents aren't doing what I have asked them to do. Can you give me some ideas on how to approach this please?",
     "relevant_sources": [
+      "eb88dc52c9920f8a.txt"
+    ],
+    "documents": [
+      "9d3b405fb9e62e60.txt",
       "eb88dc52c9920f8a.txt"
     ],
     "claims": [
@@ -4902,6 +5675,16 @@
       "e97d6c83e545cf0e.txt",
       "5a490d129a6f478b.txt"
     ],
+    "documents": [
+      "c65324cfdcf526f5.txt",
+      "d1140773df62b8d6.txt",
+      "31c14403f51e3886.txt",
+      "0f4b2303ce4a74df.txt",
+      "b2e76631d0e52658.txt",
+      "e97d6c83e545cf0e.txt",
+      "c68972bf80fd17cb.txt",
+      "5a490d129a6f478b.txt"
+    ],
     "claims": [
       {
         "text": "The main methods to detect Listeria in food samples include culture-based methods, immunological methods, and molecular methods.",
@@ -4945,6 +5728,9 @@
   {
     "question": "A patient receiving treatment including cisplatin, paclitaxel, and pembrolizumab develops worsening shortness of breath one week after her third dose of treatment. What possible problems could she have developed and what should studies should be included in her initial workup?",
     "relevant_sources": [],
+    "documents": [
+      "9d3b405fb9e62e60.txt"
+    ],
     "claims": [
       {
         "text": "A patient receiving treatment with cisplatin, paclitaxel, and pembrolizumab who develops worsening shortness of breath one week after her third dose of treatment could potentially have developed several problems, including: 1.",
@@ -5006,6 +5792,10 @@
     "relevant_sources": [
       "f6cede9bab40c464.txt"
     ],
+    "documents": [
+      "f6cede9bab40c464.txt",
+      "8a70d5612fd52ac3.txt"
+    ],
     "claims": [
       {
         "text": "The leadership style that best suits a multidisciplinary team of psychologists and social workers is one where leadership comes from \"the best qualified individual regardless of professional background\" .",
@@ -5037,6 +5827,11 @@
       "121f026e24550bfe.txt",
       "d67e33f3d638c435.txt"
     ],
+    "documents": [
+      "0b38d1a883c9ae95.txt",
+      "121f026e24550bfe.txt",
+      "d67e33f3d638c435.txt"
+    ],
     "claims": [
       {
         "text": "The ethical implications of increased non-invasive prenatal testing (NIPT) include the routinization of testing, potential pressure to test and/or terminate affected pregnancies, and possible threats to reproductive freedom .",
@@ -5060,6 +5855,10 @@
   {
     "question": "What rules do you need for integration?",
     "relevant_sources": [
+      "1c9cdd6b125d74b5.txt",
+      "e78e3e3e22a61102.txt"
+    ],
+    "documents": [
       "1c9cdd6b125d74b5.txt",
       "e78e3e3e22a61102.txt"
     ],
@@ -5132,6 +5931,11 @@
     "relevant_sources": [
       "ec8901451d785eb7.txt"
     ],
+    "documents": [
+      "5b47eeeb1562fbb8.txt",
+      "ec8901451d785eb7.txt",
+      "62faf31902334009.txt"
+    ],
     "claims": [
       {
         "text": "Luxury brand building in South Africa is considered harder than in most other countries due to several factors.",
@@ -5173,6 +5977,16 @@
       "05300e354c79c8cb.txt",
       "fca94e21076c95d8.txt",
       "3525f24f39085ed8.txt"
+    ],
+    "documents": [
+      "d5c0eaed22944dac.txt",
+      "5866a30860efac16.txt",
+      "eed1f0cf821d0b65.txt",
+      "5110256d9c26956e.txt",
+      "05300e354c79c8cb.txt",
+      "fca94e21076c95d8.txt",
+      "3525f24f39085ed8.txt",
+      "b608cde6c7783bf0.txt"
     ],
     "claims": [
       {
@@ -5233,6 +6047,19 @@
       "a37e8c3f010f466f.txt",
       "e8cd0c5571a24165.txt"
     ],
+    "documents": [
+      "5c683e5f08c6d37a.txt",
+      "f312c36b546eafa2.txt",
+      "8eb4ed7044fd1f5c.txt",
+      "af28f71efdddfa15.txt",
+      "a37e8c3f010f466f.txt",
+      "3d77389020616592.txt",
+      "69f546fc8bfe8f55.txt",
+      "9ca485818af9ad89.txt",
+      "83406c6707a8b8c6.txt",
+      "2ca12e9f9b0f5439.txt",
+      "e8cd0c5571a24165.txt"
+    ],
     "claims": [
       {
         "text": "In the case of a patient with Ewing sarcoma of the femur who is due for restaging scans after undergoing surgery with hardware placement, the clinician should consider ordering a combination of MRI and PET/CT scans.",
@@ -5286,6 +6113,23 @@
     "relevant_sources": [
       "375f3ee4aa37789e.txt",
       "063904d603c3efe2.txt"
+    ],
+    "documents": [
+      "96d7086cbf180bce.txt",
+      "14b30e0b3444d78c.txt",
+      "375f3ee4aa37789e.txt",
+      "063904d603c3efe2.txt",
+      "aee75dba85de971b.txt",
+      "f5476432ee38e428.txt",
+      "4e46ed007e9a982e.txt",
+      "b56f51f96c4a7268.txt",
+      "27e0e20350638a91.txt",
+      "4c48bb4432762652.txt",
+      "fedf8a8393a8d156.txt",
+      "1265063b84ebebf5.txt",
+      "8448d546186cfcb2.txt",
+      "2b12b4c0e1b24018.txt",
+      "be1626545df9ef96.txt"
     ],
     "claims": [
       {
@@ -5374,6 +6218,11 @@
       "59278c201c8064c0.txt",
       "c5c74e6c68c59c43.txt"
     ],
+    "documents": [
+      "ab07e064a31c910d.txt",
+      "59278c201c8064c0.txt",
+      "c5c74e6c68c59c43.txt"
+    ],
     "claims": [
       {
         "text": "An avoidant attachment style in psychology is a pattern of behaviors a person exhibits in response to relationships and bonds, characterized by emotional and physical distance and independence  .",
@@ -5405,6 +6254,11 @@
       "42c9eaf912e4edae.txt",
       "5c3afd817fdb37e2.txt"
     ],
+    "documents": [
+      "46d417ca36b97aec.txt",
+      "42c9eaf912e4edae.txt",
+      "5c3afd817fdb37e2.txt"
+    ],
     "claims": [
       {
         "text": " The frequency of psychotherapy depends on factors such as your mental health issues, severity of your symptoms, how long you've had them, and how quickly you make progress.",
@@ -5424,6 +6278,12 @@
   {
     "question": "The distribution of burials in a parish register during a plague outbreak shows a decline in child burials compared to the usual figure. What are the possible reasons for this?",
     "relevant_sources": [],
+    "documents": [
+      "f3fc760d5c732b05.txt",
+      "536fd8c1bd71d2c6.txt",
+      "7ba4d017c0ba64ae.txt",
+      "b5c14ac5bf75632a.txt"
+    ],
     "claims": [
       {
         "text": "There are several possible reasons for the decline in child burials during a plague outbreak.",
@@ -5449,6 +6309,12 @@
     "relevant_sources": [
       "e8baa5d91098a5dd.txt",
       "73604774e3d05485.txt"
+    ],
+    "documents": [
+      "e8baa5d91098a5dd.txt",
+      "e54bdac11647c07d.txt",
+      "73604774e3d05485.txt",
+      "94f27b44487c7e19.txt"
     ],
     "claims": [
       {
@@ -5500,6 +6366,11 @@
       "7de88e6c5925e130.txt",
       "d3e24b42cb068cf8.txt"
     ],
+    "documents": [
+      "c0b80a5d228653a0.txt",
+      "7de88e6c5925e130.txt",
+      "d3e24b42cb068cf8.txt"
+    ],
     "claims": [
       {
         "text": "When building a bridge, you would need to perform several mathematical calculations, including determining the loads, calculating the highest load, and calculating the amount of material to resist the loads .",
@@ -5523,6 +6394,12 @@
   {
     "question": "Due to the industry-wide layoffs currently exhibited across tech, is it safer to become an entrepreneur?",
     "relevant_sources": [
+      "3f9af62d84b9e7b8.txt",
+      "9966441a46134651.txt",
+      "59a1d12dcf96cde4.txt",
+      "4d3bd4af1f12c437.txt"
+    ],
+    "documents": [
       "3f9af62d84b9e7b8.txt",
       "9966441a46134651.txt",
       "59a1d12dcf96cde4.txt",
@@ -5555,6 +6432,12 @@
       "2502515a19c82de2.txt",
       "475189d05919c184.txt"
     ],
+    "documents": [
+      "ed774ed8821e1531.txt",
+      "2502515a19c82de2.txt",
+      "c87edfed3cf25cf9.txt",
+      "475189d05919c184.txt"
+    ],
     "claims": [
       {
         "text": "The Out of Africa hypothesis is an evolutionary theory that proposes that **modern humans** originated in **Africa** and then **spread** around the world, replacing other hominid species .",
@@ -5574,6 +6457,10 @@
   {
     "question": "If you are using an autoclave, and the inner lid gets stuck, what is the best way to open it, without contaminating the inside contents?",
     "relevant_sources": [],
+    "documents": [
+      "41fb82472d76c8da.txt",
+      "3a3c9449f624379c.txt"
+    ],
     "claims": [
       {
         "text": "According to my web search, an autoclave is a device that uses steam to sterilize equipment and other objects.",
@@ -5613,6 +6500,12 @@
   {
     "question": "What is sketching to remember in a forensic interviewing context?",
     "relevant_sources": [],
+    "documents": [
+      "3437c1d67fdaca38.txt",
+      "a6e37c1c30343c01.txt",
+      "db20c6a1c3e86b9b.txt",
+      "f186bfde37ff34d1.txt"
+    ],
     "claims": [
       {
         "text": "Sketching to remember is a technique used in forensic interviewing contexts to enhance memory recall of eyewitnesses or victims, particularly in cases involving complex or emotionally charged events .",
@@ -5636,6 +6529,9 @@
   {
     "question": "You are a scientist who belong to a construction grammarians camp. Which counter arguments would you present to refute generativistic approach? ",
     "relevant_sources": [
+      "d8f5dc1d3097a8a2.txt"
+    ],
+    "documents": [
       "d8f5dc1d3097a8a2.txt"
     ],
     "claims": [
@@ -5692,6 +6588,11 @@
       "facb1f7a278aa0a4.txt",
       "b238c1bb37a42641.txt"
     ],
+    "documents": [
+      "facb1f7a278aa0a4.txt",
+      "b238c1bb37a42641.txt",
+      "9d3b405fb9e62e60.txt"
+    ],
     "claims": [
       {
         "text": " 😊 According to the web search results, the recommended first line of treatment for HER2+ metastatic breast cancer is **chemotherapy plus HER2-directed therapy**, which are drugs that target the HER2 protein on cancer cells  .",
@@ -5721,6 +6622,12 @@
     "relevant_sources": [
       "118d2c57b755e3d2.txt"
     ],
+    "documents": [
+      "be687b92ff261d67.txt",
+      "3424dd74d67f9c03.txt",
+      "118d2c57b755e3d2.txt",
+      "30ad23d2ee7ddd40.txt"
+    ],
     "claims": [
       {
         "text": "Cognitive-behavioral therapy (CBT) is a well-established and effective psychotherapy approach for treating mood disorders, including depression and anxiety .",
@@ -5744,6 +6651,10 @@
   {
     "question": "How did feminism come about?",
     "relevant_sources": [
+      "68d1f977a1c0d88b.txt"
+    ],
+    "documents": [
+      "60843b4dd5aa30fd.txt",
       "68d1f977a1c0d88b.txt"
     ],
     "claims": [
@@ -5772,6 +6683,12 @@
       "224d8357972cd081.txt",
       "011413dd3a0f6056.txt"
     ],
+    "documents": [
+      "224d8357972cd081.txt",
+      "225a81a8f0dd5b35.txt",
+      "0c857d2a0ffedb0e.txt",
+      "011413dd3a0f6056.txt"
+    ],
     "claims": [
       {
         "text": "  According to various sources  , a CT scan of the head is **not** suggested for every head trauma case, as it involves exposure to radiation and may not be needed for mild brain injuries or concussions .",
@@ -5787,6 +6704,11 @@
   {
     "question": "A patient presents with low platelet count. All investigations done are inconclusive, what is the next step?",
     "relevant_sources": [
+      "7b66c0a5d1b304f2.txt",
+      "00ef0014c42a4571.txt",
+      "8e8d1ec93d5f1357.txt"
+    ],
+    "documents": [
       "7b66c0a5d1b304f2.txt",
       "00ef0014c42a4571.txt",
       "8e8d1ec93d5f1357.txt"
@@ -5812,6 +6734,11 @@
     "relevant_sources": [
       "d2e9fa215b463176.txt"
     ],
+    "documents": [
+      "5d5e739ca420cb2d.txt",
+      "a58d6afb95651e9c.txt",
+      "d2e9fa215b463176.txt"
+    ],
     "claims": [
       {
         "text": "Granite is a coarse-grained igneous rock primarily composed of four main minerals: quartz, feldspar, mica, and amphiboles .",
@@ -5831,6 +6758,11 @@
   {
     "question": "In the U.S. bicameral system, what are the main differences between the U.S. Senate and the Congress?",
     "relevant_sources": [
+      "93c531551c629c59.txt",
+      "eb5a4ddf1bc6e4da.txt",
+      "795b5cbcaa9d67f8.txt"
+    ],
+    "documents": [
       "93c531551c629c59.txt",
       "eb5a4ddf1bc6e4da.txt",
       "795b5cbcaa9d67f8.txt"
@@ -5870,6 +6802,9 @@
   {
     "question": "What are the next advancements in DNA sequencing phenotyping and what are the ethical impacts?",
     "relevant_sources": [],
+    "documents": [
+      "9d3b405fb9e62e60.txt"
+    ],
     "claims": [
       {
         "text": "The next advancements in DNA sequencing phenotyping involve improvements in technology for faster, cheaper, and more accurate sequencing of entire genomes, along with advancements in the interpretation of genomic data for personalized medicine and environmental adaptation  .",
@@ -5949,6 +6884,11 @@
       "cc1260de098490da.txt",
       "f397d0e03688c1d8.txt"
     ],
+    "documents": [
+      "c4543f642b2c0f91.txt",
+      "cc1260de098490da.txt",
+      "f397d0e03688c1d8.txt"
+    ],
     "claims": [
       {
         "text": "The best way to study an actual supply chain process of an ongoing concrete operation is to focus on the key areas of demand forecasting, inventory management, and optimization.",
@@ -5982,6 +6922,12 @@
     "relevant_sources": [
       "eb70fcac809be972.txt"
     ],
+    "documents": [
+      "5e295f61ed929ceb.txt",
+      "eb70fcac809be972.txt",
+      "6e579bd071dc2dc1.txt",
+      "0184bd9104d9162f.txt"
+    ],
     "claims": [
       {
         "text": "Deciding whether to use a new method to unroll the Herculaneum papyri involves balancing the potential benefits of accessing the content inside with the risk of causing damage or destruction to the papyrus .",
@@ -6007,6 +6953,21 @@
     "relevant_sources": [
       "e2bb67481408eb10.txt",
       "a4f20266b6f79b10.txt"
+    ],
+    "documents": [
+      "bac35e5dce7283e2.txt",
+      "d893fc24379b09de.txt",
+      "1c63dd97eb253f69.txt",
+      "1b15ebec8676e1df.txt",
+      "c5d76eb60efbb3fd.txt",
+      "e75df84876424ca9.txt",
+      "e2bb67481408eb10.txt",
+      "f206f062280478f2.txt",
+      "98bf3bea99d9e014.txt",
+      "8a93a91eb2e13d2b.txt",
+      "3fb0f2b833a9e5a1.txt",
+      "a4f20266b6f79b10.txt",
+      "1d609a79790a5fed.txt"
     ],
     "claims": [
       {
@@ -6069,6 +7030,10 @@
     "relevant_sources": [
       "6a8f2dc4eced701c.txt"
     ],
+    "documents": [
+      "6a8f2dc4eced701c.txt",
+      "a965e33c46d6bf0f.txt"
+    ],
     "claims": [
       {
         "text": "To determine the type of symbiosis between a pair of bacteria interacting under a microscope, you may apply several experimental approaches.",
@@ -6100,6 +7065,11 @@
       "d1ee1f681fd43da1.txt",
       "2de029b93a465371.txt"
     ],
+    "documents": [
+      "c2c6f9014ba8656f.txt",
+      "d1ee1f681fd43da1.txt",
+      "2de029b93a465371.txt"
+    ],
     "claims": [
       {
         "text": " Remote sensing is the process of acquiring information about an object or phenomenon without making physical contact with it .",
@@ -6116,6 +7086,10 @@
     "question": "How can humans improve their ability to accurately detect deception in an online forum?",
     "relevant_sources": [
       "6a32ebf30606835f.txt"
+    ],
+    "documents": [
+      "6a32ebf30606835f.txt",
+      "a97f8fab45e50a77.txt"
     ],
     "claims": [
       {
@@ -6137,6 +7111,13 @@
     "question": "What was Giambattista's Vico view on history?",
     "relevant_sources": [
       "4e288fcaea026565.txt",
+      "17ac7d7210c0d41d.txt"
+    ],
+    "documents": [
+      "90e10f41a0c8dcbe.txt",
+      "07b4b5499addbb4d.txt",
+      "4e288fcaea026565.txt",
+      "1d135572cee1e65c.txt",
       "17ac7d7210c0d41d.txt"
     ],
     "claims": [
@@ -6169,6 +7150,11 @@
       "35109a1ddbf8678f.txt",
       "db7bdc5c0228e79a.txt"
     ],
+    "documents": [
+      "10a33f389e47ee5b.txt",
+      "35109a1ddbf8678f.txt",
+      "db7bdc5c0228e79a.txt"
+    ],
     "claims": [
       {
         "text": "The \"5-second rule,\" which claims that food dropped on the floor for less than 5 seconds is safe to eat, has been debunked by multiple scientific studies  .",
@@ -6188,6 +7174,11 @@
   {
     "question": "What is the treatment for grade 2 prostate carcinoma?",
     "relevant_sources": [
+      "295b81bfc85f75cb.txt",
+      "091a2487e1968bdc.txt",
+      "8fa199dfbe7a01fe.txt"
+    ],
+    "documents": [
       "295b81bfc85f75cb.txt",
       "091a2487e1968bdc.txt",
       "8fa199dfbe7a01fe.txt"
@@ -6221,6 +7212,11 @@
     "relevant_sources": [
       "efb15af0162b12d1.txt",
       "f0037e7ddd907757.txt"
+    ],
+    "documents": [
+      "efb15af0162b12d1.txt",
+      "f0037e7ddd907757.txt",
+      "060a731abf4600b3.txt"
     ],
     "claims": [
       {
@@ -6268,6 +7264,11 @@
       "f690c7ed600d4423.txt",
       "87301ebb875f9964.txt"
     ],
+    "documents": [
+      "f690c7ed600d4423.txt",
+      "87301ebb875f9964.txt",
+      "9d3b405fb9e62e60.txt"
+    ],
     "claims": [
       {
         "text": "Acute lymphoblastic leukemia (ALL) is a type of cancer that starts in the bone marrow, where blood cells are made, and quickly spreads into the blood .",
@@ -6314,6 +7315,10 @@
       "a6143faf8e9f1bee.txt",
       "59271ba612a4a681.txt"
     ],
+    "documents": [
+      "a6143faf8e9f1bee.txt",
+      "59271ba612a4a681.txt"
+    ],
     "claims": [
       {
         "text": "In the field of Engineering and Technology, one of the most efficient searching algorithms that can be used while programming in C++ is the Binary Search algorithm .",
@@ -6333,6 +7338,9 @@
   {
     "question": "What are the fundamentals of CBT?",
     "relevant_sources": [
+      "e747adb08a5d0cd9.txt"
+    ],
+    "documents": [
       "e747adb08a5d0cd9.txt"
     ],
     "claims": [
@@ -6376,6 +7384,10 @@
     "relevant_sources": [
       "225746a3254b119b.txt"
     ],
+    "documents": [
+      "d50b4d5d4b35576e.txt",
+      "225746a3254b119b.txt"
+    ],
     "claims": [
       {
         "text": "According to some sources , some techniques to measure and communicate the intangible benefits of business consultation are:",
@@ -6401,6 +7413,12 @@
     "relevant_sources": [
       "630ecac944132e09.txt",
       "c57fac6c4c2f14c6.txt"
+    ],
+    "documents": [
+      "630ecac944132e09.txt",
+      "c57fac6c4c2f14c6.txt",
+      "ae0feab81658ac69.txt",
+      "bb628c8ef16748da.txt"
     ],
     "claims": [
       {
@@ -6448,6 +7466,10 @@
       "e343b05b85946875.txt",
       "31d9541b5cfb95c2.txt"
     ],
+    "documents": [
+      "e343b05b85946875.txt",
+      "31d9541b5cfb95c2.txt"
+    ],
     "claims": [
       {
         "text": "Yes, as healthcare professionals, it is important to inform patients about the lack of scientific evidence supporting the efficacy of homeopathic medicines.",
@@ -6471,6 +7493,14 @@
   {
     "question": "Summarise the most effective methods to ensure student engagement and ensures that all students are able to make progress",
     "relevant_sources": [
+      "430ffa09a4a9c038.txt",
+      "add114a644d1499e.txt",
+      "337365660c4bb22d.txt",
+      "c2f1e1e8a2d4c396.txt",
+      "bda32ccf18b2dd93.txt",
+      "5e43ce2980dfd85b.txt"
+    ],
+    "documents": [
       "430ffa09a4a9c038.txt",
       "add114a644d1499e.txt",
       "337365660c4bb22d.txt",
@@ -6511,6 +7541,14 @@
     "relevant_sources": [
       "9375c8b172218893.txt"
     ],
+    "documents": [
+      "1daabd52179cbb75.txt",
+      "43a553618fa50ab6.txt",
+      "db22a883ef27d3be.txt",
+      "ef8b1cf9590713b1.txt",
+      "617fdca6cde2d41a.txt",
+      "9375c8b172218893.txt"
+    ],
     "claims": [
       {
         "text": "Supply chains are a vital component of the UK economy, with the logistics sector alone generating around £124 billion in gross value added (GVA) in 2019 and directly providing around one million jobs .",
@@ -6548,6 +7586,12 @@
     "relevant_sources": [
       "0d6666659ff9780d.txt",
       "9b1431c920ff02e4.txt"
+    ],
+    "documents": [
+      "0d6666659ff9780d.txt",
+      "491d588ef3cfa7e0.txt",
+      "9b1431c920ff02e4.txt",
+      "756b89109cdf97d9.txt"
     ],
     "claims": [
       {
@@ -6594,6 +7638,13 @@
       "77688cd88ad0ac6e.txt",
       "636b593bf005d1b7.txt"
     ],
+    "documents": [
+      "8ddf9e90d6d33042.txt",
+      "60a26f4af171d92c.txt",
+      "3e05362583c24674.txt",
+      "77688cd88ad0ac6e.txt",
+      "636b593bf005d1b7.txt"
+    ],
     "claims": [
       {
         "text": "Mob justice is a phenomenon where a large or an angry crowd attempts to deliver justice by themselves in response to a perceived injustice, often leading to very bad consequences .",
@@ -6631,6 +7682,9 @@
     "relevant_sources": [
       "f3f10d219c3383e4.txt"
     ],
+    "documents": [
+      "f3f10d219c3383e4.txt"
+    ],
     "claims": [
       {
         "text": "A mathematical model that is stable and does not blow up may produce reliable results within the scope of its assumptions and parameters .",
@@ -6653,6 +7707,11 @@
       "f530cb864671382c.txt",
       "4a9c16015662d87c.txt"
     ],
+    "documents": [
+      "f530cb864671382c.txt",
+      "762ee4baed3568c7.txt",
+      "4a9c16015662d87c.txt"
+    ],
     "claims": [
       {
         "text": " According to some sources , power and reflexivity are important aspects of ethnography because they help the researcher to **challenge the authority** of their own perspective, **resolve the power imbalances** between themselves and their participants, and **offer a new, creative way of knowing** that is sensitive to wider structures of power and control .",
@@ -6665,6 +7724,11 @@
     "question": "Which type of restaurant would be appropiate to open in a city wich most of people are digital nomads?",
     "relevant_sources": [
       "3284d8d992c8c62a.txt"
+    ],
+    "documents": [
+      "123e8e84ce883f43.txt",
+      "3284d8d992c8c62a.txt",
+      "9155c3720e21c606.txt"
     ],
     "claims": [
       {
@@ -6695,6 +7759,12 @@
     "relevant_sources": [
       "e902544d92972a2f.txt"
     ],
+    "documents": [
+      "007f7c436fea9535.txt",
+      "6978bef418a2127a.txt",
+      "b5a113bfee3d7c5f.txt",
+      "e902544d92972a2f.txt"
+    ],
     "claims": [
       {
         "text": "You can learn about the etiology of high blood pressure in the majority of cases from medical journals, textbooks, and professional organization websites.",
@@ -6722,6 +7792,19 @@
       "a6f5bf87826e24b8.txt",
       "cc4675d6ff948537.txt",
       "47a41e031c10ecd9.txt"
+    ],
+    "documents": [
+      "f182c123a38853c6.txt",
+      "a3bfab47849f9f45.txt",
+      "3486ddde4bc67f0a.txt",
+      "310eb4b4feda60e4.txt",
+      "a36deed2454e1a26.txt",
+      "a6f5bf87826e24b8.txt",
+      "cc4675d6ff948537.txt",
+      "47a41e031c10ecd9.txt",
+      "69d330c745e983a0.txt",
+      "e13c3c33337f5866.txt",
+      "b39a4b7e802bc169.txt"
     ],
     "claims": [
       {
@@ -6778,6 +7861,12 @@
       "2800e282939ff7c8.txt",
       "e4fab7b4cd25cce1.txt"
     ],
+    "documents": [
+      "d5293a09be805f37.txt",
+      "075cc17bd9c9e800.txt",
+      "2800e282939ff7c8.txt",
+      "e4fab7b4cd25cce1.txt"
+    ],
     "claims": [
       {
         "text": "The most effective strategies for maximizing natural light in buildings include using passive daylighting strategies, building orientation, utilization of large glass openings, and custom shading systems.",
@@ -6807,6 +7896,16 @@
     "relevant_sources": [
       "ff4fba037307aad0.txt",
       "7df46b4fb72d4322.txt"
+    ],
+    "documents": [
+      "bffc0bd318086abc.txt",
+      "d1768092f386f429.txt",
+      "af5c74007bc48269.txt",
+      "01cc2ce954a070c7.txt",
+      "ff4fba037307aad0.txt",
+      "7df46b4fb72d4322.txt",
+      "639063a4df3b8dac.txt",
+      "ca9597723c5d8a03.txt"
     ],
     "claims": [
       {
@@ -6858,6 +7957,11 @@
       "df2f99e9e405f125.txt",
       "5e98e3ca07476c84.txt"
     ],
+    "documents": [
+      "f5ab578e7551baf1.txt",
+      "df2f99e9e405f125.txt",
+      "5e98e3ca07476c84.txt"
+    ],
     "claims": [
       {
         "text": "If cannabis was legalized worldwide, schizophrenia cases might increase, as studies have shown a possible causal link between cannabis use and schizophrenia .",
@@ -6888,6 +7992,11 @@
       "3b6be4096d15d148.txt",
       "9a1becae206c0e55.txt"
     ],
+    "documents": [
+      "3b6be4096d15d148.txt",
+      "9a1becae206c0e55.txt",
+      "63d0979e3ef8008c.txt"
+    ],
     "claims": [
       {
         "text": "A descriptive study on Cockney would involve analyzing the **accent, dialect, and slang** of the English language spoken by **working-class and lower middle-class Londoners**, especially from the **East End**  .",
@@ -6899,6 +8008,12 @@
   {
     "question": "What will the impact of AI-generated musical products have on the industry at large?",
     "relevant_sources": [
+      "ade3aa2ba383b73e.txt",
+      "26a59dc8751042a3.txt",
+      "b7676da7bb0d6aab.txt",
+      "42bd35c5a1a5725e.txt"
+    ],
+    "documents": [
       "ade3aa2ba383b73e.txt",
       "26a59dc8751042a3.txt",
       "b7676da7bb0d6aab.txt",
@@ -6962,6 +8077,11 @@
       "eba83e8ee7430080.txt",
       "d5057468e5e2705b.txt"
     ],
+    "documents": [
+      "eba83e8ee7430080.txt",
+      "99cb631f3aa484b5.txt",
+      "d5057468e5e2705b.txt"
+    ],
     "claims": [
       {
         "text": "There are different methods and devices for data collection and tagging for sign language translation systems.",
@@ -7012,6 +8132,11 @@
       "cee3e575201a8a40.txt",
       "0eda00cc0a10d1be.txt"
     ],
+    "documents": [
+      "cee3e575201a8a40.txt",
+      "d02bc70934e98fbe.txt",
+      "0eda00cc0a10d1be.txt"
+    ],
     "claims": [
       {
         "text": "I cannot fully answer your question as the provided context does not have enough information specifically about the evolution of writing style in literature due to globalization.",
@@ -7053,6 +8178,10 @@
     "relevant_sources": [
       "73906695acc3cf19.txt"
     ],
+    "documents": [
+      "73906695acc3cf19.txt",
+      "e5417564cba113b3.txt"
+    ],
     "claims": [
       {
         "text": "The Ethics' Code of Athens, also known as the Ten Commandments of Solon, is a set of moral and ethical guidelines attributed to the Athenian lawmaker and poet Solon in the 6th century BCE .",
@@ -7072,6 +8201,11 @@
   {
     "question": "How does a COVID infection relate to anxiety and depression in previously healthy individuals?",
     "relevant_sources": [
+      "8caeec926985c644.txt",
+      "81fc8942dfb6587b.txt"
+    ],
+    "documents": [
+      "2358e6715bf01f58.txt",
       "8caeec926985c644.txt",
       "81fc8942dfb6587b.txt"
     ],
@@ -7099,6 +8233,14 @@
     "question": "What is the production levels on Loki's Castle vent field?",
     "relevant_sources": [
       "1bc76d6eb3d8f875.txt"
+    ],
+    "documents": [
+      "e717518ebff7d698.txt",
+      "aba925eb83b14d9e.txt",
+      "1bc76d6eb3d8f875.txt",
+      "b83ed92421054945.txt",
+      "40344362a2acfbd3.txt",
+      "8b84a0bc2058f484.txt"
     ],
     "claims": [
       {
@@ -7149,6 +8291,9 @@
     "relevant_sources": [
       "ab6f7c948ee84b1d.txt"
     ],
+    "documents": [
+      "ab6f7c948ee84b1d.txt"
+    ],
     "claims": [
       {
         "text": " A Carnot engine is a **theoretical heat engine** that operates on the **Carnot cycle**.",
@@ -7166,6 +8311,12 @@
     "relevant_sources": [
       "0ac4d51550b5ae8c.txt",
       "4282f5b3b7ec3c4c.txt",
+      "3b88d3f88f64580b.txt"
+    ],
+    "documents": [
+      "0ac4d51550b5ae8c.txt",
+      "4282f5b3b7ec3c4c.txt",
+      "3d8b205fd82d54f2.txt",
       "3b88d3f88f64580b.txt"
     ],
     "claims": [
@@ -7219,6 +8370,11 @@
       "3a04f589de879d28.txt",
       "9962470d20ae2d51.txt"
     ],
+    "documents": [
+      "f6dca37b5900e04b.txt",
+      "3a04f589de879d28.txt",
+      "9962470d20ae2d51.txt"
+    ],
     "claims": [
       {
         "text": " Regulatory harmonization is the process where regulatory authorities align technical requirements for the development and marketing of products .",
@@ -7238,6 +8394,10 @@
   {
     "question": "Imagine someone in their fifties comes to have a neuropsychological assessment. What’s the first step in this process?",
     "relevant_sources": [
+      "aa8555d897d72f98.txt"
+    ],
+    "documents": [
+      "27ef16fbbe9fd5ca.txt",
       "aa8555d897d72f98.txt"
     ],
     "claims": [
@@ -7267,6 +8427,10 @@
   {
     "question": "What is the most efficient way to handle local falls pathways? ",
     "relevant_sources": [
+      "532a7319f8162038.txt",
+      "39b3403eb43db0e5.txt"
+    ],
+    "documents": [
       "532a7319f8162038.txt",
       "39b3403eb43db0e5.txt"
     ],
@@ -7302,6 +8466,11 @@
     "question": "If there were still practicing \"Celtic\" pagans in Ireland post-conversion, how could this be determined with the surviving historical and literary evidence, and how can this be determined when all surviving medieval Irish texts were copied by Christians? ",
     "relevant_sources": [
       "6a5897f988e267d3.txt",
+      "eb2df1cd7a74d0cc.txt"
+    ],
+    "documents": [
+      "6a5897f988e267d3.txt",
+      "76e27acb57d38310.txt",
       "eb2df1cd7a74d0cc.txt"
     ],
     "claims": [
@@ -7353,6 +8522,11 @@
     "relevant_sources": [
       "aec175bf8126a718.txt"
     ],
+    "documents": [
+      "aec175bf8126a718.txt",
+      "b339f3ead8039e32.txt",
+      "163e3027acecbddc.txt"
+    ],
     "claims": [
       {
         "text": "According to the Slovenian Employment Relationship Act, an employee in the Republic of Slovenia can request reimbursement of travel expenses for mileage if there is no adequate public transportation available .",
@@ -7380,6 +8554,17 @@
       "78fa5d8f347365db.txt",
       "e2b19c6e44276a09.txt",
       "b28d1487c99336d1.txt",
+      "8fa3a03259cdc65e.txt",
+      "0f52688cd329f02e.txt"
+    ],
+    "documents": [
+      "918603cb90a3a201.txt",
+      "78fa5d8f347365db.txt",
+      "0f9beb62dd639518.txt",
+      "9a14cd459778c6af.txt",
+      "e2b19c6e44276a09.txt",
+      "b28d1487c99336d1.txt",
+      "6065eda13f211810.txt",
       "8fa3a03259cdc65e.txt",
       "0f52688cd329f02e.txt"
     ],
@@ -7432,6 +8617,13 @@
     "relevant_sources": [
       "fc05d77b6c7fa0ef.txt",
       "2eb412464f4fc470.txt"
+    ],
+    "documents": [
+      "226dfe4e10f3f768.txt",
+      "fc05d77b6c7fa0ef.txt",
+      "72100fa1001e40de.txt",
+      "2eb412464f4fc470.txt",
+      "67ec9658b69f70de.txt"
     ],
     "claims": [
       {

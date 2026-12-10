@@ -1,0 +1,73 @@
+{
+  "val_report": "evaluation/results/docctx_ft_validation_report.json",
+  "test_report": "evaluation/results/docctx_ft_test_report.json",
+  "features": [
+    "nli",
+    "bert",
+    "cos",
+    "nli_chunk",
+    "bert_chunk"
+  ],
+  "val_claims": 1243,
+  "test_claims": 1361,
+  "test_hallucinated": 483,
+  "test_majority_class_accuracy": 0.6451,
+  "models": {
+    "logistic regression": {
+      "best_accuracy_on_val": {
+        "precision": 0.6057,
+        "recall": 0.617,
+        "f1": 0.6113,
+        "accuracy": 0.7215,
+        "tp": 298,
+        "fp": 194,
+        "fn": 185,
+        "tn": 684,
+        "support": 1361,
+        "auroc": 0.7782,
+        "threshold": 0.49
+      },
+      "best_f1_on_val": {
+        "precision": 0.5406,
+        "recall": 0.8137,
+        "f1": 0.6496,
+        "accuracy": 0.6885,
+        "tp": 393,
+        "fp": 334,
+        "fn": 90,
+        "tn": 544,
+        "support": 1361,
+        "auroc": 0.7782,
+        "threshold": 0.23
+      }
+    },
+    "gradient boosting": {
+      "best_accuracy_on_val": {
+        "precision": 0.6175,
+        "recall": 0.4679,
+        "f1": 0.5324,
+        "accuracy": 0.7083,
+        "tp": 226,
+        "fp": 140,
+        "fn": 257,
+        "tn": 738,
+        "support": 1361,
+        "auroc": 0.7666,
+        "threshold": 0.52
+      },
+      "best_f1_on_val": {
+        "precision": 0.5586,
+        "recall": 0.7702,
+        "f1": 0.6475,
+        "accuracy": 0.7024,
+        "tp": 372,
+        "fp": 294,
+        "fn": 111,
+        "tn": 584,
+        "support": 1361,
+        "auroc": 0.7666,
+        "threshold": 0.32
+      }
+    }
+  }
+}

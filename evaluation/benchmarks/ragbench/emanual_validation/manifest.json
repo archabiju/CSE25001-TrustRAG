@@ -1,0 +1,60 @@
+{
+  "dataset": "rungalileo/ragbench",
+  "license": "CC BY 4.0",
+  "config": "emanual",
+  "split": "validation",
+  "split_rows": 132,
+  "sample": null,
+  "seed": null,
+  "fields": [
+    "id",
+    "question",
+    "documents",
+    "response",
+    "generation_model_name",
+    "annotating_model_name",
+    "dataset_name",
+    "documents_sentences",
+    "response_sentences",
+    "sentence_support_information",
+    "unsupported_response_sentence_keys",
+    "adherence_score",
+    "overall_supported_explanation",
+    "relevance_explanation",
+    "all_relevant_sentence_keys",
+    "all_utilized_sentence_keys",
+    "trulens_groundedness",
+    "trulens_context_relevance",
+    "ragas_faithfulness",
+    "ragas_context_relevance",
+    "gpt3_adherence",
+    "gpt3_context_relevance",
+    "gpt35_utilization",
+    "relevance_score",
+    "utilization_score",
+    "completeness_score"
+  ],
+  "label_rule": "hallucinated = response sentence key is in unsupported_response_sentence_keys",
+  "label_is_binary": true,
+  "threshold": null,
+  "labels_are_llm_annotations": true,
+  "annotating_models": {
+    "gpt-4-turbo-2024-04-09": 131
+  },
+  "generation_models": {
+    "gpt-3.5-turbo-0125": 66,
+    "claude-3-haiku-20240307": 65
+  },
+  "relevant_sources_rule": "documents whose index prefixes a key in all_relevant_sentence_keys",
+  "questions_without_relevant_sources": 1,
+  "dropped_examples": {
+    "unsupported_key_not_in_response": 1
+  },
+  "counts": {
+    "questions": 131,
+    "claims": 878,
+    "hallucinated_claims": 56,
+    "supported_claims": 822,
+    "corpus_documents": 106
+  }
+}

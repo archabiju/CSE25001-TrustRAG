@@ -17,6 +17,7 @@ __pycache__/
 evaluation/benchmarks/ragtruth/raw/
 evaluation/benchmarks/ragbench/*/corpus/
 evaluation/benchmarks/ragbench/*/index/
+models/finetuned/
 
 # Console logs are reproducible; structured JSON/JSONL results are retained.
 evaluation/results/**/*.log
@@ -50,3 +51,5 @@ data/chat_history.pkl
 data/chats.pkl
 .agents/
 .claude/
+models/
+evaluation/results/logs/

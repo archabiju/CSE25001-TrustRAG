@@ -37,10 +37,17 @@ parser.add_argument(
     help="Override the number of evidence windows verified per claim.",
 )
 parser.add_argument("--nli-model", help="Override the configured NLI checkpoint.")
+parser.add_argument("--weights", type=float, nargs=3, metavar=("NLI", "BERT", "COS"),
+                    help="Override the fusion weights.")
+parser.add_argument("--thresholds", type=float, nargs=2, metavar=("HIGH", "MEDIUM"),
+                    help="Override the tri-state thresholds; MEDIUM is the hallucination cut-off.")
 parser.add_argument("--test-set", type=Path, default=ROOT / "evaluation" / "test_set.json")
 parser.add_argument("--corpus-dir", help="Corpus to index instead of the configured one.")
 parser.add_argument("--index-dir", help="Index directory to use instead of the configured one.")
 parser.add_argument("--title", default="Review 2 — measured results")
+parser.add_argument("--context", choices=("retrieved", "documents"), default="retrieved",
+                    help="Verify claims against the top-k retrieved chunks, or against every "
+                         "chunk of the item's own 'documents' (RAGBench's labelling setting).")
 ARGS = parser.parse_args()
 TEST = json.loads(ARGS.test_set.read_text())
 
@@ -55,6 +62,10 @@ if ARGS.window_top_n is not None:
     p.win_top_n = ARGS.window_top_n
 if ARGS.nli_model is not None:
     p.nli_model = ARGS.nli_model
+if ARGS.weights is not None:
+    p.w_nli, p.w_bert, p.w_cos = ARGS.weights
+if ARGS.thresholds is not None:
+    p.high_thr, p.medium_thr = ARGS.thresholds
 p.index_documents()
 p._load_models()
 if not p.faiss_store.is_loaded():
@@ -76,6 +87,10 @@ for item in TEST:
             "ndcg@5": ndcg_at_k(rel, ranked_src, 5),
             "hit@5": float(bool(set(rel) & set(ranked_src[:5]))),
         })
+    if ARGS.context == "documents":
+        docs = set(item["documents"])
+        chunks = [c for c in p.faiss_store.search(qv, k=p.faiss_store.num_chunks)
+                  if c["source_file"] in docs]
     cv = p.embedder.embed([c["text"] for c in chunks])
     xai = generate_xai_report(query=qtext, chunks=chunks, query_vector=qv, chunk_vectors=cv,
                               sentences=texts, embedder=p.embedder)
@@ -106,8 +121,9 @@ def combo(wn, wb, wc):
     tot = wn + wb + wc
     return (wn * S["nli"] + wb * S["bert"] + wc * S["cos"]) / tot
 
-def evaluate(score, thr=0.5):
+def evaluate(score, thr=None):
     """score = support (high = grounded). Positive class = hallucinated."""
+    thr = p.medium_thr if thr is None else thr
     pred = (score < thr).astype(int)
     m = precision_recall_f1(y.tolist(), pred.tolist())
     m["auroc"] = auroc(y.tolist(), (1 - score).tolist())
@@ -148,7 +164,7 @@ report = {
              "weights_nli_bert_cos": w, "thresholds": [p.high_thr, p.medium_thr],
              "eval_seconds": round(elapsed, 1), "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"),
              "test_set": str(ARGS.test_set.resolve().relative_to(ROOT)),
-             "retrieval_questions": len(retr)},
+             "retrieval_questions": len(retr), "context": ARGS.context},
     "overall": overall,
     "ablation": ablation,
     "chunk_level_baseline": baseline_chunk,
@@ -168,11 +184,11 @@ md = [f"# {ARGS.title}\n",
       f"{p.faiss_store.num_chunks}-chunk index · weights {w} · thresholds {p.high_thr}/{p.medium_thr}\n",
       "## Overall (positive class = hallucinated)\n", "| P | R | F1 | AUC-ROC | Acc |", "|---|---|---|---|---|",
       f"| {overall['precision']} | {overall['recall']} | {overall['f1']} | {overall['auroc']} | {overall['accuracy']} |\n",
-      "## Ablation\n", "| Config | P | R | F1 @0.50 | AUC | best-F1 (thr) |", "|---|---|---|---|---|---|"]
+      "## Ablation\n", f"| Config | P | R | F1 @{p.medium_thr:.2f} | AUC | best-F1 (thr) |", "|---|---|---|---|---|---|"]
 for k, m in ablation.items():
     md.append(f"| {k} | {m['precision']} | {m['recall']} | {m['f1']} | {m['auroc']} | {m['best_f1']} ({m['best_f1_thr']}) |")
 bc = baseline_chunk
-md += ["\n## Evidence windows vs whole-chunk premises (all three signals)\n", "| Premise | P | R | F1 @0.50 | AUC | best-F1 (thr) |", "|---|---|---|---|---|---|",
+md += ["\n## Evidence windows vs whole-chunk premises (all three signals)\n", f"| Premise | P | R | F1 @{p.medium_thr:.2f} | AUC | best-F1 (thr) |", "|---|---|---|---|---|---|",
        f"| whole 512-token chunk | {bc['precision']} | {bc['recall']} | {bc['f1']} | {bc['auroc']} | {bc['best_f1']} ({bc['best_f1_thr']}) |",
        f"| 2-sentence windows (shipped) | {overall['precision']} | {overall['recall']} | {overall['f1']} | {overall['auroc']} | {overall['best_f1']} ({overall['best_f1_thr']}) |"]
 md += ["\n## Tri-state distribution (% of claims)\n", "| Claim type | Supported | Weak | Hallucinated |", "|---|---|---|---|"]

@@ -1,0 +1,5623 @@
+[
+  {
+    "question": "Which viruses may not cause prolonged inflammation due to strong induction of antiviral clearance?",
+    "relevant_sources": [
+      "3e3f868e320a0c08.txt",
+      "aa83e8410e06f5d3.txt",
+      "b0f38c07ab49d858.txt"
+    ],
+    "documents": [
+      "3e3f868e320a0c08.txt",
+      "aa83e8410e06f5d3.txt",
+      "b0f38c07ab49d858.txt",
+      "b7841a2ed4113285.txt"
+    ],
+    "claims": [
+      {
+        "text": "The viruses that may not cause prolonged inflammation due to strong induction of antiviral clearance are murine norovirus, human astrovirus, and murine cytomegalovirus.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1421"
+  },
+  {
+    "question": "When was the first case of COVID-19 identified?",
+    "relevant_sources": [
+      "d4b139531be2963c.txt",
+      "08177df5a084b7b1.txt",
+      "2e1ba9c28f4363ae.txt",
+      "e065c6f5ffd2ffc4.txt"
+    ],
+    "documents": [
+      "d4b139531be2963c.txt",
+      "08177df5a084b7b1.txt",
+      "2e1ba9c28f4363ae.txt",
+      "e065c6f5ffd2ffc4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The first cases of COVID-19 were identified in the WHO European Region between 24 January and 21 February 2020.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "677"
+  },
+  {
+    "question": "How many antigens could be detected by Liew's multiplex ELISA test?",
+    "relevant_sources": [
+      "72fa3b0218edd94f.txt"
+    ],
+    "documents": [
+      "72fa3b0218edd94f.txt",
+      "f2e1cb7ff1d8c5d6.txt",
+      "bd952d9726f9b4de.txt",
+      "ef22227d8aeaab36.txt"
+    ],
+    "claims": [
+      {
+        "text": "Liew's multiplex ELISA test could detect 9 antigens.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "39"
+  },
+  {
+    "question": "What is the structure of Hantaan virus?",
+    "relevant_sources": [
+      "49df0ecbb575d038.txt",
+      "1be674205484248c.txt",
+      "e094abfca1b1a036.txt"
+    ],
+    "documents": [
+      "49df0ecbb575d038.txt",
+      "1be674205484248c.txt",
+      "e094abfca1b1a036.txt",
+      "d15e21c3cb9bce1b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The structure of Hantaan virus is spherical or ovoid, composed of 20-30% fat, >50% protein, 7% carbohydrates, and 2% RNA.",
+        "hallucinated": false
+      },
+      {
+        "text": "The genome comprises three negative sense, single-stranded RNAs that consist of the small, medium, and large segments encoding the nucleoprotein, envelope glycoproteins, and viral RNA-dependent RNA polymerase, respectively.",
+        "hallucinated": false
+      },
+      {
+        "text": "The outer membrane of Hantaan virus is composed of Gn and Gc glycoproteins.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1468"
+  },
+  {
+    "question": "How many people did SARS-CoV infect?",
+    "relevant_sources": [
+      "58ee87fb73642509.txt"
+    ],
+    "documents": [
+      "9b73effb269d5fa3.txt",
+      "9f7185c8c255de9e.txt",
+      "58ee87fb73642509.txt",
+      "9263797a146a405c.txt"
+    ],
+    "claims": [
+      {
+        "text": "SARS-CoV infected 8098 reported cases and 774 deaths in 37 countries before the epidemic was controlled.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "798"
+  },
+  {
+    "question": "What was the focus of the study?",
+    "relevant_sources": [
+      "1f0deba5298d26c4.txt",
+      "60bb3bd146f4d52d.txt",
+      "16b9b8f6ee3dacc8.txt"
+    ],
+    "documents": [
+      "1f0deba5298d26c4.txt",
+      "60bb3bd146f4d52d.txt",
+      "16b9b8f6ee3dacc8.txt",
+      "1aea1a8ca84b23a3.txt"
+    ],
+    "claims": [
+      {
+        "text": "The focus of the study was to investigate community responses to communication campaigns for influenza A (H1N1) and to provide evidence-based practical information to guide the development and delivery of key health messages for H1N1 and other health campaigns.",
+        "hallucinated": false
+      },
+      {
+        "text": "The study specifically focused on the responses of different target groups, including Māori, Pacific Peoples, children, general population, and vulnerable people with chronic conditions, to the key health messages in the 2009 and 2010 H1N1 campaigns.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1301"
+  },
+  {
+    "question": "What contributed to a large part of mammalian genomic sequence?",
+    "relevant_sources": [
+      "cab4869d599f4cf7.txt"
+    ],
+    "documents": [
+      "14940d14dff1e29d.txt",
+      "b00186ebce5f4f4e.txt",
+      "cab4869d599f4cf7.txt",
+      "ca890d408772f679.txt"
+    ],
+    "claims": [
+      {
+        "text": "The syntenic whole-genome alignments produced by the MULTIZ program contributed to a large part of the mammalian genomic sequence.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1047"
+  },
+  {
+    "question": "What is severe MARS noted for?",
+    "relevant_sources": [
+      "a8f119cf6caa354e.txt",
+      "1639cf096517b77b.txt",
+      "abc95d7fad1a7d29.txt"
+    ],
+    "documents": [
+      "a8f119cf6caa354e.txt",
+      "1639cf096517b77b.txt",
+      "abc95d7fad1a7d29.txt",
+      "eb71a511f2ca034e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Severe ARDS (acute respiratory distress syndrome) is noted for requiring adjunctive therapies such as prone positioning, inhaled nitric oxide, and extracorporeal circulation membrane oxygenation.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1191"
+  },
+  {
+    "question": "What animal models exist for both the asymptomatic carriage of PUUV and SNV?",
+    "relevant_sources": [
+      "020e9eb97401d899.txt"
+    ],
+    "documents": [
+      "020e9eb97401d899.txt",
+      "9e6e4a784d6419b0.txt",
+      "67dd24fe116ef0bb.txt",
+      "e0e41492ada41a88.txt"
+    ],
+    "claims": [
+      {
+        "text": "Animal models exist for both the asymptomatic carriage of PUUV and SNV in the bank vole Myodes glareolus and the deer mouse P. maniculatus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "635"
+  },
+  {
+    "question": "What does Clade A contain?",
+    "relevant_sources": [
+      "cd618cec8f218856.txt",
+      "29947ab9d7685c5a.txt",
+      "2615580cf96de49d.txt",
+      "7329b9fe700717d1.txt"
+    ],
+    "documents": [
+      "cd618cec8f218856.txt",
+      "29947ab9d7685c5a.txt",
+      "2615580cf96de49d.txt",
+      "7329b9fe700717d1.txt"
+    ],
+    "claims": [
+      {
+        "text": "Clade A contains 1,889 viruses from 34 countries collected from 2010 to the present.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1248"
+  },
+  {
+    "question": "What is  an example of anti-viral defense in bats?",
+    "relevant_sources": [
+      "972a95090a46966b.txt",
+      "77a02dac2f2279fa.txt",
+      "040d4339497b512a.txt"
+    ],
+    "documents": [
+      "972a95090a46966b.txt",
+      "77a02dac2f2279fa.txt",
+      "040d4339497b512a.txt",
+      "c2137a501e901285.txt"
+    ],
+    "claims": [
+      {
+        "text": "One example of an anti-viral defense in bats is the interferon pathway, which is perpetually switched on in some bat species, helping to keep viral infections in check.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1121"
+  },
+  {
+    "question": "What could be novel candidates as potent inhibitors of papain like cysteine proteases in resistant microorganisms?",
+    "relevant_sources": [
+      "feb6ee8bfc30b208.txt",
+      "e76466ccf2e758d1.txt",
+      "e76466ccf2e758d1.txt"
+    ],
+    "documents": [
+      "feb6ee8bfc30b208.txt",
+      "e76466ccf2e758d1.txt",
+      "e76466ccf2e758d1.txt",
+      "dd389533c4928bd3.txt"
+    ],
+    "claims": [
+      {
+        "text": "1-substituted pyridylimidazopyridine derivatives could be novel candidates as potent inhibitors of papain like cysteine proteases in resistant microorganisms.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "67"
+  },
+  {
+    "question": "What are exhibited in the two phases?",
+    "relevant_sources": [
+      "d40d7a2621255e16.txt"
+    ],
+    "documents": [
+      "6b664046121fc59e.txt",
+      "164e34b670ede3ce.txt",
+      "d40d7a2621255e16.txt",
+      "8cfba439dba10c1c.txt"
+    ],
+    "claims": [
+      {
+        "text": "The RNA is exhibited in the bottom, complex-enriched phase in one of the two phases.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1077"
+  },
+  {
+    "question": "How was HFRS  first brought to the attention of western medicine ?",
+    "relevant_sources": [
+      "f58c1276c2da01c5.txt"
+    ],
+    "documents": [
+      "f58c1276c2da01c5.txt",
+      "407b11ecf9448dbc.txt",
+      "b1acce26489e39a7.txt",
+      "49a156302e8659ef.txt"
+    ],
+    "claims": [
+      {
+        "text": "HFRS was first brought to the attention of western medicine in association with an outbreak that occurred among United Nations troops during the Korean conflict between 1951 and 1954, where more than 3,200 soldiers were afflicted.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "585"
+  },
+  {
+    "question": "What has been the application of phage display technology?",
+    "relevant_sources": [
+      "58a7737e7c08602f.txt",
+      "8de0a59291036b17.txt"
+    ],
+    "documents": [
+      "94691e6c32a6a62d.txt",
+      "94691e6c32a6a62d.txt",
+      "58a7737e7c08602f.txt",
+      "8de0a59291036b17.txt"
+    ],
+    "claims": [
+      {
+        "text": "The application of phage display technology has been the production of protein libraries, specific binder screening with biopanning, and the modification of the filamentous phage genome to display polypeptides as fusions to coat proteins on the virion surface.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "736"
+  },
+  {
+    "question": "Are the modern day Influenza viruses related to the 1918 Spanish Influenza virus?",
+    "relevant_sources": [
+      "12c30824fea72f5a.txt",
+      "45b00ea93902f21a.txt"
+    ],
+    "documents": [
+      "920d29c57803b48f.txt",
+      "12c30824fea72f5a.txt",
+      "d45a2feda89e1e70.txt",
+      "45b00ea93902f21a.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the given context, it is suggested that modern day Influenza viruses may be related to the 1918 Spanish Influenza virus.",
+        "hallucinated": false
+      },
+      {
+        "text": "The passages mention the origin and evolution of the 1918 influenza virus, and also discuss the possibility of a 1918-like virus circulating in Europe and North America in the 19th century.",
+        "hallucinated": false
+      },
+      {
+        "text": "Furthermore, there is a question posed about whether a 1918-like pandemic could appear again, indicating a potential relation between the 1918 virus and modern day Influenza viruses.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1628"
+  },
+  {
+    "question": "In how many cases the symptoms at diagnosis were consistent with the case definition for acute respiratory infection?",
+    "relevant_sources": [
+      "4ad282e2f41e1b92.txt",
+      "968065fe86f0cbb1.txt"
+    ],
+    "documents": [
+      "be2537257b8526aa.txt",
+      "e218cc398bea815f.txt",
+      "4ad282e2f41e1b92.txt",
+      "968065fe86f0cbb1.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage mentions that there were 323 persons who met the pneumonia case definition in the previous year, with almost all of them reporting self-reported cough and difficulty breathing for at least two days, and 2% reported only a physician's diagnosis of pneumonia.",
+        "hallucinated": false
+      },
+      {
+        "text": "This means that in 98% of the cases (323 - 2), the symptoms at diagnosis were consistent with the case definition for acute respiratory infection.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1560"
+  },
+  {
+    "question": "Which may be an occupational group with significantly higher incidence of seropositivity to MERS-CoV ?",
+    "relevant_sources": [
+      "be1b234676b6e328.txt"
+    ],
+    "documents": [
+      "be1b234676b6e328.txt",
+      "cb4f526eb2218554.txt",
+      "03c8bed2221f2eaa.txt",
+      "860d5ce9941c48a9.txt"
+    ],
+    "claims": [
+      {
+        "text": "DCs (dromedary camels) may be an occupational group with significantly higher incidence of seropositivity to MERS-CoV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1227"
+  },
+  {
+    "question": "Is there an Influenza vaccine?",
+    "relevant_sources": [
+      "b96194a009334524.txt",
+      "555fcc91c20a9c30.txt"
+    ],
+    "documents": [
+      "b96194a009334524.txt",
+      "555fcc91c20a9c30.txt",
+      "012a7aeaa363295c.txt",
+      "a15aa4e0509474b6.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, there is an Influenza vaccine, and there are also considerations for human influenza vaccination and approaches being taken to improve current limitations of influenza vaccines.",
+        "hallucinated": true
+      },
+      {
+        "text": "You can find more information on Virus-Vectored Influenza Virus Vaccines at the provided link.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1756"
+  },
+  {
+    "question": "What is a future potential of filamentous phage?",
+    "relevant_sources": [
+      "8421d49d0271822b.txt",
+      "8421d49d0271822b.txt"
+    ],
+    "documents": [
+      "0260dad98c97fefd.txt",
+      "0260dad98c97fefd.txt",
+      "8421d49d0271822b.txt",
+      "8421d49d0271822b.txt"
+    ],
+    "claims": [
+      {
+        "text": "A potential future use of filamentous phage is as elements of combination therapeutics against certain drug-resistant infections.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "766"
+  },
+  {
+    "question": "What is the treatment for MERS-COV?",
+    "relevant_sources": [
+      "67c6c3b65bcb6938.txt",
+      "4dd26e5036b08961.txt",
+      "5e49d6a96346b4fb.txt",
+      "b3f0a74d0da3baf8.txt"
+    ],
+    "documents": [
+      "67c6c3b65bcb6938.txt",
+      "4dd26e5036b08961.txt",
+      "5e49d6a96346b4fb.txt",
+      "b3f0a74d0da3baf8.txt"
+    ],
+    "claims": [
+      {
+        "text": "The treatment for MERS-CoV is supportive and symptomatic, as there is currently no specific treatment or vaccine available.",
+        "hallucinated": false
+      },
+      {
+        "text": "Supportive care, such as respiratory support, hydration, antipyretics, and infection control, is the mainstay of treatment for MERS-CoV.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, preventative actions such as hand hygiene and covering the nose and mouth during sneezing and coughing are recommended.",
+        "hallucinated": false
+      },
+      {
+        "text": "Various therapeutic options have been investigated, but no therapy of proven value currently exists.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "145"
+  },
+  {
+    "question": "What does LAIV rely on?",
+    "relevant_sources": [
+      "1e9c1d44c39edaf8.txt",
+      "1dc7df9d21740f8c.txt"
+    ],
+    "documents": [
+      "e14b7f7d62e3bab4.txt",
+      "1e9c1d44c39edaf8.txt",
+      "0cb8460d512a6a8b.txt",
+      "1dc7df9d21740f8c.txt"
+    ],
+    "claims": [
+      {
+        "text": "LAIV relies on antigenic match and the HA and NA antigens are replaced on the same schedule as the TIV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "944"
+  },
+  {
+    "question": "What percentage of population was affected?",
+    "relevant_sources": [
+      "f0dddbfbf36c32b7.txt",
+      "f42a2613f81ac60a.txt"
+    ],
+    "documents": [
+      "f0dddbfbf36c32b7.txt",
+      "3bdeceb5fc01ca47.txt",
+      "74ccc957d0cc173c.txt",
+      "f42a2613f81ac60a.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the given context, the percentage of the population affected can range from 1.88% to 11.43% in the first passage and 36.6% in the last passage.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1091"
+  },
+  {
+    "question": "Is oral swab for detecting 2019-nCOV infection, sufficient?",
+    "relevant_sources": [
+      "d0911f619c13d505.txt",
+      "5a519d2a8048d4bc.txt",
+      "d4bbadd3816be265.txt"
+    ],
+    "documents": [
+      "d0911f619c13d505.txt",
+      "cda6aa404fd16a3e.txt",
+      "5a519d2a8048d4bc.txt",
+      "d4bbadd3816be265.txt"
+    ],
+    "claims": [
+      {
+        "text": "No, the context indicates that the use of oral swabs as the sole method for detecting 2019-nCoV infection is not sufficient.",
+        "hallucinated": false
+      },
+      {
+        "text": "The passage mentions that there can be a shift from oral swab positive during early infection to anal swab positive during late infection, and it strongly suggests using viral IgM and IgG serological test to confirm an infection, considering the unreliable results from oral swabs detection.",
+        "hallucinated": false
+      },
+      {
+        "text": "Therefore, additional testing methods such as serological tests are recommended to confirm 2019-nCoV infection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1530"
+  },
+  {
+    "question": "How many people have persistent hepatitis C virus?",
+    "relevant_sources": [
+      "0811747461dc9b93.txt",
+      "ba1a4bb48f31a2b2.txt",
+      "4d9eab1bdb5b1f4e.txt",
+      "1ed477d6b8815204.txt"
+    ],
+    "documents": [
+      "0811747461dc9b93.txt",
+      "ba1a4bb48f31a2b2.txt",
+      "4d9eab1bdb5b1f4e.txt",
+      "1ed477d6b8815204.txt"
+    ],
+    "claims": [
+      {
+        "text": "Approximately 144-230 million people worldwide have persistent hepatitis C virus.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "166"
+  },
+  {
+    "question": "What was the main finding in the study?",
+    "relevant_sources": [
+      "fa4402455f205237.txt"
+    ],
+    "documents": [
+      "4fb0c1cd96bac063.txt",
+      "f8ac231fd1e8c109.txt",
+      "1e9518317ff8cd26.txt",
+      "fa4402455f205237.txt"
+    ],
+    "claims": [
+      {
+        "text": "The main finding in the study was that index subjects in the face mask arm reported wearing a mask often or always during the follow-up period, compared to the control and hand hygiene arms.",
+        "hallucinated": false
+      },
+      {
+        "text": "There was also a higher reported compliance in index subjects in the face mask group compared to household contacts.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "711"
+  },
+  {
+    "question": "What CNS functions are changed by mutations in the KATNAL1 gene?",
+    "relevant_sources": [
+      "4f8b758aa1cf694b.txt",
+      "3d43f6838c10aee5.txt",
+      "3d43f6838c10aee5.txt",
+      "b97fc759b05f4dad.txt"
+    ],
+    "documents": [
+      "4f8b758aa1cf694b.txt",
+      "3d43f6838c10aee5.txt",
+      "3d43f6838c10aee5.txt",
+      "b97fc759b05f4dad.txt"
+    ],
+    "claims": [
+      {
+        "text": "Mutations in the KATNAL1 gene lead to changes in neuronal migration, neuronal morphology, and ependymal ciliary function, resulting in behavioral deficits including in learning and memory, reaction to anxiogenic situations, and circadian rhythms.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "423"
+  },
+  {
+    "question": "What statistical tests were used to compare categorical variables?",
+    "relevant_sources": [
+      "abe9d8f1ec2f918f.txt",
+      "e7347ff456855316.txt",
+      "3e2f902fa5be19e5.txt",
+      "fc608d84ae5e9218.txt"
+    ],
+    "documents": [
+      "abe9d8f1ec2f918f.txt",
+      "e7347ff456855316.txt",
+      "3e2f902fa5be19e5.txt",
+      "fc608d84ae5e9218.txt"
+    ],
+    "claims": [
+      {
+        "text": "The statistical tests used to compare categorical variables were the Chi-square test and the Fisher exact test.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "303"
+  },
+  {
+    "question": "What is this disease  characterized by ?",
+    "relevant_sources": [
+      "9538f7d6283fe7ae.txt",
+      "42f2e04e03068b24.txt",
+      "4d842c086a050129.txt"
+    ],
+    "documents": [
+      "9538f7d6283fe7ae.txt",
+      "a66817958517431a.txt",
+      "42f2e04e03068b24.txt",
+      "4d842c086a050129.txt"
+    ],
+    "claims": [
+      {
+        "text": "The disease is characterized by symmetric proximal weakness, the presence of characteristic rashes, and other systemic features.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1370"
+  },
+  {
+    "question": "How do these exact processes ultimately restrict viral infectivity?",
+    "relevant_sources": [
+      "7f85c41b198cda4e.txt",
+      "f2b5132446c6a9e2.txt",
+      "bf3d80793c3c5dcd.txt",
+      "45098cdd804b7d8e.txt"
+    ],
+    "documents": [
+      "7f85c41b198cda4e.txt",
+      "f2b5132446c6a9e2.txt",
+      "bf3d80793c3c5dcd.txt",
+      "45098cdd804b7d8e.txt"
+    ],
+    "claims": [
+      {
+        "text": "These processes ultimately restrict viral infectivity by triggering a legion of cellular defense and antiviral systems, inducing inflammatory factors and activating innate and adaptive immunity.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, these mechanisms include the activation of direct antiviral activity against the replicative stages of viruses, targeting common pathways or structures that are essential for viral replication.",
+        "hallucinated": false
+      },
+      {
+        "text": "This evolutionary arms race between countermeasures and species-specific factors ultimately prevent effective viral envelope clustering, decrease fluidity and imposes rigidity, and induce an outward membrane curvature that opposes the forces exerted by viral fusion machinery, ultimately inhibiting the ins and outs of HIV replication and restricting viral infectivity.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1585"
+  },
+  {
+    "question": "What are the ages of the patients in this study?",
+    "relevant_sources": [
+      "102d365b8d67cb59.txt",
+      "0d149cec67160647.txt",
+      "8e9faeaf2b75c39b.txt",
+      "99797ee2badab6aa.txt"
+    ],
+    "documents": [
+      "102d365b8d67cb59.txt",
+      "0d149cec67160647.txt",
+      "8e9faeaf2b75c39b.txt",
+      "99797ee2badab6aa.txt"
+    ],
+    "claims": [
+      {
+        "text": "The ages of the patients in the study range from 10 months to 109 years old, with the median ages being 31 months, 53.2 years, 56.7 years, 36.7 years, and 61 years.",
+        "hallucinated": true
+      },
+      {
+        "text": "The study also mentions a significant number of patients being in the age group of 21 to 40 years and a majority of cases occurring in patients aged 65 years and older.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "191"
+  },
+  {
+    "question": "What types of viruses can be diagnosed through serological testing?",
+    "relevant_sources": [
+      "ac07b1a494e297b8.txt",
+      "81b76f29353baaee.txt"
+    ],
+    "documents": [
+      "ac07b1a494e297b8.txt",
+      "a73b1c9818aeec8e.txt",
+      "81b76f29353baaee.txt",
+      "2e69db57eaffff6b.txt"
+    ],
+    "claims": [
+      {
+        "text": "Old World arenaviruses and New World arenaviruses can be diagnosed through serological testing.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "226"
+  },
+  {
+    "question": "What was used to measure the performance of the NINA heaters?",
+    "relevant_sources": [
+      "b26840c10eda22b4.txt",
+      "51b8619643c07e53.txt",
+      "2a95d59190cd6ea3.txt"
+    ],
+    "documents": [
+      "b26840c10eda22b4.txt",
+      "51b8619643c07e53.txt",
+      "2a95d59190cd6ea3.txt",
+      "7c8f80e01611730e.txt"
+    ],
+    "claims": [
+      {
+        "text": "The performance of the NINA heaters was measured by comparing replicate temperature profiles, demonstrating the ability to support isothermal nucleic acid amplification assays, and showing minimal variation in temperature from run to run within the reaction tubes.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "300"
+  },
+  {
+    "question": "How does COVID19 get spread?",
+    "relevant_sources": [
+      "b504006816f8d7d8.txt",
+      "772a6acd7e7ccd83.txt",
+      "78a1ea2acf5a9ab8.txt"
+    ],
+    "documents": [
+      "b504006816f8d7d8.txt",
+      "772a6acd7e7ccd83.txt",
+      "78a1ea2acf5a9ab8.txt",
+      "68ea810ce15f3b2e.txt"
+    ],
+    "claims": [
+      {
+        "text": "COVID-19 is suspected to be spread through contact with infected respiratory secretions, close contact with an infected person, and potentially through faecal-oral transmission.",
+        "hallucinated": false
+      },
+      {
+        "text": "It can also be transmitted through large respiratory droplets and fine particle aerosols.",
+        "hallucinated": false
+      },
+      {
+        "text": "There have been instances of sustained human-to-human transmission across generations of cases.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1728"
+  },
+  {
+    "question": "Why does the claim lack any scientific  basis?",
+    "relevant_sources": [
+      "187cda9bf28fe726.txt",
+      "f572a37cba7ed6c4.txt",
+      "4390b24b547d49c2.txt"
+    ],
+    "documents": [
+      "187cda9bf28fe726.txt",
+      "f572a37cba7ed6c4.txt",
+      "43565a48e9b2baeb.txt",
+      "4390b24b547d49c2.txt"
+    ],
+    "claims": [
+      {
+        "text": "The claim lacks any scientific basis because there is no credible evidence supporting the claims of the laboratory engineering of SARS-CoV-2, as stated in the passages from the provided sources.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "549"
+  },
+  {
+    "question": "What is the likely period of under-reporting?",
+    "relevant_sources": [
+      "eed2e43a6cf27991.txt",
+      "bd854a6cc198e9a8.txt",
+      "85c5356ff11260d1.txt"
+    ],
+    "documents": [
+      "eed2e43a6cf27991.txt",
+      "bd854a6cc198e9a8.txt",
+      "85c5356ff11260d1.txt",
+      "17c082edb3e57dd1.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the information provided, the likely period of under-reporting is during the initial stages of the outbreak, as there is a mention of considering various schemes of underreporting and the possibility of overreporting, which suggests that the reporting patterns were not accurate at the beginning of the outbreak.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1663"
+  },
+  {
+    "question": "What conditions are considered lower respiratory tract infections?",
+    "relevant_sources": [
+      "a0280cf0e1b95091.txt",
+      "22b9a41802259885.txt",
+      "1726a72726543b7b.txt"
+    ],
+    "documents": [
+      "a0280cf0e1b95091.txt",
+      "0f1adc8a30b94f75.txt",
+      "22b9a41802259885.txt",
+      "1726a72726543b7b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The conditions considered lower respiratory tract infections include acute bronchiolitis, pneumonia, bronchopneumonia, and acute bronchitis due to various specified and unspecified organisms.",
+        "hallucinated": false
+      },
+      {
+        "text": "These infections are often caused by viruses such as respiratory syncytial virus (RSV), influenza viruses, parainfluenza viruses, rhinovirus, and adenovirus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "157"
+  },
+  {
+    "question": "hen did Asian genotype emerge?",
+    "relevant_sources": [
+      "668e9bb6fa2d819c.txt",
+      "5b2e8c822ba83441.txt",
+      "c8bda99b2cbe2e48.txt"
+    ],
+    "documents": [
+      "668e9bb6fa2d819c.txt",
+      "5b2e8c822ba83441.txt",
+      "c8bda99b2cbe2e48.txt",
+      "a5d20d507832bb26.txt"
+    ],
+    "claims": [
+      {
+        "text": "The Asian genotype emerged between 1998 and 2007.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1070"
+  },
+  {
+    "question": "What was the prevalence of Coronavirus OC 229 E/NL63 in clinical subjects in Ilorin, Nigeria?",
+    "relevant_sources": [
+      "a279fc983b2363b6.txt",
+      "cf9d0d568705e639.txt"
+    ],
+    "documents": [
+      "f12ff4e39f81da3a.txt",
+      "a279fc983b2363b6.txt",
+      "1863c49655fac684.txt",
+      "cf9d0d568705e639.txt"
+    ],
+    "claims": [
+      {
+        "text": "Coronavirus OC 229 E/NL63 was detected in 12.5% of the clinical subjects in Ilorin, Nigeria.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "235"
+  },
+  {
+    "question": "What is the  relation between the new2019-nCOV and the conserved orf8?",
+    "relevant_sources": [
+      "36901571e30daf83.txt",
+      "fc9bb97ec3298f3e.txt",
+      "962955a30aac0960.txt"
+    ],
+    "documents": [
+      "36901571e30daf83.txt",
+      "fc9bb97ec3298f3e.txt",
+      "80dd50e191a3df17.txt",
+      "962955a30aac0960.txt"
+    ],
+    "claims": [
+      {
+        "text": "The new 2019-nCoV orf8 is distant from the conserved orf8, which triggers intracellular stress pathways and activates NLRP3 inflammasomes, but this is absent in the novel orf8 of 2019-nCoV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1709"
+  },
+  {
+    "question": "What is the effect of chronic airway inflammatory disease  in patients?",
+    "relevant_sources": [
+      "2a45a3d6ddcc5c71.txt",
+      "9c4825b5637956d6.txt",
+      "5c4daa40db54d026.txt",
+      "ed009be6c52e8d0b.txt"
+    ],
+    "documents": [
+      "2a45a3d6ddcc5c71.txt",
+      "9c4825b5637956d6.txt",
+      "5c4daa40db54d026.txt",
+      "ed009be6c52e8d0b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The effect of chronic airway inflammatory disease in patients includes airway inflammation leading to complications such as coughing, wheezing, and shortness of breath, which greatly affect the patients' quality of life.",
+        "hallucinated": false
+      },
+      {
+        "text": "The disease can manifest in both the upper airway and lower airway, with treatment and management varying greatly in efficacy due to the complexity and heterogeneity of the disease.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, exacerbations of the disease, defined as worsening of symptoms, can further complicate the condition.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1411"
+  },
+  {
+    "question": "What is neo-virology?",
+    "relevant_sources": [
+      "175289b10d15c1e0.txt"
+    ],
+    "documents": [
+      "175289b10d15c1e0.txt",
+      "15c073321d830ce5.txt",
+      "0df05311b162af46.txt",
+      "3ac9db69766c4f2e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Neo-virology is an emerging field engaged in cataloguing and characterising the biodiversity of host-virus interactions through a global consortium.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1615"
+  },
+  {
+    "question": "What has this focus on mammalian defences and pathologies sidelined?",
+    "relevant_sources": [
+      "b2146fbc5b8e463c.txt",
+      "b572d6e849053bf4.txt"
+    ],
+    "documents": [
+      "16b192086192211d.txt",
+      "b2146fbc5b8e463c.txt",
+      "b572d6e849053bf4.txt",
+      "8a759fcc51feea27.txt"
+    ],
+    "claims": [
+      {
+        "text": "The focus on mammalian defences and pathologies has sidelined the study of host-pathogen interactions in non-mammalian organisms, such as Drosophila, and the potential insights that could be gained from studying them.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1610"
+  },
+  {
+    "question": "How do some respiratory viruses spread?",
+    "relevant_sources": [
+      "3e8d3da6b89dd59b.txt",
+      "3e8d3da6b89dd59b.txt",
+      "44ec4c2768d83e69.txt",
+      "13f3ce985363d0cc.txt"
+    ],
+    "documents": [
+      "3e8d3da6b89dd59b.txt",
+      "3e8d3da6b89dd59b.txt",
+      "44ec4c2768d83e69.txt",
+      "13f3ce985363d0cc.txt"
+    ],
+    "claims": [
+      {
+        "text": "Some respiratory viruses, such as rhinoviruses and influenza A viruses, can spread through direct contact, indirect contact, respiratory droplets, or aerosols.",
+        "hallucinated": false
+      },
+      {
+        "text": "For example, rhinoviruses can survive on hands for several hours, allowing for easy human-to-human transmission through contact with contaminated hands.",
+        "hallucinated": false
+      },
+      {
+        "text": "Influenza A viruses can be transmitted through respiratory droplets or aerosols, with aerosol transmission allowing for infection at a greater distance from the source.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1354"
+  },
+  {
+    "question": "What's the recommended procedure to disinfect at CT scanner after a COVID-19 exposure?",
+    "relevant_sources": [
+      "3ea8d848a0f7c9d2.txt",
+      "14d4699e0008ae2a.txt",
+      "4789758273950a68.txt",
+      "42915abf7334865f.txt"
+    ],
+    "documents": [
+      "3ea8d848a0f7c9d2.txt",
+      "14d4699e0008ae2a.txt",
+      "4789758273950a68.txt",
+      "42915abf7334865f.txt"
+    ],
+    "claims": [
+      {
+        "text": "The recommended procedure to disinfect a CT scanner after a COVID-19 exposure involves sterilization procedures, noncontaminated CT disinfection procedures, and immediate disinfection of the imaging equipment after the examination.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1261"
+  },
+  {
+    "question": "What is a lockdown?",
+    "relevant_sources": [
+      "d9137438a948d88d.txt"
+    ],
+    "documents": [
+      "838d2d32a0bbc75c.txt",
+      "838d2d32a0bbc75c.txt",
+      "838d2d32a0bbc75c.txt",
+      "d9137438a948d88d.txt"
+    ],
+    "claims": [
+      {
+        "text": "A lockdown is the implementation of strict restrictions and measures to limit people's movement and activities in order to control the spread of infections, such as the one mentioned in the given context.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1511"
+  },
+  {
+    "question": "What genotype causes truncation of the IFITM3 protein?",
+    "relevant_sources": [
+      "417fce7980adcee2.txt",
+      "a0e3e78b8a9117ee.txt",
+      "4ffcd1d890c99b31.txt",
+      "9d245a892e05ce6b.txt"
+    ],
+    "documents": [
+      "417fce7980adcee2.txt",
+      "a0e3e78b8a9117ee.txt",
+      "4ffcd1d890c99b31.txt",
+      "9d245a892e05ce6b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The genotype that causes truncation of the IFITM3 protein is the CC genotype of the single nucleotide polymorphism (SNP) rs12252.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1475"
+  },
+  {
+    "question": "What is the conclusion of this study?",
+    "relevant_sources": [
+      "4629b89161640020.txt",
+      "356415d0e47b1cac.txt"
+    ],
+    "documents": [
+      "a6b7dc13ce1dd2db.txt",
+      "5371f6497ca03208.txt",
+      "4629b89161640020.txt",
+      "356415d0e47b1cac.txt"
+    ],
+    "claims": [
+      {
+        "text": "The conclusion of this study is that any conclusions drawn from the study should be considered tentative and further research is needed to explore the complexities involved in the way in which the framing of risk messages impacts on people's reactions.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "383"
+  },
+  {
+    "question": "Among whom are the coronaviruses distributed?",
+    "relevant_sources": [
+      "4c9c3d4ce583d15e.txt",
+      "78a1ea2acf5a9ab8.txt"
+    ],
+    "documents": [
+      "ed6426f772bf2f42.txt",
+      "961b5fa81c61de46.txt",
+      "4c9c3d4ce583d15e.txt",
+      "78a1ea2acf5a9ab8.txt"
+    ],
+    "claims": [
+      {
+        "text": "The coronaviruses are distributed among birds, farm animals, pets, camels, and bats, in which they primarily cause respiratory and gastrointestinal disease.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "452"
+  },
+  {
+    "question": "What is the transmission of MERS-CoV is defined as?",
+    "relevant_sources": [
+      "78cb3712b446dc25.txt",
+      "d3fe40d02cd849fd.txt",
+      "9817db490e3b92b5.txt"
+    ],
+    "documents": [
+      "78cb3712b446dc25.txt",
+      "d3fe40d02cd849fd.txt",
+      "5fd484f04d110217.txt",
+      "9817db490e3b92b5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The transmission of MERS-CoV is defined as sporadic, intra-familial, often healthcare associated, inefficient, and requiring close and prolonged contact.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1237"
+  },
+  {
+    "question": "What animals do gamma and delta coronavirus mainly infect?",
+    "relevant_sources": [
+      "ca6cb856d07a133f.txt"
+    ],
+    "documents": [
+      "b40e544169e3a471.txt",
+      "ca6cb856d07a133f.txt",
+      "f01f927c437e08c3.txt",
+      "6aab09f97541d8a1.txt"
+    ],
+    "claims": [
+      {
+        "text": "Gamma and delta coronaviruses mainly infect birds, but some can also infect mammals.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "283"
+  },
+  {
+    "question": "What intestinal factors may reduce the effectiveness of orally-administered immunizations?",
+    "relevant_sources": [
+      "d970df095bceed7d.txt",
+      "8354ef5e12dbf1be.txt",
+      "d427a3ee03dccdeb.txt"
+    ],
+    "documents": [
+      "d970df095bceed7d.txt",
+      "8354ef5e12dbf1be.txt",
+      "c2a6ddae707b0fd3.txt",
+      "d427a3ee03dccdeb.txt"
+    ],
+    "claims": [
+      {
+        "text": "Intestinal factors such as the local intestinal response and the presence of bacteria in the gut may reduce the effectiveness of orally-administered immunizations.",
+        "hallucinated": true
+      },
+      {
+        "text": "The local response elicited by oral vaccination prevents bacteria from colonizing the small intestine and the colon, and the presence of bacteria in the gut may affect the growth and clearance of the vaccine strain.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "668"
+  },
+  {
+    "question": "Which Western European country is estimated to have the lowest attack rate?",
+    "relevant_sources": [
+      "5ea961d66b52d23d.txt",
+      "8fe1397897d4937d.txt",
+      "0fd95c0718b6900c.txt"
+    ],
+    "documents": [
+      "5ea961d66b52d23d.txt",
+      "8fe1397897d4937d.txt",
+      "0fd95c0718b6900c.txt",
+      "8c0df7d1bc6ba576.txt"
+    ],
+    "claims": [
+      {
+        "text": "Germany.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1492"
+  },
+  {
+    "question": "Is there any evidence that MERS-CoV is a virus of pandemic concern?",
+    "relevant_sources": [
+      "e17a3e468a345097.txt",
+      "ae7cbc9f9d653a55.txt",
+      "67c6c3b65bcb6938.txt",
+      "9d77b3d74d12f819.txt"
+    ],
+    "documents": [
+      "e17a3e468a345097.txt",
+      "ae7cbc9f9d653a55.txt",
+      "67c6c3b65bcb6938.txt",
+      "9d77b3d74d12f819.txt"
+    ],
+    "claims": [
+      {
+        "text": "No, there is no evidence that MERS-CoV is a virus of pandemic concern.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1257"
+  },
+  {
+    "question": "What is the Hepatitis C virus?",
+    "relevant_sources": [
+      "2376e2fb2e56436c.txt",
+      "0811747461dc9b93.txt",
+      "4d9eab1bdb5b1f4e.txt",
+      "62a3ac9e6afb45af.txt"
+    ],
+    "documents": [
+      "2376e2fb2e56436c.txt",
+      "0811747461dc9b93.txt",
+      "4d9eab1bdb5b1f4e.txt",
+      "62a3ac9e6afb45af.txt"
+    ],
+    "claims": [
+      {
+        "text": "The Hepatitis C virus is an enveloped positive sense single-stranded RNA virus that infects millions of people worldwide.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is a major cause of chronic liver disease, cirrhosis, and hepatocellular carcinoma, and is associated with a large economic cost and burden to society.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "165"
+  },
+  {
+    "question": "How can present systems of surveillance be used?",
+    "relevant_sources": [
+      "e8b4f3c7cd3d8281.txt",
+      "08343223887bc2a8.txt",
+      "4baf833d761df9ba.txt",
+      "b2d3afeccb789ff8.txt"
+    ],
+    "documents": [
+      "e8b4f3c7cd3d8281.txt",
+      "08343223887bc2a8.txt",
+      "4baf833d761df9ba.txt",
+      "b2d3afeccb789ff8.txt"
+    ],
+    "claims": [
+      {
+        "text": "Present systems of surveillance can be used to generate easily interpretable outputs, analyze surveillance data using models to extract maximal information, identify novel or emergent pathogens, and promptly alert health authorities, and provide useful information to public health authorities to better plan appropriate prevention and control measures.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1580"
+  },
+  {
+    "question": "What will the review focus on?",
+    "relevant_sources": [
+      "b011a21247c045c2.txt",
+      "47eacf822b0e6a0e.txt",
+      "98644b5659f2984d.txt"
+    ],
+    "documents": [
+      "b011a21247c045c2.txt",
+      "f90bb85a4f07c8c5.txt",
+      "47eacf822b0e6a0e.txt",
+      "98644b5659f2984d.txt"
+    ],
+    "claims": [
+      {
+        "text": "The review will focus on identifying gaps and areas of wealth in the public health review literature, including the availability of reviews in different topic areas, the quality of reviews, and visitor interest in the topic areas.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the review will aim to improve the overall quality of systematic reviews in all public health topic areas.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1394"
+  },
+  {
+    "question": "What are the most common methods of inhaled delivery of medications?",
+    "relevant_sources": [
+      "4d712aea94b22437.txt"
+    ],
+    "documents": [
+      "4d712aea94b22437.txt",
+      "a076f2eec826d932.txt",
+      "310a952dd0d609ad.txt",
+      "6647e7cb8541d7a5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The most common methods of inhaled delivery of medications are metered dose inhalers (MDIs) and dry powder inhalers.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "69"
+  },
+  {
+    "question": "What methods exist for detecting multiple antigens simultaneously in a one-sample, laboratory test?",
+    "relevant_sources": [
+      "3a1b3b5e0306089c.txt",
+      "72fa3b0218edd94f.txt",
+      "f12620d415fde5e4.txt",
+      "b9b69face0b107dc.txt"
+    ],
+    "documents": [
+      "3a1b3b5e0306089c.txt",
+      "72fa3b0218edd94f.txt",
+      "f12620d415fde5e4.txt",
+      "b9b69face0b107dc.txt"
+    ],
+    "claims": [
+      {
+        "text": "Some methods for detecting multiple antigens simultaneously in a one-sample laboratory test include two-dimensional gel electrophoresis, protein chip, mass spectrometry, suspension array technology, antibody arrays, microarray ELISA, lateral flow test strips, and multiplex antibody detection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "38"
+  },
+  {
+    "question": "What was the case fatality rate?",
+    "relevant_sources": [
+      "3fd63906899e3692.txt",
+      "f65ecc96f6441ab5.txt",
+      "cc100324937b5044.txt"
+    ],
+    "documents": [
+      "6688fb06ce960f46.txt",
+      "3fd63906899e3692.txt",
+      "f65ecc96f6441ab5.txt",
+      "cc100324937b5044.txt"
+    ],
+    "claims": [
+      {
+        "text": "In the given context, the case fatality rates were:",
+        "hallucinated": false
+      },
+      {
+        "text": "- 0.37% in the base scenario, and 2.5% in the reasonable worst-case scenario for pandemic influenza.",
+        "hallucinated": false
+      },
+      {
+        "text": "- 0.1% for tuberculosis in the USA.",
+        "hallucinated": false
+      },
+      {
+        "text": "- 5% for pneumococcal pneumonia and 59% for pneumococcal meningitis in children under 5 years of age.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "823"
+  },
+  {
+    "question": "What makes phage display technology useful for other applications?",
+    "relevant_sources": [
+      "1b3136504f5a6068.txt",
+      "1b3136504f5a6068.txt",
+      "94691e6c32a6a62d.txt",
+      "94691e6c32a6a62d.txt"
+    ],
+    "documents": [
+      "1b3136504f5a6068.txt",
+      "1b3136504f5a6068.txt",
+      "94691e6c32a6a62d.txt",
+      "94691e6c32a6a62d.txt"
+    ],
+    "claims": [
+      {
+        "text": "The unique physicochemical properties of the phage, in combination with modular display of peptides and proteins with known binding specificity, have spawned novel materials with diverse applications.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the unusual biophysical properties of filamentous phage can be exploited in the study of structures of other macromolecules, such as partially ordering DNA, RNA, proteins, and other biomolecules for measurement of dipolar coupling interactions in NMR spectroscopy.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "737"
+  },
+  {
+    "question": "How many people were affected as of Feb. 10, 2020?",
+    "relevant_sources": [],
+    "documents": [
+      "3528f9a8f53fd60b.txt",
+      "b1028a07c483e9c0.txt",
+      "94dbdc67eeb0b43f.txt",
+      "fca21d9c6278bb37.txt"
+    ],
+    "claims": [
+      {
+        "text": "The given pieces of context do not provide information on the number of people affected as of Feb. 10, 2020.",
+        "hallucinated": false
+      },
+      {
+        "text": "Therefore, we cannot answer the question based on the provided context.",
+        "hallucinated": false
+      },
+      {
+        "text": "We would need additional information to determine the number of people affected as of that specific date.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "543"
+  },
+  {
+    "question": "What are examples of proinflammatory cytokines?",
+    "relevant_sources": [
+      "dac287a31d7be7ee.txt",
+      "3fb146f960a6afc3.txt",
+      "dd4355da0e52c0d9.txt",
+      "2ca9a4ea30401d39.txt"
+    ],
+    "documents": [
+      "dac287a31d7be7ee.txt",
+      "3fb146f960a6afc3.txt",
+      "dd4355da0e52c0d9.txt",
+      "2ca9a4ea30401d39.txt"
+    ],
+    "claims": [
+      {
+        "text": "Examples of proinflammatory cytokines mentioned in the passages include MCP-1, TNF-α, IL-1β, IL-6, IL12p70, and IL-10.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "902"
+  },
+  {
+    "question": "Who is at greater risk of dying from COVID19?",
+    "relevant_sources": [
+      "3c0e33bcad88790a.txt",
+      "2fae6460c62b48a9.txt",
+      "db11937e20d6e63d.txt"
+    ],
+    "documents": [
+      "3c0e33bcad88790a.txt",
+      "2fae6460c62b48a9.txt",
+      "9213073ccfbfbe9a.txt",
+      "db11937e20d6e63d.txt"
+    ],
+    "claims": [
+      {
+        "text": "Older people and people with severe chronic conditions are at higher risk of developing serious COVID-19 illness, which can increase the risk of serious illness and death.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1726"
+  },
+  {
+    "question": "What factors make bacterial and viral co-infections so lethal?",
+    "relevant_sources": [
+      "bb78c07c0fa0ef14.txt",
+      "bb78c07c0fa0ef14.txt",
+      "b1daec9e0928d7e1.txt",
+      "5e48c1dc6c3d93b5.txt"
+    ],
+    "documents": [
+      "bb78c07c0fa0ef14.txt",
+      "bb78c07c0fa0ef14.txt",
+      "b1daec9e0928d7e1.txt",
+      "5e48c1dc6c3d93b5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The synergy between bacterial and viral infectious agents is related to a variety of factors, including epithelial barrier damage, exaggerated innate immune response, and cytokine storm.",
+        "hallucinated": false
+      },
+      {
+        "text": "These factors contribute to enhanced morbidity and mortality in co-infections of the respiratory tract.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "881"
+  },
+  {
+    "question": "How was the contaminated area connected to the CT room and other facilities?",
+    "relevant_sources": [
+      "09be2cf1eea6dbb2.txt"
+    ],
+    "documents": [
+      "815a4613ec6513aa.txt",
+      "83ce44fc10eff455.txt",
+      "09be2cf1eea6dbb2.txt",
+      "af6ccbd894d71aba.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage does not provide specific information on how the contaminated area was connected to the CT room and other facilities.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1271"
+  },
+  {
+    "question": "What is the basic reproduction number (R 0)?",
+    "relevant_sources": [
+      "8af0109264f730c3.txt",
+      "74ee806fc1bba03e.txt",
+      "58b852fe054cb314.txt",
+      "0273e11050ea68eb.txt"
+    ],
+    "documents": [
+      "8af0109264f730c3.txt",
+      "74ee806fc1bba03e.txt",
+      "58b852fe054cb314.txt",
+      "0273e11050ea68eb.txt"
+    ],
+    "claims": [
+      {
+        "text": "The basic reproduction number (R 0) is a widely used epidemiological measurement that represents the average number of secondary infections generated by a single primary case in a fully susceptible population.",
+        "hallucinated": false
+      },
+      {
+        "text": "If R 0 > 1, then the disease can invade an otherwise susceptible population and persist, whereas if R 0 < 1, the disease cannot successfully invade and will die out.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is used to measure the transmission potential of a given population and is important for assessing the effectiveness of different intervention strategies in controlling the spread of diseases.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1241"
+  },
+  {
+    "question": "What causes Q fever?",
+    "relevant_sources": [
+      "4112ded4ff4b3fa5.txt"
+    ],
+    "documents": [
+      "4112ded4ff4b3fa5.txt",
+      "22bcb8357be11234.txt",
+      "a1668c18d17b0e86.txt",
+      "93be17ca7a44a2e1.txt"
+    ],
+    "claims": [
+      {
+        "text": "Q fever is caused by Coxiella burnetii, a small, gram-negative obligate intracellular bacterium.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "217"
+  },
+  {
+    "question": "Which is the major surface and attachment glycoprotein on influenza virus?",
+    "relevant_sources": [
+      "29596e61c5008a3a.txt",
+      "8cef7923d58636b8.txt",
+      "90c5127d3c552c63.txt"
+    ],
+    "documents": [
+      "29596e61c5008a3a.txt",
+      "f5a6e5f1f14d3a74.txt",
+      "8cef7923d58636b8.txt",
+      "90c5127d3c552c63.txt"
+    ],
+    "claims": [
+      {
+        "text": "The major surface and attachment glycoprotein on the influenza virus is the Hemagglutinin (HA) glycoprotein.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "929"
+  },
+  {
+    "question": "What happens after  host infection?",
+    "relevant_sources": [
+      "db257050b8b7cacc.txt",
+      "4e5d6d103636164d.txt"
+    ],
+    "documents": [
+      "db257050b8b7cacc.txt",
+      "eaa1d9fe553d3337.txt",
+      "4e5d6d103636164d.txt",
+      "17660b896781ff3b.txt"
+    ],
+    "claims": [
+      {
+        "text": "After host infection, the IFI27 expression steadily increases in humans, reaching the highest level at 108.5 hours post-infection.",
+        "hallucinated": false
+      },
+      {
+        "text": "In mice, the expression of Ifi27 increases at day 3 post-infection and then declines on day 5 post-infection in most strains.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1086"
+  },
+  {
+    "question": "Why  have bats received attention in recent years?",
+    "relevant_sources": [
+      "0e181d6a79e0faa0.txt",
+      "eb303fac332a8ec1.txt",
+      "3622d3bb6cc285bd.txt"
+    ],
+    "documents": [
+      "0e181d6a79e0faa0.txt",
+      "eb303fac332a8ec1.txt",
+      "3622d3bb6cc285bd.txt",
+      "da62d3b0e4432829.txt"
+    ],
+    "claims": [
+      {
+        "text": "Bats have received attention in recent years due to their diversity, their potential as reservoirs for pathogens, and their interactions with humans and other animals, raising concerns about public health and disease ecology.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1114"
+  },
+  {
+    "question": "What is the result of all species tests of phage particles?",
+    "relevant_sources": [
+      "f197409182c52672.txt",
+      "3f7b0d367d306776.txt"
+    ],
+    "documents": [
+      "f197409182c52672.txt",
+      "3f7b0d367d306776.txt",
+      "dd4bfd10e9c066d9.txt",
+      "e9bb36ad4cbcec30.txt"
+    ],
+    "claims": [
+      {
+        "text": "The result of all species tests of phage particles is that they were quantified via serial dilution and titering on host lawns.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "760"
+  },
+  {
+    "question": "What is the transmission of MERS-CoV is defined as?",
+    "relevant_sources": [
+      "78cb3712b446dc25.txt",
+      "d3fe40d02cd849fd.txt",
+      "9817db490e3b92b5.txt"
+    ],
+    "documents": [
+      "78cb3712b446dc25.txt",
+      "d3fe40d02cd849fd.txt",
+      "5fd484f04d110217.txt",
+      "9817db490e3b92b5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The transmission of MERS-CoV is defined as sporadic, intra-familial, often healthcare associated, inefficient, and requiring close and prolonged contact.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1239"
+  },
+  {
+    "question": "How many genotypes of CHIKV have been isilated?",
+    "relevant_sources": [
+      "f78a7397079c9b5e.txt"
+    ],
+    "documents": [
+      "f686b34504b3a539.txt",
+      "f78a7397079c9b5e.txt",
+      "3fff72297051d469.txt",
+      "8f726eae5c076ff1.txt"
+    ],
+    "claims": [
+      {
+        "text": "Three genotypes of CHIKV have been isolated: Asian, East/Central/South African, and West African.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1069"
+  },
+  {
+    "question": "What is the added protection of NDV vector?",
+    "relevant_sources": [
+      "5c29871a194eb6c1.txt",
+      "8c428ca571286668.txt"
+    ],
+    "documents": [
+      "5c29871a194eb6c1.txt",
+      "04e98fd9b576b586.txt",
+      "2b6fe935453773c4.txt",
+      "8c428ca571286668.txt"
+    ],
+    "claims": [
+      {
+        "text": "The added protection of NDV vector is that it can induce immunity against both NDV and influenza virus, and it can be easily administered to poultry through various methods such as nasal spray, drinking water, or ocular drops.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "995"
+  },
+  {
+    "question": "How may this \"Achilles Heel\" be safely targeted?",
+    "relevant_sources": [
+      "3db6c185f609276a.txt",
+      "7203ff338dd13b55.txt",
+      "bddf783956357dca.txt",
+      "68ad37b909bc7ea9.txt"
+    ],
+    "documents": [
+      "3db6c185f609276a.txt",
+      "7203ff338dd13b55.txt",
+      "bddf783956357dca.txt",
+      "68ad37b909bc7ea9.txt"
+    ],
+    "claims": [
+      {
+        "text": "The \"Achilles Heel\" of poor bioavailability to bone cells and undesired uptake of the drug by calcitonin receptors in tissues other than bone may be safely targeted by the antibody-mediated \"universal\" osteoclast targeting platform using calcitonin as a model drug.",
+        "hallucinated": false
+      },
+      {
+        "text": "This drug-delivery strategy aims to directly target and deliver antiresorptive agents to osteoclast cells, providing a solution to the limitations in drug efficacy and bioavailability.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1588"
+  },
+  {
+    "question": "What are IFV infection shown to do?",
+    "relevant_sources": [
+      "b5befe3a152d0bca.txt",
+      "9d275335f9ea084d.txt"
+    ],
+    "documents": [
+      "5ed7ca6b006392ce.txt",
+      "b5befe3a152d0bca.txt",
+      "b91e552ac0e1dcca.txt",
+      "9d275335f9ea084d.txt"
+    ],
+    "claims": [
+      {
+        "text": "IFV infections are shown to induce sufficient amounts of type I IFNs at an early point during infection, which is crucial for protective effects and increased survival after lethal viral challenges.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, IFV infections can also induce CD4 + T cells to secrete phagocyte-activating type 1 cytokines like IFN-γ, which contribute to intracellular antimicrobial defense.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1450"
+  },
+  {
+    "question": "What was demonstrated in deriving the equation for R 0?",
+    "relevant_sources": [
+      "8146be0dea0989f9.txt",
+      "48c5a05b8f5527d5.txt",
+      "454db2cc03499741.txt"
+    ],
+    "documents": [
+      "8146be0dea0989f9.txt",
+      "48c5a05b8f5527d5.txt",
+      "993365dd82fee46b.txt",
+      "454db2cc03499741.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage demonstrates the derivation of the equation for R 0 and the sensitivity of R 0 to dispersion in the underlying distributions.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1135"
+  },
+  {
+    "question": "What is the 5-year survival rate for colorectal cancer patients?",
+    "relevant_sources": [],
+    "documents": [
+      "eac293e5b6307cf7.txt",
+      "57a26219692467cd.txt",
+      "29b2ac8aee2a3d14.txt",
+      "297e3127e47a7744.txt"
+    ],
+    "claims": [
+      {
+        "text": "The provided context does not contain information about the 5-year survival rate for colorectal cancer patients.",
+        "hallucinated": false
+      },
+      {
+        "text": "Therefore, it is not possible to answer the question based on the given passages.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "378"
+  },
+  {
+    "question": "What is the Newcastle disease virus?",
+    "relevant_sources": [
+      "9256c500cbc5f02e.txt"
+    ],
+    "documents": [
+      "9256c500cbc5f02e.txt",
+      "66ba561994087703.txt",
+      "bdfc4423642bf955.txt",
+      "8e89e169430f4854.txt"
+    ],
+    "claims": [
+      {
+        "text": "The Newcastle disease virus is an avian paramyxovirus type I that causes a serious disease in chickens and other birds known as ND.",
+        "hallucinated": false
+      },
+      {
+        "text": "It has caused several outbreaks in poultry and domestic pigeons in the last four decades, leading to the development of new vaccines and vaccination protocols.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "991"
+  },
+  {
+    "question": "What do the bats do instead?",
+    "relevant_sources": [
+      "da62d3b0e4432829.txt",
+      "da62d3b0e4432829.txt",
+      "8634ce0d9878029d.txt",
+      "8634ce0d9878029d.txt"
+    ],
+    "documents": [
+      "da62d3b0e4432829.txt",
+      "da62d3b0e4432829.txt",
+      "8634ce0d9878029d.txt",
+      "8634ce0d9878029d.txt"
+    ],
+    "claims": [
+      {
+        "text": "The bats are attracted to fruits and engage in roosting and feeding behavior.",
+        "hallucinated": false
+      },
+      {
+        "text": "Their nocturnal habits limit the diversity of hosts they can interact with.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1117"
+  },
+  {
+    "question": "What  did the first report on adenovirus as a vector demonstrate?",
+    "relevant_sources": [
+      "f4f26c6469aa6ba0.txt"
+    ],
+    "documents": [
+      "f4f26c6469aa6ba0.txt",
+      "ef8205b36b721a47.txt",
+      "f281c45e4a91a3f2.txt",
+      "657cd1a189f7af5b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The first report on adenovirus as a vector demonstrated its ability to stimulate both innate and adaptive immune responses and induce both T and B cell responses.",
+        "hallucinated": true
+      },
+      {
+        "text": "Adenovirus vectors have been extensively examined as a delivery vector in several preclinical and clinical studies for infectious diseases.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "959"
+  },
+  {
+    "question": "What is France's estimated mean percentage [95% credible interval] of total population infected as of 28th March?",
+    "relevant_sources": [
+      "8c0df7d1bc6ba576.txt"
+    ],
+    "documents": [
+      "8c0df7d1bc6ba576.txt",
+      "63c6ff3e53cc4f0c.txt",
+      "b5f11bcf83409d1b.txt",
+      "0fd95c0718b6900c.txt"
+    ],
+    "claims": [
+      {
+        "text": "The estimated mean percentage of the total population infected in France as of 28th March is 3.0% with a 95% credible interval.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1495"
+  },
+  {
+    "question": "How many COVID deaths occurred in Chinese mainland as of March 11th?",
+    "relevant_sources": [
+      "6fd8cbcc3600a764.txt"
+    ],
+    "documents": [
+      "6fd8cbcc3600a764.txt",
+      "a036f89b044a371b.txt",
+      "8991bad2da3abe2b.txt",
+      "b78161e9fd6db8e5.txt"
+    ],
+    "claims": [
+      {
+        "text": "As of March 11th, there were 3,169 deaths due to COVID-19 in mainland China.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1281"
+  },
+  {
+    "question": "What is Reunion Island?",
+    "relevant_sources": [
+      "9156c61cc2e8bbe8.txt",
+      "ba05e7d5709eb143.txt"
+    ],
+    "documents": [
+      "9156c61cc2e8bbe8.txt",
+      "4a2f9a4cd4817981.txt",
+      "ba05e7d5709eb143.txt",
+      "70b69e2a877e87f2.txt"
+    ],
+    "claims": [
+      {
+        "text": "Reunion Island is a French overseas department located in the southwestern Indian Ocean, between Madagascar and Mauritius.",
+        "hallucinated": false
+      },
+      {
+        "text": "It has a population of 850,000 and benefits from a healthcare system similar to mainland France.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "517"
+  },
+  {
+    "question": "How do the S1 subunits compare with that of SARS-likeCOV and human SARS-COV?",
+    "relevant_sources": [
+      "fe18e223bddc54a7.txt",
+      "cbe347117b217c84.txt"
+    ],
+    "documents": [
+      "469827cd0ac7c38d.txt",
+      "fe18e223bddc54a7.txt",
+      "cbe347117b217c84.txt",
+      "e67dd68682a4ead2.txt"
+    ],
+    "claims": [
+      {
+        "text": "The S1 subunit of 2019-nCoV shares around 70% identity with those of two bat SARS-like CoVs and human SARS-CoV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1696"
+  },
+  {
+    "question": "What percentage of newborns were infected from their mother?",
+    "relevant_sources": [
+      "772a3bdca191ca2a.txt",
+      "2b2c91db1b6b33d5.txt"
+    ],
+    "documents": [
+      "2d1ab0fde4e90dbf.txt",
+      "772a3bdca191ca2a.txt",
+      "8ef6bd33cd6291fe.txt",
+      "2b2c91db1b6b33d5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage does not specifically mention the percentage of newborns infected from their mother.",
+        "hallucinated": true
+      },
+      {
+        "text": "However, it does mention that nearly two-thirds of pregnant women living with HIV in the Middle East and North Africa passed the virus onto their infants in the year 2015.",
+        "hallucinated": false
+      },
+      {
+        "text": "This indicates a high percentage of infants being infected with HIV from their mothers.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1097"
+  },
+  {
+    "question": "How does MERS-CoV compare with SARS-CoV?",
+    "relevant_sources": [
+      "99ef3dfc8e01a54f.txt",
+      "533cd4e494b2d1f6.txt",
+      "20b050b655f46c14.txt",
+      "55689faf5b0b166d.txt"
+    ],
+    "documents": [
+      "99ef3dfc8e01a54f.txt",
+      "533cd4e494b2d1f6.txt",
+      "20b050b655f46c14.txt",
+      "55689faf5b0b166d.txt"
+    ],
+    "claims": [
+      {
+        "text": "MERS-CoV and SARS-CoV have some clinical similarities but also significant differences.",
+        "hallucinated": false
+      },
+      {
+        "text": "MERS-CoV has a higher prevalence of fatal cases among older males with underlying comorbidities, while SARS-CoV spreads more rapidly between hosts.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, MERS-CoV has a lower transmission rate, and it is more easily contained compared to SARS-CoV.",
+        "hallucinated": false
+      },
+      {
+        "text": "MERS-CoV also causes kidney failure, unlike SARS-CoV, and has a delayed innate antiviral response.",
+        "hallucinated": false
+      },
+      {
+        "text": "The two viruses also have different receptors leading to different cellular tropism.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1183"
+  },
+  {
+    "question": "What has increased hand washing?",
+    "relevant_sources": [
+      "eede6e243b0f0112.txt",
+      "98f5d9953b1994c6.txt",
+      "3513601d58d38b90.txt"
+    ],
+    "documents": [
+      "eede6e243b0f0112.txt",
+      "98f5d9953b1994c6.txt",
+      "4eb8b286bba48f51.txt",
+      "3513601d58d38b90.txt"
+    ],
+    "claims": [
+      {
+        "text": "The recent novel influenza outbreak and educational programs or promotional advertisements/pamphlets have increased handwashing.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1742"
+  },
+  {
+    "question": "What structural proteins are coded by Rotavirus?",
+    "relevant_sources": [
+      "78a925b2cf39fabb.txt",
+      "87ef5d950c2767be.txt",
+      "19ed9d7a697e1f91.txt"
+    ],
+    "documents": [
+      "78a925b2cf39fabb.txt",
+      "87ef5d950c2767be.txt",
+      "4739b3f6bb92bd99.txt",
+      "19ed9d7a697e1f91.txt"
+    ],
+    "claims": [
+      {
+        "text": "Rotavirus codes for four major structural proteins: VP4, VP6, VP7, and VP8*.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "438"
+  },
+  {
+    "question": "What is Koch's third postulate?",
+    "relevant_sources": [
+      "ab007adcdaa6095c.txt",
+      "78bddbe87ac71c91.txt"
+    ],
+    "documents": [
+      "ab007adcdaa6095c.txt",
+      "d77f540344a129eb.txt",
+      "cf8a5ed1f1967792.txt",
+      "78bddbe87ac71c91.txt"
+    ],
+    "claims": [
+      {
+        "text": "The third postulate of Koch's guidelines is that the microbe occurs in no other disease as a fortuitous and nonpathogenic parasite.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "727"
+  },
+  {
+    "question": "What followup is needed to confirm the results of the current study?",
+    "relevant_sources": [
+      "feb4c91e80ec19fe.txt"
+    ],
+    "documents": [
+      "0113fab3592fc8f7.txt",
+      "f9645a933535d704.txt",
+      "feb4c91e80ec19fe.txt",
+      "24ad805448777d2f.txt"
+    ],
+    "claims": [
+      {
+        "text": "The follow-up needed to confirm the results of the current study is to conduct studies with larger sample sizes.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "305"
+  },
+  {
+    "question": "What was the read coverage for the E-30 genome in this study?",
+    "relevant_sources": [
+      "64b5e21f22721f0a.txt"
+    ],
+    "documents": [
+      "64b5e21f22721f0a.txt",
+      "0830390a7d299f6c.txt",
+      "063c1024905abf54.txt",
+      "18d62971b0ed5d02.txt"
+    ],
+    "claims": [
+      {
+        "text": "The average read coverage for the E-30 genome in this study was 260-fold.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "267"
+  },
+  {
+    "question": "As an RNA-binding protein that engages the hairpin termini of the genomic segments, what does the N-protein of hantavirus do?",
+    "relevant_sources": [
+      "87327534c860ce83.txt"
+    ],
+    "documents": [
+      "87327534c860ce83.txt",
+      "70b0dfb858380f95.txt",
+      "8e419067b1afff06.txt",
+      "f2850156ee1e4566.txt"
+    ],
+    "claims": [
+      {
+        "text": "The N-protein of hantavirus, as an RNA-binding protein, engages the hairpin termini of the genomic segments with high affinity, limiting the access of the RNA to host nucleases and helping to render viral replication a closed process within the cytoplasm.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "602"
+  },
+  {
+    "question": "For how long were the cells infected before analysis?",
+    "relevant_sources": [
+      "a0f7f9e607e19a8d.txt",
+      "82506a3b55c84f10.txt"
+    ],
+    "documents": [
+      "a0f7f9e607e19a8d.txt",
+      "82506a3b55c84f10.txt",
+      "cce9663b72a10e4e.txt",
+      "6c74e794e3ef6b3a.txt"
+    ],
+    "claims": [
+      {
+        "text": "The cells were infected for 24 hours before analysis in the first and second passage, and for 2 hours before analysis in the third passage.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1042"
+  },
+  {
+    "question": "What is the size of a flavivirus?",
+    "relevant_sources": [
+      "c377608dc11f0772.txt",
+      "211e654e02d226ae.txt",
+      "03708ea09de59731.txt"
+    ],
+    "documents": [
+      "c377608dc11f0772.txt",
+      "211e654e02d226ae.txt",
+      "49df0ecbb575d038.txt",
+      "03708ea09de59731.txt"
+    ],
+    "claims": [
+      {
+        "text": "The size of a flavivirus is approximately 11 kb.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "429"
+  },
+  {
+    "question": "What does the study suggest would make healthcare workers more willing to care for patients during an Ebola virus outbreak?",
+    "relevant_sources": [
+      "3080487bdc27d1f1.txt",
+      "99744ca8302b578b.txt",
+      "aa663ffc2225ab02.txt"
+    ],
+    "documents": [
+      "3080487bdc27d1f1.txt",
+      "99744ca8302b578b.txt",
+      "d9c8a8a5e87f45a9.txt",
+      "aa663ffc2225ab02.txt"
+    ],
+    "claims": [
+      {
+        "text": "The study suggests that healthcare workers would be more willing to care for patients during an Ebola virus outbreak if they were assured or guaranteed that they and their families would be taken care of in case of death or while taking care of an EVD case.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the study also suggests that providing an insurance package for healthcare workers who agree to work in EVD treatment centers would make them more willing to accept the risk.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1109"
+  },
+  {
+    "question": "In non-flying mammals, what what would be elicited by IFN expression upon viral infection?",
+    "relevant_sources": [
+      "7cb8a984cac1868f.txt"
+    ],
+    "documents": [
+      "7cb8a984cac1868f.txt",
+      "7ffbbb96e9fc68dd.txt",
+      "be5d292e740d4900.txt",
+      "dc76f4e3e6542ff8.txt"
+    ],
+    "claims": [
+      {
+        "text": "In non-flying mammals, constitutive IFN expression would likely elicit widespread inflammation and concomitant immunopathology upon viral infection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1116"
+  },
+  {
+    "question": "What has been correlated with the pathogenicity of the H5N1 infection?",
+    "relevant_sources": [
+      "bac099d7455e2d41.txt",
+      "eea773f7e678dadd.txt",
+      "df7089540a9ba9a7.txt",
+      "effe97cb9be81788.txt"
+    ],
+    "documents": [
+      "bac099d7455e2d41.txt",
+      "eea773f7e678dadd.txt",
+      "df7089540a9ba9a7.txt",
+      "effe97cb9be81788.txt"
+    ],
+    "claims": [
+      {
+        "text": "The pathogenicity of the H5N1 infection has been correlated with various factors, including viral replication overwhelming the host immune system, specific amino acid substitutions in PB2, and exposure to poultry.",
+        "hallucinated": true
+      },
+      {
+        "text": "It has also been noted that comorbidities are a major risk for death from the H5N1 virus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "344"
+  },
+  {
+    "question": "What is the effect of host immune response to the delivery vector on the efficacy of vaccination?",
+    "relevant_sources": [
+      "3bcd989f0b66c884.txt",
+      "16efb7f36f1a9479.txt",
+      "694a6755daa7eb2d.txt",
+      "a43dba6567053d9f.txt"
+    ],
+    "documents": [
+      "3bcd989f0b66c884.txt",
+      "16efb7f36f1a9479.txt",
+      "694a6755daa7eb2d.txt",
+      "a43dba6567053d9f.txt"
+    ],
+    "claims": [
+      {
+        "text": "The effect of host immune response to the delivery vector on the efficacy of vaccination varies.",
+        "hallucinated": false
+      },
+      {
+        "text": "Some studies indicate that pre-existing immunity to the delivery vector may decrease immune responses against the delivered antigens, particularly impacting humoral responses and CD8+ responses.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, repeated immunization with the same vaccine and dose may counteract the negative impact and lead to higher priming of naive T cells against the delivered antigen.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, controlling pre-host evolution of the vaccine vector may be a feasible way to limit within-host evolution and minimize the loss of immunity from vaccine evolution.",
+        "hallucinated": false
+      },
+      {
+        "text": "For viral vectors, cell-mediated immunity may have a more pronounced impact, often resulting in a reduction in subsequent immune response, especially with common viral vectors like Ad which many people have immunological memory against.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "658"
+  },
+  {
+    "question": "What are both IFV and RSV infections shown to do?",
+    "relevant_sources": [
+      "2d74a9cdd9707eb7.txt",
+      "9024c5ce55be0a65.txt",
+      "8d1574a7e7013608.txt",
+      "25731b43b7996cac.txt"
+    ],
+    "documents": [
+      "2d74a9cdd9707eb7.txt",
+      "9024c5ce55be0a65.txt",
+      "8d1574a7e7013608.txt",
+      "25731b43b7996cac.txt"
+    ],
+    "claims": [
+      {
+        "text": "Both IFV and RSV infections are shown to trigger cytokine responses and affect immune responses.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1449"
+  },
+  {
+    "question": "What compartments were the host animals divided into?",
+    "relevant_sources": [
+      "f0f160d457f7589b.txt"
+    ],
+    "documents": [
+      "a43cb27fda5be9d6.txt",
+      "8d5c3c8050e96d15.txt",
+      "f0f160d457f7589b.txt",
+      "ce741059f56e6987.txt"
+    ],
+    "claims": [
+      {
+        "text": "The host animals were divided into various infectious compartments based on their viral forms and the presence of the full genome.",
+        "hallucinated": false
+      },
+      {
+        "text": "Without the full genome, there is no completion of the viral cycle and no systemic infection is possible.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1304"
+  },
+  {
+    "question": "What was the range of genomic sequencing depths?",
+    "relevant_sources": [
+      "d5cbe1046c9ee295.txt"
+    ],
+    "documents": [
+      "7fde6f82bbfe4f6a.txt",
+      "d5cbe1046c9ee295.txt",
+      "5bf2eff2801395e3.txt",
+      "a7723fb81beb704d.txt"
+    ],
+    "claims": [
+      {
+        "text": "The range of genomic sequencing depths mentioned in the passages is approximately 400x to 1000x coverage.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "778"
+  },
+  {
+    "question": "Approximately how many people died during the 1918-1919 influenza pandemic?",
+    "relevant_sources": [
+      "f16dd8f480395be8.txt",
+      "55d7a24e0d99998f.txt",
+      "af9e9c95c477239e.txt"
+    ],
+    "documents": [
+      "f16dd8f480395be8.txt",
+      "55d7a24e0d99998f.txt",
+      "4d8e8c04fec169e4.txt",
+      "af9e9c95c477239e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Between 21 and 25 million people died of influenza worldwide during the 1918-1919 influenza pandemic.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1752"
+  },
+  {
+    "question": "Why did the T20/N36 complex not show a typical alpha helical conformation?",
+    "relevant_sources": [
+      "5f3c7ebb38dee7a2.txt"
+    ],
+    "documents": [
+      "16c4bd9c2fbe8169.txt",
+      "972725258b764110.txt",
+      "ab80d16395844f78.txt",
+      "5f3c7ebb38dee7a2.txt"
+    ],
+    "claims": [
+      {
+        "text": "The T20/N36 complex did not show a typical alpha helical conformation due to the absence of Mg 2+, which caused the TSS to unfold in a specific order, leading to a different conformation.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "717"
+  },
+  {
+    "question": "What is Bacillus subtilis?",
+    "relevant_sources": [
+      "a5ed3b44fb4cbd00.txt",
+      "e3c4f93715b38f75.txt",
+      "22311a250a8de829.txt"
+    ],
+    "documents": [
+      "a5ed3b44fb4cbd00.txt",
+      "e3c4f93715b38f75.txt",
+      "337d72636c7ca040.txt",
+      "22311a250a8de829.txt"
+    ],
+    "claims": [
+      {
+        "text": "Bacillus subtilis is a species of bacteria that has been shown to be effective in the prevention and/or treatment of intestinal diseases such as diarrhea, colitis, irritable bowel syndrome, irritable bowel disease, and colorectal cancer.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is also a part of the normal intestinal microbiome and has been found in the healthy human gastrointestinal tract.",
+        "hallucinated": true
+      },
+      {
+        "text": "Bacillus subtilis produces surfactins, fengycins, and iturins, which have antimicrobial and antiviral properties.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "669"
+  },
+  {
+    "question": "What was the purpose of the search?",
+    "relevant_sources": [
+      "c59960db831bca57.txt",
+      "edb8b3b8a015aa5b.txt",
+      "b4d77d1a43a5843d.txt"
+    ],
+    "documents": [
+      "c59960db831bca57.txt",
+      "edb8b3b8a015aa5b.txt",
+      "2df0c75d72dcebd5.txt",
+      "b4d77d1a43a5843d.txt"
+    ],
+    "claims": [
+      {
+        "text": "The purpose of the search was to monitor diseases and track trends in the pilot study area, Guangdong Province, and to examine the predictive effects of the revised search volume.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "831"
+  },
+  {
+    "question": "The accumulation of what molecule hinders phagocytic activity in T cells?",
+    "relevant_sources": [
+      "23611e53eb3edadf.txt",
+      "92f76a5599d23b63.txt"
+    ],
+    "documents": [
+      "23611e53eb3edadf.txt",
+      "92f76a5599d23b63.txt",
+      "2842fbc38f638d57.txt",
+      "227fb480653c11f3.txt"
+    ],
+    "claims": [
+      {
+        "text": "The accumulation of IL-10 hinders phagocytic activity in T cells.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "160"
+  },
+  {
+    "question": "What was the primary threatening clinical finding in patients infected with SARS-CoV and MERS-CoV?",
+    "relevant_sources": [
+      "046b8bf855c8830f.txt",
+      "fd6203c8926a37e9.txt"
+    ],
+    "documents": [
+      "df701780e8be883e.txt",
+      "046b8bf855c8830f.txt",
+      "914f6e5d9002c169.txt",
+      "fd6203c8926a37e9.txt"
+    ],
+    "claims": [
+      {
+        "text": "The primary threatening clinical finding in patients infected with SARS-CoV and MERS-CoV is the development of pneumonia, which may progress to acute respiratory distress syndrome, multiorgan failure, and death in a significant percentage of those infected.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "801"
+  },
+  {
+    "question": "What was the performance of the vaccine candidates?",
+    "relevant_sources": [
+      "bd334b70391df32c.txt",
+      "aef9e84772883e98.txt",
+      "7c5fa43cfe6487ae.txt"
+    ],
+    "documents": [
+      "1e6542d08cda94d7.txt",
+      "bd334b70391df32c.txt",
+      "aef9e84772883e98.txt",
+      "7c5fa43cfe6487ae.txt"
+    ],
+    "claims": [
+      {
+        "text": "The vaccine candidates demonstrated acceptable safety profiles and induced immune responses in a significant percentage of participants, with some variability in response rates and durability depending on the vaccine and dosage.",
+        "hallucinated": false
+      },
+      {
+        "text": "Some participants also experienced side effects such as fever and arthritis after vaccination.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "848"
+  },
+  {
+    "question": "What  are the existing practices in detecting  genetic material of viruses?",
+    "relevant_sources": [
+      "b876074428553371.txt",
+      "3270d92442d2e53c.txt",
+      "f100e5155ea680da.txt"
+    ],
+    "documents": [
+      "b876074428553371.txt",
+      "3270d92442d2e53c.txt",
+      "f100e5155ea680da.txt",
+      "f100e5155ea680da.txt"
+    ],
+    "claims": [
+      {
+        "text": "The existing practices in detecting genetic material of viruses include reverse transcription-polymerase chain reaction (RT-PCR), real-time RT-PCR, reverse transcription loop-mediated isothermal amplification (RT-LAMP), and deep sequencing.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "869"
+  },
+  {
+    "question": "What vaccinia vectors were created to address safety concerns?",
+    "relevant_sources": [
+      "cc548b04b850cb15.txt",
+      "6a6ddb96404dbcc3.txt",
+      "c2f1e9c318b03123.txt"
+    ],
+    "documents": [
+      "cc548b04b850cb15.txt",
+      "3be339ac7e2186f0.txt",
+      "6a6ddb96404dbcc3.txt",
+      "c2f1e9c318b03123.txt"
+    ],
+    "claims": [
+      {
+        "text": "The modified vaccinia virus Ankara strain and the New York vaccinia virus were developed to address safety concerns with vaccinia virus vectors.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1000"
+  },
+  {
+    "question": "What does ANFIS offer?",
+    "relevant_sources": [
+      "1e53cc1bf425f133.txt",
+      "5d4efdd01943f38a.txt"
+    ],
+    "documents": [
+      "0800d5220f365114.txt",
+      "3fe425a7e41a041c.txt",
+      "1e53cc1bf425f133.txt",
+      "5d4efdd01943f38a.txt"
+    ],
+    "claims": [
+      {
+        "text": "ANFIS offers flexibility in determining nonlinearity in time series data and combines the properties of both artificial neural networks and fuzzy logic systems.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "453"
+  },
+  {
+    "question": "What complications are associated with CHIKV?",
+    "relevant_sources": [
+      "95766cd2ea9eb60a.txt",
+      "266612a4c2df2cf8.txt",
+      "f9c30add216184da.txt"
+    ],
+    "documents": [
+      "95766cd2ea9eb60a.txt",
+      "e4c67956c483de97.txt",
+      "266612a4c2df2cf8.txt",
+      "f9c30add216184da.txt"
+    ],
+    "claims": [
+      {
+        "text": "Complications associated with CHIKV include respiratory failure, cardiovascular decompensation, meningoencephalitis, severe acute hepatitis, severe cutaneous effects, other central nervous system problems, and kidney failure.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1085"
+  },
+  {
+    "question": "What  are the attractive features of the PIV5 vector?",
+    "relevant_sources": [
+      "a3f83527daa023a0.txt",
+      "bd4bb93d79c7f6b0.txt",
+      "6aed115326288965.txt",
+      "5f4d9c83e0be13e6.txt"
+    ],
+    "documents": [
+      "a3f83527daa023a0.txt",
+      "bd4bb93d79c7f6b0.txt",
+      "6aed115326288965.txt",
+      "5f4d9c83e0be13e6.txt"
+    ],
+    "claims": [
+      {
+        "text": "Some of the attractive features of the PIV5 vector include:",
+        "hallucinated": false
+      },
+      {
+        "text": "- Stable RNA genome and no DNA phase in virus replication cycle, reducing concerns of host genome integration or modification",
+        "hallucinated": false
+      },
+      {
+        "text": "- Ability to be grown to very high titers in mammalian vaccine cell culture substrates",
+        "hallucinated": false
+      },
+      {
+        "text": "- Not causing clinical disease in humans",
+        "hallucinated": false
+      },
+      {
+        "text": "- No cytopathic effects, allowing for extended culture and harvest of vaccine",
+        "hallucinated": false
+      },
+      {
+        "text": "- Broad tissue and cell tropism, infecting many cell types, tissues, and species without causing clinical disease",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "997"
+  },
+  {
+    "question": "Which Human Coronavirus showed species specific clinical characteristics of its infection?",
+    "relevant_sources": [
+      "875d33ad971dc866.txt"
+    ],
+    "documents": [
+      "875d33ad971dc866.txt",
+      "8d50bb9f4c84e034.txt",
+      "2f2f3499d67724d1.txt",
+      "4566e997cf891282.txt"
+    ],
+    "claims": [
+      {
+        "text": "HCoV‐HKU1 is the Human Coronavirus that showed species-specific clinical characteristics of its infection, specifically with a higher severity of gastrointestinal symptoms on the fourth day of illness.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "25"
+  },
+  {
+    "question": "When was the Email  published?",
+    "relevant_sources": [
+      "b6835054a580d606.txt",
+      "05aec394c5496fdc.txt"
+    ],
+    "documents": [
+      "12cdb45ac8d7a4be.txt",
+      "b6835054a580d606.txt",
+      "05aec394c5496fdc.txt",
+      "b10b3b3918b96ff3.txt"
+    ],
+    "claims": [
+      {
+        "text": "The given context does not provide a specific date for when the email was published.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1174"
+  },
+  {
+    "question": "How does the presence of DC-SIGNR affect the MTCT of HIV-1?",
+    "relevant_sources": [
+      "64d20f4321c6ced3.txt",
+      "a18a1e0247b0037b.txt"
+    ],
+    "documents": [
+      "faa2034138895e9f.txt",
+      "64d20f4321c6ced3.txt",
+      "a18a1e0247b0037b.txt",
+      "6086edb651c83222.txt"
+    ],
+    "claims": [
+      {
+        "text": "The presence of DC-SIGNR at the maternal-fetal interface and its interaction with HIV-1 can influence mother-to-child transmission (MTCT) of HIV-1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Specific genetic variants of DC-SIGNR have been identified as being associated with increased risks of HIV transmission, and these variants affect both the level and type of DC-SIGNR transcripts produced in the placenta.",
+        "hallucinated": false
+      },
+      {
+        "text": "This suggests that the presence and genetic variants of DC-SIGNR can impact the likelihood of MTCT of HIV-1.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "3"
+  },
+  {
+    "question": "What are MicroRNAs(miRNA)?",
+    "relevant_sources": [
+      "4e9ea56c6516d060.txt",
+      "ec1fea37f7607778.txt",
+      "abdc7409c06aa56f.txt"
+    ],
+    "documents": [
+      "4e9ea56c6516d060.txt",
+      "ec1fea37f7607778.txt",
+      "6c5e583fb8a29886.txt",
+      "abdc7409c06aa56f.txt"
+    ],
+    "claims": [
+      {
+        "text": "MicroRNAs (miRNA) are small, single-stranded RNA molecules of approximately 22 nucleotides, which play a pivotal role in gene regulation by repressing or degrading target mRNA and participate in various cellular processes, including cell growth, differentiation, apoptosis, homeostasis, and tumorigenesis.",
+        "hallucinated": false
+      },
+      {
+        "text": "They are also involved in the regulation of virus invasion and are an important regulatory pathway that regulates up to a third of human genes.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1445"
+  },
+  {
+    "question": "Which patients were excluded from the study?",
+    "relevant_sources": [
+      "6dd7bc41acaef6de.txt",
+      "93e886bff1074b7d.txt"
+    ],
+    "documents": [
+      "6dd7bc41acaef6de.txt",
+      "93e886bff1074b7d.txt",
+      "3abf8f644cda1c70.txt",
+      "1951a80daa0d002b.txt"
+    ],
+    "claims": [
+      {
+        "text": "Patients excluded from the study were those who were unwilling or unable to give consent, under 18 yrs of age, pregnant, with advanced directive to withhold or withdraw life-sustaining treatment, admitted for palliative care only, and not eligible for enrolment.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, studies in homogeneous PICU populations reporting diagnosis-related outcome in particular but not intensive care treatment, and studies evaluating mortality only, were also excluded.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "331"
+  },
+  {
+    "question": "Which city has had has had more MERS cases than any other region of the KSA ?",
+    "relevant_sources": [
+      "dba1c9318ac39335.txt"
+    ],
+    "documents": [
+      "0fa0fe4951fc6a7a.txt",
+      "dba1c9318ac39335.txt",
+      "cac556f0c58e8aa4.txt",
+      "ac7d656ca1d1f60b.txt"
+    ],
+    "claims": [
+      {
+        "text": "Riyadh has had more MERS cases than any other region of the KSA.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1251"
+  },
+  {
+    "question": "What is carageenan?",
+    "relevant_sources": [
+      "ddf8d48d719d567e.txt"
+    ],
+    "documents": [
+      "ddf8d48d719d567e.txt",
+      "df3b748c82da2cc5.txt",
+      "b09a214b6f0b4871.txt",
+      "72a0341816444215.txt"
+    ],
+    "claims": [
+      {
+        "text": "Carrageenan is a high molecular weight sulfated polymer derived from red seaweed that has been extensively used in food, cosmetic and pharmaceutical industry and is generally recognized as safe by the FDA.",
+        "hallucinated": false
+      },
+      {
+        "text": "It has three main forms: kappa, iota, and lambda, which differ in their degree of sulfation, solubility, and gelling properties.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "495"
+  },
+  {
+    "question": "What is a Hantavirus?",
+    "relevant_sources": [
+      "e8378f116ac8d42c.txt",
+      "ec4a894303e0a2dd.txt",
+      "2aa70e7416181626.txt",
+      "16be0e4edd0f83f4.txt"
+    ],
+    "documents": [
+      "e8378f116ac8d42c.txt",
+      "ec4a894303e0a2dd.txt",
+      "2aa70e7416181626.txt",
+      "16be0e4edd0f83f4.txt"
+    ],
+    "claims": [
+      {
+        "text": "A Hantavirus is a virus that is primarily transmitted by rodents through their urine, feces, and saliva, as well as the aerosols produced by them.",
+        "hallucinated": false
+      },
+      {
+        "text": "It can cause severe pathologies in humans, such as hemorrhagic fever with renal syndrome and hantavirus cardiopulmonary syndrome.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1533"
+  },
+  {
+    "question": "What have the studies on NP shown for the protection against influenza challege?",
+    "relevant_sources": [
+      "d9735c221df2ca73.txt",
+      "c282f73966a0cd2b.txt",
+      "bf11a0d3e60b62b8.txt"
+    ],
+    "documents": [
+      "d9735c221df2ca73.txt",
+      "c282f73966a0cd2b.txt",
+      "647dab691bf5828e.txt",
+      "bf11a0d3e60b62b8.txt"
+    ],
+    "claims": [
+      {
+        "text": "The studies on NP have shown that NP-specific CD8 T-cell responses may be directly correlated to protection against homologous influenza virus infection, and that mucosal vaccination with rAd/NP can confer complete protection against lethal homologous virus challenge.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, protection against heterosubtypic influenza virus infection may also be correlated to NP-specific CTL response.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1009"
+  },
+  {
+    "question": "How many known species of Rotavirus exist?",
+    "relevant_sources": [
+      "dcb41a34f96fe88f.txt",
+      "2aaf56a90f954065.txt"
+    ],
+    "documents": [
+      "dcb41a34f96fe88f.txt",
+      "2aaf56a90f954065.txt",
+      "66cccf455e8e271d.txt",
+      "422fca1185f0c230.txt"
+    ],
+    "claims": [
+      {
+        "text": "At least 9 known species of Rotavirus have been identified.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "436"
+  },
+  {
+    "question": "What is archazolid?",
+    "relevant_sources": [
+      "e4527850b506da41.txt",
+      "9b9f9f33aa314e78.txt",
+      "44150d5f0b57d4e3.txt"
+    ],
+    "documents": [
+      "e4527850b506da41.txt",
+      "9b9f9f33aa314e78.txt",
+      "44150d5f0b57d4e3.txt",
+      "44150d5f0b57d4e3.txt"
+    ],
+    "claims": [
+      {
+        "text": "Archazolid is a highly potent and specific inhibitor of v-ATPases, first isolated from the myxobacterium Archangium gephyra, with biological activity comparable to the v-ATPase inhibitors bafilomycin and concanamycin.",
+        "hallucinated": false
+      },
+      {
+        "text": "It can be used as a tool to study the consequences of v-ATPase inhibition and as a lead for drug development, as well as has shown interesting pharmacological effects in cancer research.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "468"
+  },
+  {
+    "question": "What can RNA sequencing be used to monitor?",
+    "relevant_sources": [
+      "d300b6ce39a96eff.txt",
+      "09384f4e73ee798e.txt",
+      "26552985e180dcc4.txt",
+      "3ea2da14dd1b8291.txt"
+    ],
+    "documents": [
+      "d300b6ce39a96eff.txt",
+      "09384f4e73ee798e.txt",
+      "26552985e180dcc4.txt",
+      "3ea2da14dd1b8291.txt"
+    ],
+    "claims": [
+      {
+        "text": "RNA sequencing can be used to monitor transcripts that may not be in the existing genomic annotation, allowing the search for novel transcripts, and even identification of SNPs and other variants, as well as for transcriptome profiling in cancers such as breast cancer, gastrointestinal tumors, and prostate cancer.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "790"
+  },
+  {
+    "question": "When is SSA generally employed?",
+    "relevant_sources": [
+      "e2ba19208eec9922.txt"
+    ],
+    "documents": [
+      "e2ba19208eec9922.txt",
+      "5c15cf20b30967db.txt",
+      "f5efd5e65f3bf442.txt",
+      "7c8ea4f3aebbbd8a.txt"
+    ],
+    "claims": [
+      {
+        "text": "SSA is generally employed for optimization and forecasting, as mentioned in the passage \"Optimization Method for Forecasting Confirmed Cases of COVID-19 in China.\"",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "447"
+  },
+  {
+    "question": "What are the most common DNA-based techniques for detecting viruses?",
+    "relevant_sources": [
+      "3270d92442d2e53c.txt",
+      "55c49bf741972c4b.txt",
+      "5d0d2b2684517ae5.txt",
+      "9dfdf7ccd276a583.txt"
+    ],
+    "documents": [
+      "3270d92442d2e53c.txt",
+      "55c49bf741972c4b.txt",
+      "5d0d2b2684517ae5.txt",
+      "9dfdf7ccd276a583.txt"
+    ],
+    "claims": [
+      {
+        "text": "The most common DNA-based techniques for detecting viruses are RT-PCR, multiplex PCR, and nucleic acid amplification techniques such as PCR and probe amplification.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "724"
+  },
+  {
+    "question": "What protein is in the critical path of immunity and cytokine expression?",
+    "relevant_sources": [
+      "1cde1fba13d156cd.txt",
+      "cea96d2c669ac899.txt",
+      "ca0f5963ed976543.txt",
+      "b0d5b8bc9bea7eed.txt"
+    ],
+    "documents": [
+      "1cde1fba13d156cd.txt",
+      "cea96d2c669ac899.txt",
+      "ca0f5963ed976543.txt",
+      "b0d5b8bc9bea7eed.txt"
+    ],
+    "claims": [
+      {
+        "text": "The proteins in the critical path of immunity and cytokine expression are IL-4, IL-13, IL-10, IFN-c, and TNF-a.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "918"
+  },
+  {
+    "question": "What is the mortality rate of Venezuelan equine encephalitis virus in adults?",
+    "relevant_sources": [
+      "7cfc86b92caf16b1.txt",
+      "c71b7a783e8319a1.txt"
+    ],
+    "documents": [
+      "7cfc86b92caf16b1.txt",
+      "8b1eebabef583a1a.txt",
+      "36042dc68bc9e830.txt",
+      "c71b7a783e8319a1.txt"
+    ],
+    "claims": [
+      {
+        "text": "The mortality rate of Venezuelan equine encephalitis virus in adults is 10%.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "788"
+  },
+  {
+    "question": "What organ produces hepcidin?",
+    "relevant_sources": [
+      "4d54415cfe6c4447.txt",
+      "8b84730ed3f741a1.txt",
+      "4e7859b27f306856.txt"
+    ],
+    "documents": [
+      "4d54415cfe6c4447.txt",
+      "8b84730ed3f741a1.txt",
+      "4e7859b27f306856.txt",
+      "e9fca0d2b01523c2.txt"
+    ],
+    "claims": [
+      {
+        "text": "The liver and airway epithelial cells (AECs) produce hepcidin.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "171"
+  },
+  {
+    "question": "How has most of the analysis of MERS-CoV genetics  been performed?",
+    "relevant_sources": [
+      "9cc59de7b3f65df3.txt",
+      "907207ad7a84de96.txt",
+      "ae7cbc9f9d653a55.txt",
+      "95fdc73fbd70e38c.txt"
+    ],
+    "documents": [
+      "9cc59de7b3f65df3.txt",
+      "907207ad7a84de96.txt",
+      "ae7cbc9f9d653a55.txt",
+      "95fdc73fbd70e38c.txt"
+    ],
+    "claims": [
+      {
+        "text": "Most of the analysis of MERS-CoV genetics has been performed using high throughput or \"deep\" sequencing methods for complete genome deduction.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1247"
+  },
+  {
+    "question": "What is the significance of this study?",
+    "relevant_sources": [
+      "1a3b3aa351f4e1d0.txt"
+    ],
+    "documents": [
+      "1a3b3aa351f4e1d0.txt",
+      "949aec0b7bd2abc1.txt",
+      "71de873749285228.txt",
+      "8c91aa48b609040e.txt"
+    ],
+    "claims": [
+      {
+        "text": "The significance of the study is to provide greater insight into social network structures in resource poor settings, compare and contrast patterns in urban and rural settings, and provide key data for use in transmission dynamic models for common respiratory viral and bacterial infections.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the study seeks to optimize study design and protocol for investigating social network patterns in schools and households in a coastal setting in Kenya using wearable proximity sensors.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1036"
+  },
+  {
+    "question": "What did the comparison of  the FPASSA-ANFIS model with several existing models, show?",
+    "relevant_sources": [
+      "f622ab82b66dabe9.txt",
+      "e76e1f8190de8380.txt"
+    ],
+    "documents": [
+      "f622ab82b66dabe9.txt",
+      "5d4efdd01943f38a.txt",
+      "af2c15469be76ed3.txt",
+      "e76e1f8190de8380.txt"
+    ],
+    "claims": [
+      {
+        "text": "The comparison of the FPASSA-ANFIS model with several existing models showed that it had better performance in terms of Mean Absolute Percentage Error, Root Mean Squared Relative Error, and Root Mean Squared.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "450"
+  },
+  {
+    "question": "Patients from how many medical centers were studied?",
+    "relevant_sources": [
+      "4dff156120230f35.txt",
+      "b4580c3b6f5a9811.txt"
+    ],
+    "documents": [
+      "f7767309ed7509ea.txt",
+      "4dff156120230f35.txt",
+      "b4580c3b6f5a9811.txt",
+      "34a637074585fad0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, patients from at least 4 different medical centers were studied, including two in Canada and multiple in Brussels, Belgium.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "330"
+  },
+  {
+    "question": "What does the SARS-CoV protein activate?",
+    "relevant_sources": [
+      "4056365db77fea32.txt",
+      "7047ab15aa83e7e2.txt",
+      "bf991b83e4d54cde.txt"
+    ],
+    "documents": [
+      "4056365db77fea32.txt",
+      "7047ab15aa83e7e2.txt",
+      "b4b56b3586469be8.txt",
+      "bf991b83e4d54cde.txt"
+    ],
+    "claims": [
+      {
+        "text": "The SARS-CoV viroporin 3a protein activates the NLRP3 inflammasome.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "906"
+  },
+  {
+    "question": "How many new tuberculosis cases are there each year worldwide?",
+    "relevant_sources": [
+      "093f6bfd61c1a30e.txt"
+    ],
+    "documents": [
+      "6b8a9c00070d497a.txt",
+      "7be06398e95d157b.txt",
+      "093f6bfd61c1a30e.txt",
+      "2706927347371407.txt"
+    ],
+    "claims": [
+      {
+        "text": "There were an estimated 8.6 million new cases of tuberculosis globally in 2012.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "912"
+  },
+  {
+    "question": "How does NLRP3 detect RNA viral infection?",
+    "relevant_sources": [
+      "c76947055229ad30.txt",
+      "5bd896a7a6eba513.txt",
+      "f33b4e77343fa612.txt",
+      "81fc49466110841b.txt"
+    ],
+    "documents": [
+      "c76947055229ad30.txt",
+      "5bd896a7a6eba513.txt",
+      "f33b4e77343fa612.txt",
+      "81fc49466110841b.txt"
+    ],
+    "claims": [
+      {
+        "text": "NLRP3 detects RNA viral infection via recognition of viral RNA, disturbances in intracellular ionic concentrations including K+ efflux and Ca2+ influx, and activation by viroporins encoded by RNA viruses.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, RNA cleavage products generated by RNase L and the proton-selective M2 ion channel in the acidic trans-Golgi network can also activate the NLRP3 inflammasome.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "903"
+  },
+  {
+    "question": "How many controls were used in the second case study?",
+    "relevant_sources": [
+      "55412b3153ff6e9b.txt",
+      "9b12294d0704ffdc.txt"
+    ],
+    "documents": [
+      "3a00dfa25889e5b3.txt",
+      "a255135a12e7a205.txt",
+      "55412b3153ff6e9b.txt",
+      "9b12294d0704ffdc.txt"
+    ],
+    "claims": [
+      {
+        "text": "The second case study did not specify the number of controls used.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "215"
+  },
+  {
+    "question": "What has been demonstrated to  be  effective for prevention?",
+    "relevant_sources": [
+      "bbd2047f187ef847.txt",
+      "b327218d91927eb6.txt",
+      "24bb75f9bffcae4e.txt",
+      "3de2c0f48ba667e2.txt"
+    ],
+    "documents": [
+      "bbd2047f187ef847.txt",
+      "b327218d91927eb6.txt",
+      "24bb75f9bffcae4e.txt",
+      "3de2c0f48ba667e2.txt"
+    ],
+    "claims": [
+      {
+        "text": "Vaccines have been demonstrated to be effective for prevention, as well as household-based quarantine and isolation.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the use of face masks and hand hygiene has shown potential efficacy in reducing disease spread.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1741"
+  },
+  {
+    "question": "Which are the most abundant biological entities on Earth?",
+    "relevant_sources": [
+      "a8758260ae1ce268.txt",
+      "b86f64d193f5d0c2.txt"
+    ],
+    "documents": [
+      "a8758260ae1ce268.txt",
+      "b86f64d193f5d0c2.txt",
+      "81568d4387e67e8c.txt",
+      "59b028ab09838cb6.txt"
+    ],
+    "claims": [
+      {
+        "text": "Viruses are the most abundant biological entities on Earth.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1046"
+  },
+  {
+    "question": "When were the fecal samples collected?",
+    "relevant_sources": [
+      "a7dea9c3c5895d02.txt",
+      "46a37df1f8e32a54.txt",
+      "69a58336221c34a4.txt",
+      "c176d5f47180f1ef.txt"
+    ],
+    "documents": [
+      "a7dea9c3c5895d02.txt",
+      "46a37df1f8e32a54.txt",
+      "69a58336221c34a4.txt",
+      "c176d5f47180f1ef.txt"
+    ],
+    "claims": [
+      {
+        "text": "The fecal samples were collected at various times, including during the accumulation of 100g of high-titer feces, after every fecal collection from single-housed mice, and from the sanitary sewer lines serving personnel toilets.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "277"
+  },
+  {
+    "question": "What is the structure of the Arenavirus?",
+    "relevant_sources": [
+      "0e8e28eb2ab063da.txt",
+      "40bf0259480e680a.txt"
+    ],
+    "documents": [
+      "0e8e28eb2ab063da.txt",
+      "ac07b1a494e297b8.txt",
+      "fd2b69088125b0a9.txt",
+      "40bf0259480e680a.txt"
+    ],
+    "claims": [
+      {
+        "text": "The Arenavirus has an enveloped, ambisense single-stranded RNA genome with a membrane envelope containing the surface glycoprotein subunits surrounding a capsid.",
+        "hallucinated": false
+      },
+      {
+        "text": "Inside the capsid are the L RNA-dependent RNA polymerase and the viral bi-segmented genome encapsulated by the nucleoprotein.",
+        "hallucinated": false
+      },
+      {
+        "text": "The glycoprotein precursor complex is cleaved into GP1, GP2, and SSP.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "338"
+  },
+  {
+    "question": "When does  generally MERS infection does not trigger a detectable immune response?",
+    "relevant_sources": [
+      "4ec5821e0a824b3b.txt",
+      "885e01bbeb027190.txt"
+    ],
+    "documents": [
+      "4ec5821e0a824b3b.txt",
+      "885e01bbeb027190.txt",
+      "7ed6d02a9258e87a.txt",
+      "5c70cd33e3efb9c9.txt"
+    ],
+    "claims": [
+      {
+        "text": "MERS infection generally does not trigger a detectable immune response if only mild disease or asymptomatic infection results.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1208"
+  },
+  {
+    "question": "What are potential vaccines based on?",
+    "relevant_sources": [
+      "6a5956bb59906852.txt",
+      "573e2c6beb2693df.txt"
+    ],
+    "documents": [
+      "511625988fee3f55.txt",
+      "6a5956bb59906852.txt",
+      "573e2c6beb2693df.txt",
+      "117521f33802c2d7.txt"
+    ],
+    "claims": [
+      {
+        "text": "Potential vaccines are based on various platforms including viral vector-based vaccine, DNA vaccine, subunit vaccine, virus-like particles-based vaccine, inactivated whole-virus vaccine, and live attenuated vaccine.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "843"
+  },
+  {
+    "question": "What would  aid accurate calculation of a case fatality ratio?",
+    "relevant_sources": [
+      "6688fb06ce960f46.txt",
+      "4ed440de4e1d3153.txt"
+    ],
+    "documents": [
+      "6688fb06ce960f46.txt",
+      "4ed440de4e1d3153.txt",
+      "364e23360a2505d6.txt",
+      "755f60c1cfee26b9.txt"
+    ],
+    "claims": [
+      {
+        "text": "The accurate calculation of a case fatality ratio would be aided by considering the probability of dying from the disease and accounting for biases in data reporting.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1255"
+  },
+  {
+    "question": "What were the differences in immune responses?",
+    "relevant_sources": [
+      "89c856868317885a.txt",
+      "3d2487a82288b9cd.txt",
+      "24294872b42f91a6.txt"
+    ],
+    "documents": [
+      "89c856868317885a.txt",
+      "de85f5e49cbd9af9.txt",
+      "3d2487a82288b9cd.txt",
+      "24294872b42f91a6.txt"
+    ],
+    "claims": [
+      {
+        "text": "The differences in immune responses included variations in the quality between inactivated vaccines, similar character of the immune response to both MLV vaccines with partial differences in response dynamics, a more pronounced decrease in virus secretion and potential induction of sterile immunity with vaccine B3, and a more pronounced cell-mediated immune response in lymphocyte transformation test with vaccine B4.",
+        "hallucinated": false
+      },
+      {
+        "text": "There were also differences in the signature cytokines for different Th immune responses, with no significant differences between lymphocytes of vaccinated and unvaccinated controls and BNP cases after IFNγ or IL-4 stimulation in vitro.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "854"
+  },
+  {
+    "question": "What factors determine an effective mucosal immune response?",
+    "relevant_sources": [
+      "fb71eb8eb900d052.txt",
+      "8131a747d7a67729.txt",
+      "0d9a3bfdcd5e5e91.txt",
+      "1cde1fba13d156cd.txt"
+    ],
+    "documents": [
+      "fb71eb8eb900d052.txt",
+      "8131a747d7a67729.txt",
+      "0d9a3bfdcd5e5e91.txt",
+      "1cde1fba13d156cd.txt"
+    ],
+    "claims": [
+      {
+        "text": "The factors that determine an effective mucosal immune response include the induction of systemic antibody responses, the stability of the mucus barrier, the secretion of intact, gel-forming mucus, the availability of mucosal immune proteins, including immunoglobulins and trefoil factor peptides, and the regulation of the unfolded protein response at the mucosal barrier.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the presence of cytokines such as IL-4, IL-13, and IL-10 can also contribute to an effective mucosal immune response.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "674"
+  },
+  {
+    "question": "How long is the protein Alpha-tubulin?",
+    "relevant_sources": [],
+    "documents": [
+      "b99ebcd6a4e56d28.txt",
+      "d76d19bea986bfae.txt",
+      "151c2a41eaf63623.txt",
+      "e8cfeade3b84d145.txt"
+    ],
+    "claims": [
+      {
+        "text": "The provided context doesn't contain information specifically about the length of the protein Alpha-tubulin.",
+        "hallucinated": false
+      },
+      {
+        "text": "Therefore, it is not possible to determine the length of the protein Alpha-tubulin from the given passages.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1031"
+  },
+  {
+    "question": "What is the relationship between proximity ofwater bodies to agricultural lands and spread of H5N1 like diseases?",
+    "relevant_sources": [
+      "396a487beecec099.txt",
+      "396a487beecec099.txt",
+      "3ae0c351721f303c.txt"
+    ],
+    "documents": [
+      "396a487beecec099.txt",
+      "396a487beecec099.txt",
+      "0003df39bc6d6d82.txt",
+      "3ae0c351721f303c.txt"
+    ],
+    "claims": [
+      {
+        "text": "The proximity of water bodies to agricultural lands increases the risk of outbreaks of H5N1 and similar diseases.",
+        "hallucinated": false
+      },
+      {
+        "text": "This is possibly due to the increased chance of contact between wild water birds and domestic poultry.",
+        "hallucinated": false
+      },
+      {
+        "text": "The frequency of viral transition between locations increases as the distance between them decreases, indicating a higher risk of infection due to proximity to water bodies.",
+        "hallucinated": true
+      },
+      {
+        "text": "Additionally, the risk of H5N1 decreases as the distance to major cities and highway junction increases.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "403"
+  },
+  {
+    "question": "What are some alphavirus vectors that have been developed?",
+    "relevant_sources": [
+      "3fc630c78cdcfdc3.txt",
+      "5516e1af493c8310.txt"
+    ],
+    "documents": [
+      "3fc630c78cdcfdc3.txt",
+      "5516e1af493c8310.txt",
+      "9c63307a18e1fae6.txt",
+      "c90baa0fee4fea13.txt"
+    ],
+    "claims": [
+      {
+        "text": "Some alphavirus vectors that have been developed include Semliki Forest virus, Sindbis virus, and Venezuelan equine encephalitis virus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "978"
+  },
+  {
+    "question": "How were the radiology department areas divided?",
+    "relevant_sources": [
+      "09be2cf1eea6dbb2.txt",
+      "4545b1b2dc99e534.txt",
+      "64823435fd19b6ee.txt"
+    ],
+    "documents": [
+      "09be2cf1eea6dbb2.txt",
+      "4545b1b2dc99e534.txt",
+      "64823435fd19b6ee.txt",
+      "b41ad10c8796df52.txt"
+    ],
+    "claims": [
+      {
+        "text": "The radiology department areas were divided into contaminated, semicontaminated, and clean areas.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1270"
+  },
+  {
+    "question": "What does hantavirus human disease  manifest as?",
+    "relevant_sources": [
+      "5c58abec26f28e90.txt",
+      "c9c8b9f9c91a70ab.txt"
+    ],
+    "documents": [
+      "5c58abec26f28e90.txt",
+      "8f663b5163d09242.txt",
+      "69b07885bcd2798f.txt",
+      "c9c8b9f9c91a70ab.txt"
+    ],
+    "claims": [
+      {
+        "text": "Hantavirus human disease can manifest as either HFRS (Hemorrhagic Fever with Renal Syndrome) or HCPS (Hantavirus Cardiopulmonary Syndrome).",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "569"
+  },
+  {
+    "question": "What  will maximize the effectiveness of interventions?",
+    "relevant_sources": [
+      "b8f6ddcf3ace4031.txt",
+      "1b8b1d9b5f000844.txt",
+      "0c6ae9bdf52b0b63.txt"
+    ],
+    "documents": [
+      "b8f6ddcf3ace4031.txt",
+      "1b8b1d9b5f000844.txt",
+      "0c6ae9bdf52b0b63.txt",
+      "da4b8c225b8403c4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The ability to observe intervention impact and learning via intervention in epidemiology will maximize the effectiveness of interventions.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1748"
+  },
+  {
+    "question": "What was the effect of phage displaying  peptides on tumor?",
+    "relevant_sources": [
+      "69e61444b4c0839d.txt",
+      "49251c82b42eaba2.txt"
+    ],
+    "documents": [
+      "0a09ea1f96ef630f.txt",
+      "ac0eeb353b3ebd1f.txt",
+      "69e61444b4c0839d.txt",
+      "49251c82b42eaba2.txt"
+    ],
+    "claims": [
+      {
+        "text": "The phage displaying peptides showed specific homing to tumor masses with concentrations 15-fold higher than its concentration in the control organs.",
+        "hallucinated": false
+      },
+      {
+        "text": "This demonstrates that the phage displaying peptides had a targeting ability for tumors.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "769"
+  },
+  {
+    "question": "What is  the result of rAd5 trials?",
+    "relevant_sources": [],
+    "documents": [
+      "3fbbb9d32b1c750b.txt",
+      "19d9fb3860f5a326.txt",
+      "668d556c3c0afe4f.txt",
+      "a6a3c6d52e4aab79.txt"
+    ],
+    "claims": [
+      {
+        "text": "The provided context does not contain the specific result of rAd5 trials.",
+        "hallucinated": false
+      },
+      {
+        "text": "The information given pertains to methods used in the study, such as statistical analysis, luciferase activity assays, PCR methods for creating recombinant constructs, transfection of cells, and verification of expressed target proteins.",
+        "hallucinated": false
+      },
+      {
+        "text": "It does not mention the specific results of rAd5 trials.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "962"
+  },
+  {
+    "question": "Why is NTCP thought to not be sufficient for HBV infection?",
+    "relevant_sources": [
+      "0059a23b49061380.txt",
+      "dc65ce76234911fb.txt",
+      "77ac6acc26571381.txt"
+    ],
+    "documents": [
+      "0059a23b49061380.txt",
+      "1ca27803635ac544.txt",
+      "dc65ce76234911fb.txt",
+      "77ac6acc26571381.txt"
+    ],
+    "claims": [
+      {
+        "text": "NTCP is thought to not be sufficient for HBV infection because the majority of HepaRG cells were found to express NTCP but not be infected with HBV.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, endogenous NTCP in hepatocellular carcinoma cell lines is not sufficient to achieve successful infection with HBV in vitro.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "35"
+  },
+  {
+    "question": "How were the assays selected ?",
+    "relevant_sources": [
+      "c45b1eb211ec2a28.txt",
+      "3c9abaf13fd4c2c4.txt",
+      "0dc5047e50e7ef23.txt"
+    ],
+    "documents": [
+      "c45b1eb211ec2a28.txt",
+      "3c9abaf13fd4c2c4.txt",
+      "0dc5047e50e7ef23.txt",
+      "e0cf155c05398697.txt"
+    ],
+    "claims": [
+      {
+        "text": "The assays were selected based on their performance and workflow assessment using the ASSUR criteria to rank the technologies.",
+        "hallucinated": false
+      },
+      {
+        "text": "The criteria included sensitivity and specificity, and the ranked developers were based on the average of pooled values for both targets per sample panel and for all six targets overall.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "871"
+  },
+  {
+    "question": "What is the structure of the CD40 Ligand?",
+    "relevant_sources": [
+      "fd35a097f0559b46.txt",
+      "fd35a097f0559b46.txt",
+      "4cd55872dd609e89.txt",
+      "4cd55872dd609e89.txt"
+    ],
+    "documents": [
+      "fd35a097f0559b46.txt",
+      "fd35a097f0559b46.txt",
+      "4cd55872dd609e89.txt",
+      "4cd55872dd609e89.txt"
+    ],
+    "claims": [
+      {
+        "text": "The CD40 Ligand is a type II membrane glycoprotein with a sandwiched extracellular structure composed of a β-sheet, α-helix loop, and a β-sheet, allowing for trimerization.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is a member of the TNF superfamily and can form hetero-trimeric complexes.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "152"
+  },
+  {
+    "question": "What are the symptoms of H5N1 infection in humans?",
+    "relevant_sources": [
+      "d15fbdb451ccd89a.txt",
+      "db2176f7d29e5697.txt"
+    ],
+    "documents": [
+      "d15fbdb451ccd89a.txt",
+      "db2176f7d29e5697.txt",
+      "dde8d1c4cb413cf2.txt",
+      "be8d1d776ef1bf13.txt"
+    ],
+    "claims": [
+      {
+        "text": "The symptoms of H5N1 infection in humans include high grade fever, cough, dyspnea, sore throat, rhinitis, upper respiratory symptoms, headache, myalgia, weakness, gastrointestinal symptoms such as diarrhea, vomiting, and abdominal pain.",
+        "hallucinated": false
+      },
+      {
+        "text": "Some cases also reported watery diarrhea preceding respiratory symptoms, seizures, and coma.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "119"
+  },
+  {
+    "question": "What cells are infected by the PED virus?",
+    "relevant_sources": [
+      "2605428dbf452a23.txt",
+      "f7ddfbc48d76acb2.txt",
+      "f7ddfbc48d76acb2.txt"
+    ],
+    "documents": [
+      "2605428dbf452a23.txt",
+      "f7ddfbc48d76acb2.txt",
+      "f7ddfbc48d76acb2.txt",
+      "a8c759b2076d3cd8.txt"
+    ],
+    "claims": [
+      {
+        "text": "The T-helper cells are infected by the PED virus.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "667"
+  },
+  {
+    "question": "How can sustained immunity be generated?",
+    "relevant_sources": [
+      "f6880248d0550e96.txt",
+      "2d4c4f4a85b84811.txt",
+      "a2c3be785fdeba8e.txt",
+      "dec670ffaeddc0d0.txt"
+    ],
+    "documents": [
+      "f6880248d0550e96.txt",
+      "2d4c4f4a85b84811.txt",
+      "a2c3be785fdeba8e.txt",
+      "dec670ffaeddc0d0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Sustained immunity can be generated through the development of protective humoral immunity, which relies on two lines of defense: secreted antibodies from both short-lived and long-lived plasma cells, and memory B cells that act as sentinels against reinfection and rapidly boost circulating antibody titers.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, sustained antigen presence could drive a protective IgA response, potentially improving oral vaccines.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1015"
+  },
+  {
+    "question": "What is Denmark's estimated mean percentage [95% credible interval] of total population infected as of 28th March?",
+    "relevant_sources": [
+      "83471c63b537ba47.txt"
+    ],
+    "documents": [
+      "83471c63b537ba47.txt",
+      "ee7edb14ede1783b.txt",
+      "945c7357c14a353d.txt",
+      "0f7d856b729db31e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided pieces of context, Denmark's estimated mean percentage of total population infected as of 28th March is 1.1% with a 95% credible interval.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1494"
+  },
+  {
+    "question": "In addition to oral swabs, which tests detected the presence of 2019-nCOV virus?",
+    "relevant_sources": [
+      "5a519d2a8048d4bc.txt",
+      "a8662350aef84069.txt",
+      "d4bbadd3816be265.txt"
+    ],
+    "documents": [
+      "d0911f619c13d505.txt",
+      "5a519d2a8048d4bc.txt",
+      "a8662350aef84069.txt",
+      "d4bbadd3816be265.txt"
+    ],
+    "claims": [
+      {
+        "text": "In addition to oral swabs, blood and anal swabs were used to detect the presence of 2019-nCoV virus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1287"
+  },
+  {
+    "question": "Which virus samples  from the 1918 swine flu pandemic have been identified?",
+    "relevant_sources": [
+      "412e860623fd3d78.txt",
+      "d2fb03ea8beca18a.txt"
+    ],
+    "documents": [
+      "b7b30f42b9fef4fd.txt",
+      "412e860623fd3d78.txt",
+      "6dad18e645a1b622.txt",
+      "d2fb03ea8beca18a.txt"
+    ],
+    "claims": [
+      {
+        "text": "The H1N1 virus samples from the 1918 swine flu pandemic have been identified.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1649"
+  },
+  {
+    "question": "What  may the destruction of the epithelial barrier  cause?",
+    "relevant_sources": [
+      "a361a76bb91c4ddf.txt",
+      "03822b14b0a01be7.txt"
+    ],
+    "documents": [
+      "a361a76bb91c4ddf.txt",
+      "03822b14b0a01be7.txt",
+      "b03844a97b30454e.txt",
+      "75fd32f70da876d8.txt"
+    ],
+    "claims": [
+      {
+        "text": "The destruction of the epithelial barrier may cause worsening of acute exacerbation, release of cellular content into the airway, further inflammatory response, prolonged exacerbations, prolonged new exacerbations, and increased susceptibility for lung injury and respiratory distress syndrome.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1423"
+  },
+  {
+    "question": "What medications have shown good promise to in vivo delivery via dry powder inhalers?",
+    "relevant_sources": [
+      "bad4e4e20af847f4.txt",
+      "4d712aea94b22437.txt"
+    ],
+    "documents": [
+      "bad4e4e20af847f4.txt",
+      "5bbcf3cf217f9f44.txt",
+      "375f97a9779a20b4.txt",
+      "4d712aea94b22437.txt"
+    ],
+    "claims": [
+      {
+        "text": "Insulin and low-molecular-weight heparin have shown promise for in vivo delivery via dry powder inhalers.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "70"
+  },
+  {
+    "question": "When did WHO declare a pandemic of pH1N1/2009v influenza?",
+    "relevant_sources": [
+      "59c6ef0e8560e347.txt",
+      "227b140d9b337331.txt"
+    ],
+    "documents": [
+      "59c6ef0e8560e347.txt",
+      "227b140d9b337331.txt",
+      "c91e270a7a7d3fc9.txt",
+      "db854eb0650e48a0.txt"
+    ],
+    "claims": [
+      {
+        "text": "The World Health Organization declared a pandemic of pH1N1/2009v influenza on June 11, 2009.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "363"
+  },
+  {
+    "question": "What is Enfuvirtide?",
+    "relevant_sources": [
+      "472527738e161e67.txt",
+      "472527738e161e67.txt",
+      "81d967764de4972e.txt"
+    ],
+    "documents": [
+      "472527738e161e67.txt",
+      "472527738e161e67.txt",
+      "cd2ae2512c36def5.txt",
+      "81d967764de4972e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Enfuvirtide, also known as T20, is the first HIV fusion inhibitor approved for treatment of HIV/AIDS patients who fail to respond to the current antiretroviral drugs.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "706"
+  },
+  {
+    "question": "How can the 2019-nCov spread?",
+    "relevant_sources": [
+      "772a6acd7e7ccd83.txt",
+      "3d0fc3239e69a14d.txt"
+    ],
+    "documents": [
+      "772a6acd7e7ccd83.txt",
+      "3d0fc3239e69a14d.txt",
+      "30a74d5758218178.txt",
+      "14a5c1b3bb05e944.txt"
+    ],
+    "claims": [
+      {
+        "text": "The 2019-nCoV is suspected to be transmitted through contact with infected respiratory secretions, like other known coronaviruses.",
+        "hallucinated": false
+      },
+      {
+        "text": "There are instances of sustained human-to-human transmission across generations of cases, especially near the epicenter in Wuhan City.",
+        "hallucinated": false
+      },
+      {
+        "text": "Close contact with an infected person is a major factor in disease transmission, and spread can occur through being in or within two meters of an area with a confirmed patient or being directly exposed to infectious secretions without appropriate PPE.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1345"
+  },
+  {
+    "question": "What reduces the antimicrobial activities of alveolar macrophages?",
+    "relevant_sources": [
+      "bf8968aebfb4ca5e.txt",
+      "7dea3ceaea957db4.txt"
+    ],
+    "documents": [
+      "bf8968aebfb4ca5e.txt",
+      "d8d1e70f18b09760.txt",
+      "403c4edc6e3c49b8.txt",
+      "7dea3ceaea957db4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The depletion of alveolar macrophages reduces the antimicrobial activities of alveolar macrophages.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "879"
+  },
+  {
+    "question": "Who is at risk when health workers fail to wash their hands?",
+    "relevant_sources": [
+      "fd18bf2031da1418.txt",
+      "f3f4f93a05c3d520.txt"
+    ],
+    "documents": [
+      "444d985d95eb6872.txt",
+      "fd18bf2031da1418.txt",
+      "f3f4f93a05c3d520.txt",
+      "e417b84b242e7f28.txt"
+    ],
+    "claims": [
+      {
+        "text": "When health workers fail to wash their hands, they are at risk of autoinfection, as well as posing a risk of infection to their families and communities.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, failure to wash hands can result in infection of patients hospitalized for other causes when care is provided.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "692"
+  },
+  {
+    "question": "Which is the primary contact/infection site of most respiratory viruses?",
+    "relevant_sources": [
+      "a93939e34eab7978.txt",
+      "a93939e34eab7978.txt",
+      "987e4381ab0db0b3.txt",
+      "557d183c8f5baa34.txt"
+    ],
+    "documents": [
+      "a93939e34eab7978.txt",
+      "a93939e34eab7978.txt",
+      "987e4381ab0db0b3.txt",
+      "557d183c8f5baa34.txt"
+    ],
+    "claims": [
+      {
+        "text": "The primary contact/infection site of most respiratory viruses is the respiratory tract epithelium, including the nasal cavity and the airway epithelium.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1436"
+  },
+  {
+    "question": "What do individual studies report on viral  shedding?",
+    "relevant_sources": [
+      "057f634a35633b68.txt",
+      "17d61462f785b7f5.txt"
+    ],
+    "documents": [
+      "ca6d97708b9c42c3.txt",
+      "057f634a35633b68.txt",
+      "8e6134fe668c023a.txt",
+      "17d61462f785b7f5.txt"
+    ],
+    "claims": [
+      {
+        "text": "Individual studies report long periods of viral shedding, sometimes intermittently and not necessarily linked to the presence of disease symptoms.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is also mentioned that the shedding rates and concentrations vary considerably between different viral pathogens and individuals.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1214"
+  },
+  {
+    "question": "What happened to the report with initial claims?",
+    "relevant_sources": [
+      "c33d886fe0e7f322.txt"
+    ],
+    "documents": [
+      "6c7433fa34151083.txt",
+      "c33d886fe0e7f322.txt",
+      "ef7b51ba2df635db.txt",
+      "b3c765d0a0563658.txt"
+    ],
+    "claims": [
+      {
+        "text": "The report with initial claims about the laboratory engineering of SARS-CoV-2 was withdrawn.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "558"
+  },
+  {
+    "question": "What were the VRPs derived from VEE developed for?",
+    "relevant_sources": [
+      "e72ba17ca7881aaa.txt"
+    ],
+    "documents": [
+      "c03acb2fa656d5ce.txt",
+      "e81766caa75374fa.txt",
+      "e72ba17ca7881aaa.txt",
+      "0fba1cdf1964b14c.txt"
+    ],
+    "claims": [
+      {
+        "text": "The VRPs derived from VEE were developed as candidate vaccines for cytomegalovirus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "985"
+  },
+  {
+    "question": "How many control samples were used in this study?",
+    "relevant_sources": [
+      "696ff365318be5c6.txt",
+      "31b32e2d2af3d7a6.txt",
+      "131084a966b76ed7.txt"
+    ],
+    "documents": [
+      "2c834161614f75ec.txt",
+      "696ff365318be5c6.txt",
+      "31b32e2d2af3d7a6.txt",
+      "131084a966b76ed7.txt"
+    ],
+    "claims": [
+      {
+        "text": "There were a total of three control samples used in the study.",
+        "hallucinated": true
+      },
+      {
+        "text": "The first control sample was a Haitian positive serum control pool created using country-wide DBS samples from RDT positive individuals.",
+        "hallucinated": false
+      },
+      {
+        "text": "The second control sample was the WHO Pf 10/198 NIBSC standard 22, and the third control sample was created using country-wide DBS samples from individuals with confirmed malaria previously collected during healthcare visits.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "204"
+  },
+  {
+    "question": "What is the advantage of AAV vector?",
+    "relevant_sources": [
+      "62cd098bbc4bccc8.txt",
+      "6990831660fb6b36.txt",
+      "4c5f05abaaf02d68.txt",
+      "db3f28a13464a56e.txt"
+    ],
+    "documents": [
+      "62cd098bbc4bccc8.txt",
+      "6990831660fb6b36.txt",
+      "4c5f05abaaf02d68.txt",
+      "db3f28a13464a56e.txt"
+    ],
+    "claims": [
+      {
+        "text": "The advantage of AAV vector is that the wild type viruses are non-pathogenic and replication incompetent in humans and the recombinant AAV vector systems are even further attenuated.",
+        "hallucinated": false
+      },
+      {
+        "text": "They are also stable and amenable to long-term storage without a cold chain and have limited preexisting immunity.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, modifications to the vector have increased immunogenicity.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "973"
+  },
+  {
+    "question": "How can Bacilius subtilis be used as an oral vaccine?",
+    "relevant_sources": [
+      "0040e3a8c40e60e4.txt",
+      "13e71649fd456c6d.txt",
+      "e3b41f028bcd4db6.txt",
+      "7d79c98020657023.txt"
+    ],
+    "documents": [
+      "0040e3a8c40e60e4.txt",
+      "13e71649fd456c6d.txt",
+      "e3b41f028bcd4db6.txt",
+      "7d79c98020657023.txt"
+    ],
+    "claims": [
+      {
+        "text": "Bacillus subtilis can be used as an oral vaccine by being engineered to express antigens, then administered orally to induce mucosal immune responses, protect the gut, stimulate the mucosal immune system, and deliver antigens to prevent diarrheal diseases.",
+        "hallucinated": false
+      },
+      {
+        "text": "The vaccine delivery system using Bacillus subtilis can protect antigens from degradation in the gastrointestinal tract and has adjuvant activity to provide additional immunity stimulation.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, oral administration of Bacillus subtilis can enhance immune regulation, gut health, and elicit humoral and cellular immune responses.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "666"
+  },
+  {
+    "question": "What is the the primary means for diagnosing the new virus strain?",
+    "relevant_sources": [
+      "d4994ecab24fa022.txt"
+    ],
+    "documents": [
+      "d4994ecab24fa022.txt",
+      "62a49db32f46d662.txt",
+      "7cc1c8f4265defee.txt",
+      "5f17304c8f4c57de.txt"
+    ],
+    "claims": [
+      {
+        "text": "The primary means for diagnosing the new virus strain is real time RT-PCR (reverse transcriptase-polymerase chain reaction).",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "834"
+  },
+  {
+    "question": "What is the advantage of virus vectored vaccines?",
+    "relevant_sources": [
+      "15101a5586cc6982.txt",
+      "a5988a7ce69520df.txt",
+      "eca543e7cbd13f33.txt",
+      "388872ba460999f8.txt"
+    ],
+    "documents": [
+      "15101a5586cc6982.txt",
+      "a5988a7ce69520df.txt",
+      "eca543e7cbd13f33.txt",
+      "388872ba460999f8.txt"
+    ],
+    "claims": [
+      {
+        "text": "The advantage of virus-vectored vaccines is that they enable the delivery of the vaccine to sites of inductive immunity, such as the respiratory tract, allowing for protection from influenza virus infection.",
+        "hallucinated": false
+      },
+      {
+        "text": "They also allow for the production of novel influenza vaccines that may provide the quickest path toward a universal vaccine protecting against all influenza viruses.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, they facilitate endogenous antigen processing and MHC class I presentation of immunogenic peptides, which is a requirement for the efficient induction of virus-specific CD8 T-cell responses.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "923"
+  },
+  {
+    "question": "What have confocal microscopy and biochemical-inhibitor studies shown on what N tracks?",
+    "relevant_sources": [
+      "7404c746a9ad6459.txt",
+      "b17ce9865c7ccfcf.txt",
+      "2decd89dab677487.txt"
+    ],
+    "documents": [
+      "7404c746a9ad6459.txt",
+      "f5e5e61e6cfaae4f.txt",
+      "b17ce9865c7ccfcf.txt",
+      "2decd89dab677487.txt"
+    ],
+    "claims": [
+      {
+        "text": "Confocal microscopy and biochemical-inhibitor studies have shown the interaction between TPIC and CAV1, as well as the distribution and alignment of cross-linked CD13 molecules.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "609"
+  },
+  {
+    "question": "What was the most common virus detected in community members in this sample?",
+    "relevant_sources": [
+      "51b9a54039563b03.txt",
+      "f12ff4e39f81da3a.txt",
+      "878ebc7ce777fcf6.txt"
+    ],
+    "documents": [
+      "51b9a54039563b03.txt",
+      "f12ff4e39f81da3a.txt",
+      "eaa409fc3bcb8754.txt",
+      "878ebc7ce777fcf6.txt"
+    ],
+    "claims": [
+      {
+        "text": "The most common virus detected in community members in this sample was Coronavirus OC43.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "228"
+  },
+  {
+    "question": "What was a characteristic of  SARS-CoV and MERS-CoV, specimens collected from the lower respiratory tract such as sputum and tracheal aspirates?",
+    "relevant_sources": [
+      "b5cfd40aaa2d9d88.txt",
+      "fbe11e3d339d9f85.txt"
+    ],
+    "documents": [
+      "a556f5e46dd5c8ee.txt",
+      "b5cfd40aaa2d9d88.txt",
+      "fbe11e3d339d9f85.txt",
+      "de79bf6655e33eb0.txt"
+    ],
+    "claims": [
+      {
+        "text": "The characteristic of SARS-CoV and MERS-CoV specimens collected from the lower respiratory tract, such as sputum and tracheal aspirates, was that they had higher and more prolonged levels of viral RNA compared to specimens collected from the upper respiratory tract.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "867"
+  },
+  {
+    "question": "What did this mutation allow?",
+    "relevant_sources": [
+      "85a7726cf55e7a06.txt",
+      "73efde294efa525f.txt"
+    ],
+    "documents": [
+      "85a7726cf55e7a06.txt",
+      "e111444f4116a428.txt",
+      "5108df815847ca29.txt",
+      "73efde294efa525f.txt"
+    ],
+    "claims": [
+      {
+        "text": "The mutation allowed the virus to have neutral fitness relative to the wild type and permitted its positive selection in the viral population.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1089"
+  },
+  {
+    "question": "What is the observed benefit of the molecules?",
+    "relevant_sources": [
+      "73487a58f9f82d48.txt",
+      "b0c28bf602554699.txt",
+      "5e2fddb8f9acbdf1.txt",
+      "0093564f089cb6dd.txt"
+    ],
+    "documents": [
+      "73487a58f9f82d48.txt",
+      "b0c28bf602554699.txt",
+      "5e2fddb8f9acbdf1.txt",
+      "0093564f089cb6dd.txt"
+    ],
+    "claims": [
+      {
+        "text": "The observed benefit of the molecules is that they enhance the therapeutic efficacy of liposomal anti-cancer drugs in mice models of human lung cancer and attenuate obesity-related changes in high-fat diet-fed mice.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "855"
+  },
+  {
+    "question": "What was the difference between community and clinic cases of acute respiratory infections?",
+    "relevant_sources": [
+      "878ebc7ce777fcf6.txt",
+      "94303449619a37fb.txt",
+      "eaa409fc3bcb8754.txt"
+    ],
+    "documents": [
+      "878ebc7ce777fcf6.txt",
+      "94303449619a37fb.txt",
+      "2421f5a451f62787.txt",
+      "eaa409fc3bcb8754.txt"
+    ],
+    "claims": [
+      {
+        "text": "The difference between community and clinic cases of acute respiratory infections was the increased severity of illness in the clinical sample.",
+        "hallucinated": false
+      },
+      {
+        "text": "The community samples showed a lower prevalence of viruses and fewer cases of co-infections, while the clinical samples exhibited a higher prevalence of viruses and a significant number of co-infections.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "236"
+  },
+  {
+    "question": "One way to understand the impact of interventions?",
+    "relevant_sources": [
+      "074b6666a6b0c33e.txt",
+      "71779c9c7eec9b92.txt"
+    ],
+    "documents": [
+      "7704cf83d40ed398.txt",
+      "074b6666a6b0c33e.txt",
+      "7e395565a4030e3b.txt",
+      "71779c9c7eec9b92.txt"
+    ],
+    "claims": [
+      {
+        "text": "One way to understand the impact of interventions is to estimate the number of infections and see how interventions affect the outcome.",
+        "hallucinated": false
+      },
+      {
+        "text": "Another way is to analyze the effects of different interventions when used as the only covariate in the model.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1506"
+  },
+  {
+    "question": "What are the key factors preventing the elimination of HCV infection in some patients?",
+    "relevant_sources": [
+      "e320a2ac3df2dbf5.txt",
+      "13e13d2f23986558.txt",
+      "79db0068d2448e99.txt"
+    ],
+    "documents": [
+      "e320a2ac3df2dbf5.txt",
+      "13e13d2f23986558.txt",
+      "1ed477d6b8815204.txt",
+      "79db0068d2448e99.txt"
+    ],
+    "claims": [
+      {
+        "text": "The key factors preventing the elimination of HCV infection in some patients are the early functional inactivation of the HCV-specific CD4+ T cell response, differences in host immune responses, host genetic factors, and baseline and emergent resistance variants.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "321"
+  },
+  {
+    "question": "What analysis functions may be useful?",
+    "relevant_sources": [
+      "2b6a45b8b26ec897.txt",
+      "e8f6eddfe42865ee.txt"
+    ],
+    "documents": [
+      "2b6a45b8b26ec897.txt",
+      "e8f6eddfe42865ee.txt",
+      "d83b2a10583d5716.txt",
+      "7ccc83d1696ae567.txt"
+    ],
+    "claims": [
+      {
+        "text": "The analysis functions that may be useful include hierarchical cluster analysis, response ratios, t-tests, ANOVA, dissimilarity tests, constrained ordination, distance-based redundancy analysis, variation partitioning analysis, Mantel test, random matrix theory-based neural network analysis, descriptive statistics, unconstrained ordination, correspondence analysis, qualitative risk-benefit analysis, and quantitative risk-benefit analysis.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1462"
+  },
+  {
+    "question": "How were  the spread of GFP-expressing virus-infected cells tracked?",
+    "relevant_sources": [
+      "0d766f0964381ec4.txt",
+      "2bf3f71d7b45d547.txt",
+      "7598c9f150c64819.txt"
+    ],
+    "documents": [
+      "0d766f0964381ec4.txt",
+      "2bf3f71d7b45d547.txt",
+      "22fda71adf6d225f.txt",
+      "7598c9f150c64819.txt"
+    ],
+    "claims": [
+      {
+        "text": "The spread of GFP-expressing virus-infected cells was tracked using immunofluorescence microscopy, whole-organ imaging with IVIS, flow cytometry, and inverted fluorescence microscopy.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1129"
+  },
+  {
+    "question": "What changes do viruses make to be unrecognizable to previously neutralizing antibodies?",
+    "relevant_sources": [
+      "ba2edcd13d14dcfc.txt",
+      "8f01a069e05022a9.txt"
+    ],
+    "documents": [
+      "ba2edcd13d14dcfc.txt",
+      "8f01a069e05022a9.txt",
+      "03f6e64cd5827a4f.txt",
+      "645879ba679420d7.txt"
+    ],
+    "claims": [
+      {
+        "text": "Viruses can make changes such as accumulation of point mutations on immunodominant regions, glycosylation of functionally pivotal residues, or association with host serum components in order to be unrecognizable to previously neutralizing antibodies.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "729"
+  },
+  {
+    "question": "What do ANDV-infected hamsters fitted with physiologic monitoring devices exhibit?",
+    "relevant_sources": [
+      "488d63fba478f114.txt"
+    ],
+    "documents": [
+      "2d1321c2f7ad59a2.txt",
+      "488d63fba478f114.txt",
+      "4f65d15db459c332.txt",
+      "0b617ebcde9b6497.txt"
+    ],
+    "claims": [
+      {
+        "text": "Diminished pulse pressures, tachycardia, and hypotension that closely mimic the shock experienced by patients who succumb to HCPS.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "640"
+  },
+  {
+    "question": "What is the relationship between aquaculture and spread of H5N1 like diseases?",
+    "relevant_sources": [
+      "d2145710fcbbd0ff.txt",
+      "d2145710fcbbd0ff.txt"
+    ],
+    "documents": [
+      "d2145710fcbbd0ff.txt",
+      "d2145710fcbbd0ff.txt",
+      "ff966b6641b164a4.txt",
+      "bfae1855662e69e5.txt"
+    ],
+    "claims": [
+      {
+        "text": "Aquaculture is identified as a known risk factor for the spread of diseases like H5N1, possibly due to water bodies offering routes for transmission and persistence of the virus.",
+        "hallucinated": false
+      },
+      {
+        "text": "The extent of aquaculture is used as a metric to measure the risk of spread.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "402"
+  },
+  {
+    "question": "Why are E Coli and lactic acid are safe choices as delivery vectors for vaccines?",
+    "relevant_sources": [
+      "d7d4190a2822f9c1.txt",
+      "c334e6863e538a90.txt",
+      "668f299baf92a0e9.txt",
+      "1b85c8f598ecdc29.txt"
+    ],
+    "documents": [
+      "d7d4190a2822f9c1.txt",
+      "c334e6863e538a90.txt",
+      "668f299baf92a0e9.txt",
+      "1b85c8f598ecdc29.txt"
+    ],
+    "claims": [
+      {
+        "text": "E Coli and lactic acid bacteria are safe choices as delivery vectors for vaccines because they are commensal and are present in most fermented food items, making them naturally present in the host.",
+        "hallucinated": false
+      },
+      {
+        "text": "They are also a much safer option than traditional attenuated vaccines, especially for children and immunocompromised people.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, lactic acid bacteria are resistant to acidic conditions in the gastrointestinal system and are able to deliver the vaccine to the intestinal area.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "647"
+  },
+  {
+    "question": "In what direction does the Vesicular stomatitis virus spread through the nervous system?",
+    "relevant_sources": [
+      "d9aab1cf69752a5f.txt",
+      "d9aab1cf69752a5f.txt",
+      "bc8a4346fc98e017.txt",
+      "bc8a4346fc98e017.txt"
+    ],
+    "documents": [
+      "d9aab1cf69752a5f.txt",
+      "d9aab1cf69752a5f.txt",
+      "bc8a4346fc98e017.txt",
+      "bc8a4346fc98e017.txt"
+    ],
+    "claims": [
+      {
+        "text": "The Vesicular stomatitis virus spreads in a retrograde direction through the nervous system.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "480"
+  },
+  {
+    "question": "What is another  case in point?",
+    "relevant_sources": [
+      "d56d1d114bfa0e86.txt",
+      "1bc45f5b4fb1f832.txt",
+      "3bf6cfbf232859a3.txt"
+    ],
+    "documents": [
+      "d56d1d114bfa0e86.txt",
+      "1bc45f5b4fb1f832.txt",
+      "3bf6cfbf232859a3.txt",
+      "d77f64449d72f8ee.txt"
+    ],
+    "claims": [
+      {
+        "text": "Another case in point is the use of case examples as training material for public health nurses based on real cases that have come to the attention of the RKI in the quality control process.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1612"
+  },
+  {
+    "question": "Why might we underestimate the spread of COVID19?",
+    "relevant_sources": [
+      "d137eaab9f597fd1.txt",
+      "9c348b6d00f1d7c9.txt",
+      "7f536f874eb74b56.txt",
+      "585a0452af6a72a1.txt"
+    ],
+    "documents": [
+      "d137eaab9f597fd1.txt",
+      "9c348b6d00f1d7c9.txt",
+      "7f536f874eb74b56.txt",
+      "585a0452af6a72a1.txt"
+    ],
+    "claims": [
+      {
+        "text": "The spread of COVID-19 might be underestimated due to the inaccuracies in describing the geographic spread of the virus, as well as the high level of uncertainty and bias in estimating the number of infections and the impact of non-social distancing interventions.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, data quality and availability impose limitations on modeling analysis, which could also contribute to underestimating the spread of COVID-19.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1718"
+  },
+  {
+    "question": "What was the hairpin morphology first described for?",
+    "relevant_sources": [
+      "22400fb97647f859.txt",
+      "f68bddc8e0e47e0d.txt"
+    ],
+    "documents": [
+      "22400fb97647f859.txt",
+      "f68bddc8e0e47e0d.txt",
+      "07eee7e5f4e391f1.txt",
+      "35b8d686cbff99e1.txt"
+    ],
+    "claims": [
+      {
+        "text": "The hairpin morphology was first described for the design of b-hairpin mimetics based on motifs seen in protein crystal structures and their role in mediating protein-protein and protein-nucleic acid interactions.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "590"
+  },
+  {
+    "question": "What past research has been done on severe, single-wave pandemics?",
+    "relevant_sources": [
+      "a2b4d740a35dff94.txt",
+      "c235cadecbe5dbee.txt",
+      "a839ca68b5939003.txt",
+      "8f108919eaa81a39.txt"
+    ],
+    "documents": [
+      "a2b4d740a35dff94.txt",
+      "c235cadecbe5dbee.txt",
+      "a839ca68b5939003.txt",
+      "8f108919eaa81a39.txt"
+    ],
+    "claims": [
+      {
+        "text": "The given passages do not specifically mention past research on severe, single-wave pandemics.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, they do reference research on pandemic strains, influenza spread, and pandemic severity categories, as well as the origins and circulation of specific pandemic influenza strains.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "81"
+  },
+  {
+    "question": "How many times more likely was an infection found in patients over 85 years old?",
+    "relevant_sources": [
+      "35a6f446abe173c5.txt",
+      "6e47d4c32cff1d59.txt"
+    ],
+    "documents": [
+      "35a6f446abe173c5.txt",
+      "ede552a17188148c.txt",
+      "6e47d4c32cff1d59.txt",
+      "99797ee2badab6aa.txt"
+    ],
+    "claims": [
+      {
+        "text": "An infection was 1.5 to 1.6 times more likely to be found in patients over 85 years old, according to the provided passages.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "473"
+  },
+  {
+    "question": "What conditions are caused by Staphylococcus aureus?",
+    "relevant_sources": [
+      "be595749ccc113d8.txt",
+      "5f26343b03be2a42.txt",
+      "5f26343b03be2a42.txt"
+    ],
+    "documents": [
+      "be595749ccc113d8.txt",
+      "5f26343b03be2a42.txt",
+      "5f26343b03be2a42.txt",
+      "12ed8999f4e8e9fe.txt"
+    ],
+    "claims": [
+      {
+        "text": "Staphylococcus aureus can cause a variety of clinical manifestations ranging from mild skin infections to fatal necrotizing pneumonia.",
+        "hallucinated": false
+      },
+      {
+        "text": "It can also cause furuncles or skin abscesses.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, certain clones of community-acquired S. aureus strains are associated with very severe infections.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "875"
+  },
+  {
+    "question": "What explains the pain associated with CHIKV?",
+    "relevant_sources": [
+      "d5ee5ad764e0bbaa.txt",
+      "7ea42a94cd509f7c.txt",
+      "649e58e0d6fc653e.txt",
+      "a277169da27ad9b4.txt"
+    ],
+    "documents": [
+      "d5ee5ad764e0bbaa.txt",
+      "7ea42a94cd509f7c.txt",
+      "649e58e0d6fc653e.txt",
+      "a277169da27ad9b4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage \"can explain pain associated with CHIKF\" from the title \"Chikungunya: A Potentially Emerging Epidemic?\"",
+        "hallucinated": true
+      },
+      {
+        "text": "suggests that the pain associated with CHIKV (Chikungunya virus) is due to the sudden appearance of high fever, rash, headache, nausea, vomiting, myalgia and arthalgia or severe joint pain.",
+        "hallucinated": false
+      },
+      {
+        "text": "Joint pain is a defining symptom of CHIKV disease, and the word \"Chikungunya\" originated from the Tanzanian and Mozambique region of Africa, meaning \"that which bends up,\" indicating the bent posture often taken by those experiencing severe joint pain after being infected with CHIKV.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is also mentioned that blood samples were analyzed for cytokine profiles during the acute phase and disease convalescence, indicating a potential link between inflammatory cytokine expression and the pain associated with CHIKV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1081"
+  },
+  {
+    "question": "What is an effective public health hygiene?",
+    "relevant_sources": [
+      "3a6e73fb2cfead3f.txt",
+      "e486219882520d8c.txt",
+      "8e627a23031fd6f0.txt",
+      "df016095717ce0c3.txt"
+    ],
+    "documents": [
+      "3a6e73fb2cfead3f.txt",
+      "e486219882520d8c.txt",
+      "8e627a23031fd6f0.txt",
+      "df016095717ce0c3.txt"
+    ],
+    "claims": [
+      {
+        "text": "An effective public health hygiene is hand hygiene, which includes handwashing, safe cough practices, and social distancing to prevent the spread of respiratory viruses such as SARS-CoV-2.",
+        "hallucinated": false
+      },
+      {
+        "text": "It has been shown to be a highly effective intervention in reducing the impact of COVID-19 and other respiratory infections.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1740"
+  },
+  {
+    "question": "What strains were included in  this study?",
+    "relevant_sources": [
+      "44730c82cba73472.txt",
+      "4969cd59f85e4256.txt",
+      "fc305fe3381875f0.txt"
+    ],
+    "documents": [
+      "44730c82cba73472.txt",
+      "4aacafb4d8f15f07.txt",
+      "4969cd59f85e4256.txt",
+      "fc305fe3381875f0.txt"
+    ],
+    "claims": [
+      {
+        "text": "The strains included in this study were Detrick 1, Detrick 2, 1013, NRS-356, and the first seven BG strains listed in Table 1.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1686"
+  },
+  {
+    "question": "What was the most frequent coinfection?",
+    "relevant_sources": [
+      "033c12fd80ebb0e4.txt"
+    ],
+    "documents": [
+      "154bb190ba20037e.txt",
+      "e53c032a93812d83.txt",
+      "43c7df1020310862.txt",
+      "033c12fd80ebb0e4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The most frequent coinfection was M. pneumoniae plus IBV in dual respiratory infections, as mentioned in the passage \"M. pneumoniae plus IBV was the most frequent pathogen combination in dual respiratory infections\".",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "210"
+  },
+  {
+    "question": "What has CRISPR/Cas antiviral immune system of prokaryotes been repurposed as?",
+    "relevant_sources": [
+      "542c498368ad5356.txt"
+    ],
+    "documents": [
+      "542c498368ad5356.txt",
+      "c0c6add45a0baf6f.txt",
+      "0ff6c48bfbf44681.txt",
+      "e97621ab7294caa6.txt"
+    ],
+    "claims": [
+      {
+        "text": "The CRISPR/Cas antiviral immune system of prokaryotes has been repurposed as a revolutionary gene-editing biotechnology in plants and animals.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1611"
+  },
+  {
+    "question": "What is the result of increased eosinophilia?",
+    "relevant_sources": [
+      "7798de772910b226.txt",
+      "1e72e92645cf5385.txt",
+      "96683212e952024b.txt"
+    ],
+    "documents": [
+      "7798de772910b226.txt",
+      "1e72e92645cf5385.txt",
+      "7dfef7dab718de2b.txt",
+      "96683212e952024b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The increased eosinophilia results in a >40-fold increase in the ability to detect tissue infiltrating eosinophils, a >2-fold increase in the level of eosinophil degranulation compared to control subjects, and significantly higher levels of degranulation in ALI patients surviving their hospitalization compared to non-surviving patients.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1400"
+  },
+  {
+    "question": "What is the presence of Ae.albopictus in North America?",
+    "relevant_sources": [
+      "20a3388e61cd3ff4.txt",
+      "c4b57307de0d6ee4.txt",
+      "7154393b3418670e.txt"
+    ],
+    "documents": [
+      "20a3388e61cd3ff4.txt",
+      "c4b57307de0d6ee4.txt",
+      "214e5f3600681154.txt",
+      "7154393b3418670e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Ae. albopictus has been established in many areas of the US since 1985, primarily in Florida, and has expanded its range in the country.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is also present in Hawaii.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1096"
+  },
+  {
+    "question": "Why should future studies  be performed using metagenomics in addition to PCR analysis ?",
+    "relevant_sources": [
+      "861238b489c1beff.txt",
+      "3945791d84500470.txt",
+      "badca4fa42a78839.txt",
+      "72833de3db61f5e5.txt"
+    ],
+    "documents": [
+      "861238b489c1beff.txt",
+      "3945791d84500470.txt",
+      "badca4fa42a78839.txt",
+      "72833de3db61f5e5.txt"
+    ],
+    "claims": [
+      {
+        "text": "Future studies should be performed using metagenomics in addition to PCR analysis because metagenomics allows for the identification of a wider range of microbial pathogens, including viruses and eukaryotic microorganisms, which may not be effectively detected through PCR analysis.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, metagenomics can provide simultaneous insights into host genetics, diet, non-viral pathogens, and commensal microbes, making it a more comprehensive tool for understanding microbial communities.",
+        "hallucinated": false
+      },
+      {
+        "text": "Furthermore, metagenomics has become more accessible and cost-effective, making it a valuable tool for global surveillance of infectious diseases and antimicrobial resistance.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1412"
+  },
+  {
+    "question": "Why is the Spanish Influenza virus the Mother of the modern influenza viruses?",
+    "relevant_sources": [
+      "78d905fc69ce2bfa.txt",
+      "920d29c57803b48f.txt",
+      "59153d26a5b39d9a.txt",
+      "29b392aac2c355a4.txt"
+    ],
+    "documents": [
+      "78d905fc69ce2bfa.txt",
+      "920d29c57803b48f.txt",
+      "59153d26a5b39d9a.txt",
+      "29b392aac2c355a4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The Spanish Influenza virus is considered the Mother of all modern influenza viruses due to its initial genetic characterization, the origin and evolution of its hemagglutinin gene, characterization of its neuraminidase gene, and characterization of its matrix gene.",
+        "hallucinated": false
+      },
+      {
+        "text": "This extensive research and understanding of the genetic makeup of the virus has provided crucial insights into the development and evolution of influenza viruses, making it a significant and influential virus in the history of influenza pandemics.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1629"
+  },
+  {
+    "question": "What preventative measure has been taken to decrease the incidence of diarrhea in children?",
+    "relevant_sources": [
+      "f26b5f2a7f605719.txt",
+      "e79c2c79774cbcaa.txt",
+      "cce054a064feb1c3.txt"
+    ],
+    "documents": [
+      "f26b5f2a7f605719.txt",
+      "e79c2c79774cbcaa.txt",
+      "aa48e644962c12e8.txt",
+      "cce054a064feb1c3.txt"
+    ],
+    "claims": [
+      {
+        "text": "Mothers are encouraged to wash their hands following the use of a toilet, cleaning the child's bottom after defecation, and before feeding the child.",
+        "hallucinated": false
+      },
+      {
+        "text": "In addition, staff at child care centers are proactive in disinfecting rooms where cases of diarrhea or vomiting have occurred.",
+        "hallucinated": false
+      },
+      {
+        "text": "These measures are aimed at reducing the spread of microbes and preventing cross-contamination.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "564"
+  },
+  {
+    "question": "How are Mammarenaviruses spread from rodents to humans?",
+    "relevant_sources": [
+      "bc8229e2ac64f9ae.txt",
+      "c3adf7f72d164691.txt"
+    ],
+    "documents": [
+      "31fddab89a121280.txt",
+      "bc8229e2ac64f9ae.txt",
+      "c3adf7f72d164691.txt",
+      "96e266f09d68145e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Mammarenaviruses, such as Lassa virus, are primarily spread from rodents to humans through exposure to rodent excreta or through hunting and consumption of infected rodents.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, person-to-person transmission can occur through direct contact with infected bodily fluids, which has been observed in hospital settings.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1037"
+  },
+  {
+    "question": "How many reported viral pneumonia?",
+    "relevant_sources": [
+      "d38fc7ac82bb6730.txt",
+      "66d09537d92ea241.txt"
+    ],
+    "documents": [
+      "d38fc7ac82bb6730.txt",
+      "66d09537d92ea241.txt",
+      "c32682727a451bfe.txt",
+      "8c7ace34fc95fcf5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage does not provide a specific number of reported viral pneumonia cases overall.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, it mentions 2744 confirmed cases of pneumonia with 2019-nCoV infection in China, and it also mentions 77 fatal cases of pandemic H1N1v 2009 infection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1564"
+  },
+  {
+    "question": "What is the mean time from onset of symptoms to dyspnea in human adenovirus type 55 (HAdV-55)?",
+    "relevant_sources": [
+      "f6131a53bfc9b2ef.txt",
+      "f6131a53bfc9b2ef.txt"
+    ],
+    "documents": [
+      "62e5afe4ff0da4c8.txt",
+      "f6131a53bfc9b2ef.txt",
+      "f6131a53bfc9b2ef.txt",
+      "7d295a85b5250e0e.txt"
+    ],
+    "claims": [
+      {
+        "text": "The mean time from onset of symptoms to dyspnea in HAdV-55 is 5 days.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "350"
+  },
+  {
+    "question": "What   has prevented worldwide spread of MERS-COV?",
+    "relevant_sources": [
+      "ae7cbc9f9d653a55.txt",
+      "f3e08b02367406bb.txt",
+      "55689faf5b0b166d.txt"
+    ],
+    "documents": [
+      "ae7cbc9f9d653a55.txt",
+      "f3e08b02367406bb.txt",
+      "67c6c3b65bcb6938.txt",
+      "55689faf5b0b166d.txt"
+    ],
+    "claims": [
+      {
+        "text": "The high severity and low transmissibility of MERS-CoV have prevented its worldwide spread.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, control measures and vigilance have also contributed to containing the virus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1223"
+  },
+  {
+    "question": "What are the results of the study?",
+    "relevant_sources": [
+      "0388c0e7b4038b90.txt",
+      "2e3e39488cfc2e41.txt",
+      "0082794550ff429e.txt"
+    ],
+    "documents": [
+      "0388c0e7b4038b90.txt",
+      "2e3e39488cfc2e41.txt",
+      "0082794550ff429e.txt",
+      "4d53d6fdc3b46fd5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The results of the study include estimating the number of infections and the impact of non-treatment, outcomes of Influenza A(H1N1)pdm09 virus infection at 28 and 60 days after enrollment, and the results from the FLU003 cohort study.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "366"
+  },
+  {
+    "question": "what will the investigation of external subdomain reveal?",
+    "relevant_sources": [
+      "a7c66c6fb82d9a87.txt",
+      "c5724310e674e360.txt"
+    ],
+    "documents": [
+      "a7c66c6fb82d9a87.txt",
+      "25bd7fde472a4987.txt",
+      "bd1bbd9cf7b1b6c8.txt",
+      "c5724310e674e360.txt"
+    ],
+    "claims": [
+      {
+        "text": "The investigation of the external subdomain will reveal important insights on the evolution of subgroups A to E Avian Sarcoma and Leukosis Virus receptor specificity.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1699"
+  },
+  {
+    "question": "What happens when a recipient of a vaccine has immune response to the delivery vector?",
+    "relevant_sources": [
+      "3bcd989f0b66c884.txt",
+      "a43dba6567053d9f.txt",
+      "53d2338ad5a84d0f.txt",
+      "32ba247758d5753c.txt"
+    ],
+    "documents": [
+      "3bcd989f0b66c884.txt",
+      "a43dba6567053d9f.txt",
+      "53d2338ad5a84d0f.txt",
+      "32ba247758d5753c.txt"
+    ],
+    "claims": [
+      {
+        "text": "When a recipient of a vaccine has an immune response to the delivery vector, it can potentially result in a reduction in the subsequent immune response.",
+        "hallucinated": false
+      },
+      {
+        "text": "This can be due to the induction of neutralizing antibodies, limiting the number of transduced cells and therefore limiting the overall immune response.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, repeated immunization with the same vaccine and dose can counteract the negative impact of vector-specific immune responses by leading to higher priming of naive T cells against the delivered antigen.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, this may not always be practicable in real-world situations.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "657"
+  },
+  {
+    "question": "When was HBoV1 first identified?",
+    "relevant_sources": [
+      "f3343c2c9b8f1842.txt"
+    ],
+    "documents": [
+      "f3343c2c9b8f1842.txt",
+      "eaf26bc013c963fd.txt",
+      "93f9d46d1baa2c8c.txt",
+      "b8ea4539757ba1f6.txt"
+    ],
+    "claims": [
+      {
+        "text": "HBoV1 was first identified in respiratory secretions of children with respiratory tract disease in 2005.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "189"
+  },
+  {
+    "question": "What are viroporins?",
+    "relevant_sources": [
+      "e916b341855373b4.txt",
+      "4cca786df0d926e7.txt"
+    ],
+    "documents": [
+      "8491773f36cfb255.txt",
+      "e916b341855373b4.txt",
+      "4cca786df0d926e7.txt",
+      "8006e5e62e6423e4.txt"
+    ],
+    "claims": [
+      {
+        "text": "Viroporins are virus-encoded proteins that are able to mediate the passage of ions and solutes across cellular membranes.",
+        "hallucinated": false
+      },
+      {
+        "text": "They are small and contain one or two transmembrane domains, and can be found in a variety of different virus families, including RNA viruses and, more recently, DNA viruses.",
+        "hallucinated": false
+      },
+      {
+        "text": "High-resolution structural information is currently only available for a limited number of viroporins.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "897"
+  },
+  {
+    "question": "Was the 1918 swine flu virus novel to humans are was it derived from older viruses?",
+    "relevant_sources": [
+      "d2fb03ea8beca18a.txt",
+      "eda8669829e64a97.txt",
+      "412e860623fd3d78.txt"
+    ],
+    "documents": [
+      "d2fb03ea8beca18a.txt",
+      "eda8669829e64a97.txt",
+      "f8ba6d2d12fc281c.txt",
+      "412e860623fd3d78.txt"
+    ],
+    "claims": [
+      {
+        "text": "The 1918 swine flu virus was not novel to humans, as it was indicated to have been derived from older viruses, specifically with avian origins.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1650"
+  },
+  {
+    "question": "What are associated with cancer, diabetes, inflammatory disease, and osteoporosis?",
+    "relevant_sources": [
+      "a97d4554d49c6643.txt",
+      "bc4bb62f29cf4b63.txt",
+      "64066910f2421f79.txt",
+      "51bc1532e0a4c385.txt"
+    ],
+    "documents": [
+      "a97d4554d49c6643.txt",
+      "bc4bb62f29cf4b63.txt",
+      "64066910f2421f79.txt",
+      "51bc1532e0a4c385.txt"
+    ],
+    "claims": [
+      {
+        "text": "Obesity, inflammation, stress, and diet are associated with cancer, diabetes, inflammatory disease, and osteoporosis.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "269"
+  },
+  {
+    "question": "What assay played an important role?",
+    "relevant_sources": [
+      "8fd5fb186ab9943c.txt",
+      "ab7aec8d05fca3d4.txt"
+    ],
+    "documents": [
+      "a9708c9e648669a8.txt",
+      "8fd5fb186ab9943c.txt",
+      "ab7aec8d05fca3d4.txt",
+      "33f2c6da99c7d8f0.txt"
+    ],
+    "claims": [
+      {
+        "text": "The chemiluminescent assay played an important role in the testing of therapeutics in cell-based assays, as it provided improved data sets and increased the sensitivity of virus detection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1623"
+  },
+  {
+    "question": "How many facilities believed they were adequately equipped to handle Ebla virus disease?",
+    "relevant_sources": [
+      "5bdc674cceffd547.txt",
+      "a8173065c1708274.txt",
+      "e820a98d771aa5a3.txt"
+    ],
+    "documents": [
+      "3fb7fec45bfb7c9b.txt",
+      "5bdc674cceffd547.txt",
+      "a8173065c1708274.txt",
+      "e820a98d771aa5a3.txt"
+    ],
+    "claims": [
+      {
+        "text": "25.74% of the health care workers surveyed believed their facilities were sufficiently equipped to handle and manage EVD patients.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1107"
+  },
+  {
+    "question": "Why is it highly unlikely that RaTG13 CoV is the immediate source of SARS-CoV-2.",
+    "relevant_sources": [
+      "45cbf42fe2d48878.txt",
+      "3ed61b6929b6d0fd.txt",
+      "b09cad4f4c2b27fc.txt"
+    ],
+    "documents": [
+      "45cbf42fe2d48878.txt",
+      "3ed61b6929b6d0fd.txt",
+      "b09cad4f4c2b27fc.txt",
+      "d41b21ce9d17511e.txt"
+    ],
+    "claims": [
+      {
+        "text": "The absence of a logical targeted pattern in the new viral sequences and a close relative in a wildlife species are the most revealing signs that SARS-CoV-2 evolved by natural evolution.",
+        "hallucinated": false
+      },
+      {
+        "text": "Also, there are greater than 1,100 nucleotide differences between the human SARS-CoV-2 and the bat RaTG13-CoV, distributed throughout the genome, making it highly unlikely that RaTG13 CoV is the immediate source of SARS-CoV-2.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "546"
+  },
+  {
+    "question": "What is the most common cause of viral gastroenteritis in children?",
+    "relevant_sources": [
+      "d5894c860841cb5f.txt",
+      "fe3d0d97aece595c.txt"
+    ],
+    "documents": [
+      "d5894c860841cb5f.txt",
+      "a3525834c6cf508c.txt",
+      "fe3d0d97aece595c.txt",
+      "b963b5e761ae0ca6.txt"
+    ],
+    "claims": [
+      {
+        "text": "The most common cause of viral gastroenteritis in children is rotavirus infection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "721"
+  },
+  {
+    "question": "What is HTNV?",
+    "relevant_sources": [
+      "68959475ec93bd98.txt"
+    ],
+    "documents": [
+      "c863e78f0cf140d2.txt",
+      "68959475ec93bd98.txt",
+      "54edaf501a41add7.txt",
+      "9c432893507a9a1b.txt"
+    ],
+    "claims": [
+      {
+        "text": "HTNV is an enveloped virus with a single-stranded, negative-sense RNA genome and is the first hantavirus described, isolated in 1978.",
+        "hallucinated": false
+      },
+      {
+        "text": "The virion encloses three gene segments named L, M, and S, which encode different proteins.",
+        "hallucinated": false
+      },
+      {
+        "text": "The L segment encodes an RNAdependent RNA polymerase, the M segment encodes two glycoproteins, Gn and Gc, and the S segment encodes a nucleocapsid protein.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "586"
+  },
+  {
+    "question": "What percentage of these infections are identified?",
+    "relevant_sources": [
+      "f0dddbfbf36c32b7.txt",
+      "74ccc957d0cc173c.txt",
+      "02f501bdc55fbe17.txt"
+    ],
+    "documents": [
+      "3bdeceb5fc01ca47.txt",
+      "f0dddbfbf36c32b7.txt",
+      "74ccc957d0cc173c.txt",
+      "02f501bdc55fbe17.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the given context, it is not explicitly stated what percentage of the infections are identified.",
+        "hallucinated": false
+      },
+      {
+        "text": "The passages only mention the percentage of the population infected in different countries, but do not specifically mention the percentage of identified infections.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "516"
+  },
+  {
+    "question": "What is an example of this?",
+    "relevant_sources": [
+      "eb002c3c084840d3.txt"
+    ],
+    "documents": [
+      "eb002c3c084840d3.txt",
+      "b693cc888df212ab.txt",
+      "71a1a499b6ebfce3.txt",
+      "02933297f3b40e5c.txt"
+    ],
+    "claims": [
+      {
+        "text": "An example of this is the transition from ice ages to interglacial periods, which is an Earth system threshold point and phase change.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1428"
+  },
+  {
+    "question": "What is the conclusion of this report?",
+    "relevant_sources": [
+      "5371f6497ca03208.txt",
+      "356415d0e47b1cac.txt",
+      "a6b7dc13ce1dd2db.txt"
+    ],
+    "documents": [
+      "5371f6497ca03208.txt",
+      "e1e3d087d6781d28.txt",
+      "356415d0e47b1cac.txt",
+      "a6b7dc13ce1dd2db.txt"
+    ],
+    "claims": [
+      {
+        "text": "The conclusion of the report is that strong conclusive statements are difficult to make due to limitations presented in the conclusions.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "561"
+  },
+  {
+    "question": "What are juvenile DCs more often positive for?",
+    "relevant_sources": [
+      "37e5ede997cfd825.txt"
+    ],
+    "documents": [
+      "37e5ede997cfd825.txt",
+      "4f15c8a0a9b0dd07.txt",
+      "e73636b276c75211.txt",
+      "e617e744048adb4d.txt"
+    ],
+    "claims": [
+      {
+        "text": "Juvenile DCs are more often positive for virus or viral RNA.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1224"
+  },
+  {
+    "question": "What is predicted these efforts on neo-virology will unlock?",
+    "relevant_sources": [
+      "175289b10d15c1e0.txt"
+    ],
+    "documents": [
+      "175289b10d15c1e0.txt",
+      "1966361f6d7f3b21.txt",
+      "66e1edc0c14f28dd.txt",
+      "66f3a8746e2907f4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The efforts on neo-virology are predicted to unlock a vast wealth of currently unexplored biodiversity, leading to biotechnologies and treatments.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1616"
+  },
+  {
+    "question": "What is the transmission of MERS-CoV is defined as?",
+    "relevant_sources": [
+      "78cb3712b446dc25.txt",
+      "9817db490e3b92b5.txt"
+    ],
+    "documents": [
+      "78cb3712b446dc25.txt",
+      "d3fe40d02cd849fd.txt",
+      "5fd484f04d110217.txt",
+      "9817db490e3b92b5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The transmission of MERS-CoV is defined as sporadic, intra-familial, often healthcare associated, inefficient, and requiring close and prolonged contact.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1238"
+  },
+  {
+    "question": "Precisely how does the virus transmit to humans?",
+    "relevant_sources": [
+      "edc46e91ee020133.txt",
+      "8b1cc8d9ebf9f30b.txt",
+      "b97051ea62989229.txt"
+    ],
+    "documents": [
+      "edc46e91ee020133.txt",
+      "8b1cc8d9ebf9f30b.txt",
+      "b97051ea62989229.txt",
+      "1ae5923193604aa4.txt"
+    ],
+    "claims": [
+      {
+        "text": "The virus can transmit to humans primarily through direct contact with infectious secretions or excreta from infected birds or contaminated poultry products, via the upper respiratory tract and conjunctivae, and potentially through aerosol or respiratory droplet transmission.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1165"
+  },
+  {
+    "question": "Did the Spanish Influenza or Swine flu or the H1N1 virus disappear in humans for some time?",
+    "relevant_sources": [
+      "f56112734e01efc9.txt",
+      "b4e733b642362149.txt"
+    ],
+    "documents": [
+      "8d373fb58870f76c.txt",
+      "f56112734e01efc9.txt",
+      "b4e733b642362149.txt",
+      "5f7262df6de1842b.txt"
+    ],
+    "claims": [
+      {
+        "text": "The passage \"Population Serologic Immunity to Human and Avian H2N2 Viruses in the United States and Hong Kong for Pandemic Risk Assessment\" states that the H1N1 virus reappeared in 2009, suggesting that it had disappeared from humans for some time before this.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "1631"
+  },
+  {
+    "question": "What happens  during the replication process?",
+    "relevant_sources": [
+      "d4ec5f2c0feaa79c.txt",
+      "c521a8df0f1dedf4.txt"
+    ],
+    "documents": [
+      "724c9597b906f445.txt",
+      "d4ec5f2c0feaa79c.txt",
+      "5de7c80bb5b8484c.txt",
+      "c521a8df0f1dedf4.txt"
+    ],
+    "claims": [
+      {
+        "text": "During the replication process, mRNAs undergo a CBC-mediated pioneer round of translation in the cytoplasm, followed by displacement of CBC and activation by the eukaryotic initiation factor 4F complex and eIF4B.",
+        "hallucinated": false
+      },
+      {
+        "text": "The mRNA then acquires a \"closed-loop\" structure required for optimal mRNA recruitment into the 43S pre-initiation complex.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the ATP-binding cassette protein ABCE1 dissociates the post-TC into the 60S subunit, and the tRNA-and mRNA-bound 40S subunit.",
+        "hallucinated": false
+      },
+      {
+        "text": "This process involves initiation, elongation, and termination steps, and includes the maturation and export of mRNAs through the nuclear pores to the cytoplasm, cap-dependent translation initiation, and the engagement of the large ribosomal subunit to decode the mRNA and assemble.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1391"
+  },
+  {
+    "question": "What does the  study show?",
+    "relevant_sources": [
+      "de9b7ab9aae0cd23.txt",
+      "bdac8f57dad977bb.txt",
+      "9f703dc912929582.txt"
+    ],
+    "documents": [
+      "de9b7ab9aae0cd23.txt",
+      "bdac8f57dad977bb.txt",
+      "9f703dc912929582.txt",
+      "7ecf0f3e78acb105.txt"
+    ],
+    "claims": [
+      {
+        "text": "The provided context does not explicitly mention a specific study, so it is not possible to definitively state what the study shows.",
+        "hallucinated": false
+      },
+      {
+        "text": "Each passage discusses different research studies and their limitations or unexpected findings, but without more specific information about the study in question, it is not possible to determine exactly what the study shows.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "540"
+  },
+  {
+    "question": "What is the regularity of the virion major coat protein lattice useful for?",
+    "relevant_sources": [
+      "4d4429a56ee85162.txt",
+      "b3ff329c144e3708.txt"
+    ],
+    "documents": [
+      "dc326f8bfdefae44.txt",
+      "4d4429a56ee85162.txt",
+      "fbc137ba11256a78.txt",
+      "b3ff329c144e3708.txt"
+    ],
+    "claims": [
+      {
+        "text": "The regularity of the virion major coat protein lattice is useful for the development of an ELISA for testing specific antibodies of clinical pig serum, and it is a valuable tool to monitor the prevalence of the PCV3 virus.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "740"
+  },
+  {
+    "question": "In vitro comparison of antiviral activity of Chloroquine(CQ) and Hydroxychloroquine(HCQ) against COVID-19?",
+    "relevant_sources": [
+      "7775dcf9064d1296.txt",
+      "b432d133e0a1c1ab.txt",
+      "9669fbe5e97ba880.txt",
+      "f7407bf62f6f1efd.txt"
+    ],
+    "documents": [
+      "7775dcf9064d1296.txt",
+      "b432d133e0a1c1ab.txt",
+      "9669fbe5e97ba880.txt",
+      "f7407bf62f6f1efd.txt"
+    ],
+    "claims": [
+      {
+        "text": "The in vitro comparison of antiviral activity of Chloroquine (CQ) and Hydroxychloroquine (HCQ) against SARS-CoV-2 showed that the 50% maximal effective concentration for CQ was lower than HCQ, indicating that the anti-SARS-CoV-2 activity of HCQ seems to be less potent compared to CQ, at least at certain multiplicities of infection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "406"
+  },
+  {
+    "question": "What is a conclusion of this report?",
+    "relevant_sources": [
+      "a6b7dc13ce1dd2db.txt"
+    ],
+    "documents": [
+      "5371f6497ca03208.txt",
+      "e1e3d087d6781d28.txt",
+      "356415d0e47b1cac.txt",
+      "a6b7dc13ce1dd2db.txt"
+    ],
+    "claims": [
+      {
+        "text": "The conclusion of the report is that strong conclusive statements are difficult to make.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "1102"
+  },
+  {
+    "question": "What are the results of filamentous phage immunizations in mice?",
+    "relevant_sources": [
+      "43fd120972487d9b.txt",
+      "43fd120972487d9b.txt",
+      "a4e5ca63299762b5.txt"
+    ],
+    "documents": [
+      "43fd120972487d9b.txt",
+      "43fd120972487d9b.txt",
+      "a4e5ca63299762b5.txt",
+      "a4e5ca63299762b5.txt"
+    ],
+    "claims": [
+      {
+        "text": "The results of filamentous phage immunizations in mice show that serum antibody titers against the phage typically reach 1:10 5 -1:10 6 after 2-3 immunizations, and are maintained for at least 1 year postimmunization.",
+        "hallucinated": false
+      },
+      {
+        "text": "Primary antibody responses against the phage appear to be composed of a mixture of IgM and IgG2b isotypes in C57BL/6 mice, while secondary antibody responses were not described in the provided context.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "761"
+  },
+  {
+    "question": "What is marked in green?",
+    "relevant_sources": [
+      "401adcd37144558d.txt",
+      "c685c80494e40934.txt"
+    ],
+    "documents": [
+      "401adcd37144558d.txt",
+      "ffaa506046f3c5f9.txt",
+      "f828fe6b0d1e0e5e.txt",
+      "c685c80494e40934.txt"
+    ],
+    "claims": [
+      {
+        "text": "In the first and fourth passages, the color green is used to mark certain elements.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the first passage, \"the green oval\" is mentioned, while in the fourth passage, an \"unpaired green dot\" is referenced.",
+        "hallucinated": false
+      },
+      {
+        "text": "So, in both cases, something specific is marked in green - an oval and a dot.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "708"
+  },
+  {
+    "question": "How can CCR5's effect in HIV-1 transmission be reduced?",
+    "relevant_sources": [
+      "6c4c66a0cbaf6db4.txt",
+      "09cd88c7cb8e5703.txt"
+    ],
+    "documents": [
+      "6c4c66a0cbaf6db4.txt",
+      "09cd88c7cb8e5703.txt",
+      "179de3ea2815f1c0.txt",
+      "822d16f063a3c2eb.txt"
+    ],
+    "claims": [
+      {
+        "text": "CCR5's effect in HIV-1 transmission can be reduced by using CCR5 inhibitors or by targeting the co-receptor conversion from CCR5 to CCR5/CXCR4 and finally to CXCR4.",
+        "hallucinated": true
+      },
+      {
+        "text": "Additionally, individuals with a 32 base pair deletion in CCR5 that disrupts its expression are largely HIV-1 resistant.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "8"
+  },
+  {
+    "question": "What followed the reverse transcription step in the analysis?",
+    "relevant_sources": [
+      "88863b27b637df2f.txt",
+      "68cd718a2737ef11.txt",
+      "8978a4e0ba8b642d.txt",
+      "924fec0a1a500fb2.txt"
+    ],
+    "documents": [
+      "88863b27b637df2f.txt",
+      "68cd718a2737ef11.txt",
+      "8978a4e0ba8b642d.txt",
+      "924fec0a1a500fb2.txt"
+    ],
+    "claims": [
+      {
+        "text": "In the first and fourth passages, the next step after reverse transcription was real-time PCR analysis using Taqman RT-qPCR and TaqR mastermix, respectively.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the second passage, the next step after reverse transcription was RT-qPCR analysis with SYBR green.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the third passage, the next step after reverse transcription was real-time PCR analysis using the TaqMan Gene Expression Assays.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "88"
+  }
+]

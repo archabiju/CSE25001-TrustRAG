@@ -1,0 +1,73 @@
+{
+  "val_report": "evaluation/results/tune_val_small_report.json",
+  "test_report": "evaluation/results/ragbench_report.json",
+  "features": [
+    "nli",
+    "bert",
+    "cos",
+    "nli_chunk",
+    "bert_chunk"
+  ],
+  "val_claims": 1243,
+  "test_claims": 1361,
+  "test_hallucinated": 483,
+  "test_majority_class_accuracy": 0.6451,
+  "models": {
+    "logistic regression": {
+      "best_accuracy_on_val": {
+        "precision": 0.5692,
+        "recall": 0.528,
+        "f1": 0.5478,
+        "accuracy": 0.6907,
+        "tp": 255,
+        "fp": 193,
+        "fn": 228,
+        "tn": 685,
+        "support": 1361,
+        "auroc": 0.74,
+        "threshold": 0.45
+      },
+      "best_f1_on_val": {
+        "precision": 0.5359,
+        "recall": 0.7412,
+        "f1": 0.6221,
+        "accuracy": 0.6804,
+        "tp": 358,
+        "fp": 310,
+        "fn": 125,
+        "tn": 568,
+        "support": 1361,
+        "auroc": 0.74,
+        "threshold": 0.37
+      }
+    },
+    "gradient boosting": {
+      "best_accuracy_on_val": {
+        "precision": 0.584,
+        "recall": 0.619,
+        "f1": 0.601,
+        "accuracy": 0.7083,
+        "tp": 299,
+        "fp": 213,
+        "fn": 184,
+        "tn": 665,
+        "support": 1361,
+        "auroc": 0.7533,
+        "threshold": 0.45
+      },
+      "best_f1_on_val": {
+        "precision": 0.5471,
+        "recall": 0.7453,
+        "f1": 0.631,
+        "accuracy": 0.6907,
+        "tp": 360,
+        "fp": 298,
+        "fn": 123,
+        "tn": 580,
+        "support": 1361,
+        "auroc": 0.7533,
+        "threshold": 0.33
+      }
+    }
+  }
+}

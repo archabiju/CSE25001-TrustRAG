@@ -1,0 +1,5424 @@
+[
+  {
+    "question": "What is the use of search option in tne smart hub?",
+    "relevant_sources": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt"
+    ],
+    "documents": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt",
+      "895f674a69993c80.txt"
+    ],
+    "claims": [
+      {
+        "text": "The search option in Smart Hub allows users to search the Internet, install and use various apps, view photos and videos, listen to music stored on external storage devices, and perform more functions.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_186"
+  },
+  {
+    "question": "Can I select Sound Feedback?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt"
+    ],
+    "documents": [
+      "b50d4b4c38b9b76c.txt",
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, there is no mention of being able to select \"Sound Feedback\" as a specific option.",
+        "hallucinated": false
+      },
+      {
+        "text": "The sound settings mentioned include selecting a sound mode suitable for content type or listening environment, such as Standard, Optimized, or Amplify.",
+        "hallucinated": false
+      },
+      {
+        "text": "There is also mention of adjusting expert settings, but Sound Feedback is not explicitly noted as an option.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_524"
+  },
+  {
+    "question": "What do I do if the channel is not found?",
+    "relevant_sources": [
+      "d763aedaf08d7a0e.txt",
+      "d4271cbac14d3dbe.txt",
+      "cd2330ccfebf3090.txt"
+    ],
+    "documents": [
+      "d763aedaf08d7a0e.txt",
+      "d4271cbac14d3dbe.txt",
+      "cd2330ccfebf3090.txt"
+    ],
+    "claims": [
+      {
+        "text": "If the channel is not found, you should try scanning for available channels by selecting the option \"Settings\" then \"Broadcasting\" then \"Auto Program\" on your TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure not to use this function if your TV is connected to a cable box or satellite box.",
+        "hallucinated": false
+      },
+      {
+        "text": "Auto Program will delete the existing channel list and save the newly scanned channels.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_423"
+  },
+  {
+    "question": "Can I set the current time on the TV?",
+    "relevant_sources": [
+      "3834cb1f0b88d6cb.txt"
+    ],
+    "documents": [
+      "3834cb1f0b88d6cb.txt",
+      "314b23d6910ed425.txt",
+      "015b002c4f822424.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can set the current time on the TV either manually or automatically.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_529"
+  },
+  {
+    "question": "What are the steps to connect my mobile device to the TV?",
+    "relevant_sources": [
+      "4021bc1fdd7843ad.txt",
+      "4c2047501adea39a.txt"
+    ],
+    "documents": [
+      "4021bc1fdd7843ad.txt",
+      "4c2047501adea39a.txt",
+      "f49762dd895ae9c0.txt"
+    ],
+    "claims": [
+      {
+        "text": "1. Start the SmartThings app on your mobile device. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Tap Add Device on the dashboard of the SmartThings app. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Connectable TVs will be searched for. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the model of your TV from the search results. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Enter the PIN number displayed on the TV screen. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once the TV is registered with your Samsung account, you can use the SmartThings app to control the TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_590"
+  },
+  {
+    "question": "How do I get better audio quality. What are the connections guidelines for it?",
+    "relevant_sources": [
+      "ce7008ff51e31330.txt",
+      "32427016bb1d7072.txt",
+      "9bbddb4d4a005e48.txt"
+    ],
+    "documents": [
+      "ce7008ff51e31330.txt",
+      "32427016bb1d7072.txt",
+      "9bbddb4d4a005e48.txt"
+    ],
+    "claims": [
+      {
+        "text": "To get better audio quality, it is recommended to use an AV receiver when connecting audio devices.",
+        "hallucinated": false
+      },
+      {
+        "text": "When connecting an external audio device using an optical cable, ensure that you turn on the external audio device before connecting the optical cable.",
+        "hallucinated": false
+      },
+      {
+        "text": "By doing so, the Sound Output setting will be automatically changed to the connected device.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, you can manually change the Sound Output setting by using the Quick Settings screen or the Settings screen to select Audio Out/Optical on the Sound Output menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you encounter unusual noises coming from a connected audio device, it may indicate a problem with the audio device itself, and you should seek assistance from the manufacturer.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, digital audio is only available with 5.1 channel broadcasts.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_599"
+  },
+  {
+    "question": "How do I update TV’s software through Internet?",
+    "relevant_sources": [
+      "6b17f06c2d3aac73.txt"
+    ],
+    "documents": [
+      "56e9627d42622eab.txt",
+      "73201c76382dcbcc.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "To update the TV's software through the Internet, you need to go to Settings, then Support, then Software Update, and finally select Update Now or Try Now.",
+        "hallucinated": false
+      },
+      {
+        "text": "This process requires an active Internet connection for the TV to download and apply the software update automatically.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_267"
+  },
+  {
+    "question": "How do I enable audio for video description function?",
+    "relevant_sources": [
+      "60e82097b74c8ca7.txt",
+      "7376389abf84b6c5.txt"
+    ],
+    "documents": [
+      "60e82097b74c8ca7.txt",
+      "7376389abf84b6c5.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "To enable audio for the video description function, you need to follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the VOL button on the remote to bring up the Accessibility Shortcuts menu. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the up or down directional buttons on the remote to highlight the Video Description option. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button on the remote to turn Video Description on or off. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Close the menu either by pressing on the remote or by highlighting Close with the right directional button and then pressing the Select button.",
+        "hallucinated": false
+      },
+      {
+        "text": "By following these steps, you can activate the audio guide that provides an audio description of video scenes for the visually impaired.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_390"
+  },
+  {
+    "question": "I want to update the TV automatically. How can I do that ?",
+    "relevant_sources": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt"
+    ],
+    "documents": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "To update the TV automatically, ensure that the TV is connected to the Internet.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, go to Settings, navigate to Support, select Software Update, and then choose Auto Update.",
+        "hallucinated": false
+      },
+      {
+        "text": "If Auto Update is not already enabled, you can use the Select button to turn it on.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once enabled, the TV's software will update itself automatically in the background while you are watching TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "The update will be applied the next time the TV is turned on.",
+        "hallucinated": false
+      },
+      {
+        "text": "Just make sure to agree to the Smart Hub terms and conditions for Auto Update to work.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_567"
+  },
+  {
+    "question": "What are the precautions for bixby?",
+    "relevant_sources": [
+      "60acce3c67103645.txt",
+      "60acce3c67103645.txt"
+    ],
+    "documents": [
+      "60acce3c67103645.txt",
+      "60acce3c67103645.txt",
+      "90bdc24e3174ac68.txt"
+    ],
+    "claims": [
+      {
+        "text": "1. The supported voice interaction languages and features may differ depending on the geographical area. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Bixby is available only when the TV is connected to the Internet. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "The existing functional specifications may be changed if Bixby is updated. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Bixby is available only on TVs that support it and come with remote controls that have a microphone. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Symbols including and special characters are not supported, so if a word or sentence contains numeric values or symbols, the function may not operate properly. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Searched results may not provide complete results, and you may be required to pay for some apps. 7.",
+        "hallucinated": false
+      },
+      {
+        "text": "To use the voice text input function and Smart Search function, you must consent to provisions allowing third parties to collect and use your voice data. 8.",
+        "hallucinated": false
+      },
+      {
+        "text": "To use the Bixby function, you must agree to Smart Hub's Terms of Use, agree to a guidance regarding the collection and use of personal information for the Smart Hub service, and consent to the collection and use of personal information for the voice interaction-based service. 9.",
+        "hallucinated": false
+      },
+      {
+        "text": "The voice interaction rate differs with the volume/tone, pronunciation, and ambient sound environment (TV sound and ambient noise).",
+        "hallucinated": false
+      },
+      {
+        "text": "The optimal volume for voice commands is between 75 dB and 80 dB.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_275"
+  },
+  {
+    "question": "I want to know about settings option in smart hub. What is it?",
+    "relevant_sources": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt"
+    ],
+    "documents": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt",
+      "051b3de8ab2667da.txt"
+    ],
+    "claims": [
+      {
+        "text": "The settings option in Smart Hub allows you to view the entire text of the Terms & Policy document, cancel the Smart Hub service agreement, and perform a self-diagnosis and reset of Smart Hub settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "This option can be accessed by navigating to Settings Support.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_461"
+  },
+  {
+    "question": "Explain the procedure to adjust HDMI black level?",
+    "relevant_sources": [
+      "17e44e596e98ad5c.txt"
+    ],
+    "documents": [
+      "17e44e596e98ad5c.txt",
+      "4cbc515e6a9f791e.txt",
+      "c05c3a8368499805.txt"
+    ],
+    "claims": [
+      {
+        "text": "To adjust the HDMI black level, you need to go to the TV settings and access the General External Device Manager.",
+        "hallucinated": false
+      },
+      {
+        "text": "From there, select HDMI Black Level.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure the input signal connected to the TV via an HDMI connector is set to RGB444 for this function to be available.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust the black level using the HDMI Black Level function to compensate for low black levels, low contrast, or dull colors generated by external devices connected to the TV via an HDMI cable.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_507"
+  },
+  {
+    "question": "What is picture mode?",
+    "relevant_sources": [
+      "1f7685640c4134ba.txt"
+    ],
+    "documents": [
+      "1f7685640c4134ba.txt",
+      "85d019ce2d2e97eb.txt",
+      "4cbc515e6a9f791e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Picture mode is a feature that allows users to select different settings for their TV's picture quality in order to provide the best viewing experience.",
+        "hallucinated": false
+      },
+      {
+        "text": "This can include options such as Dynamic, Standard, Natural, and Movie modes, each with their own specific adjustments for brightness, color, and contrast.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_50"
+  },
+  {
+    "question": "How do I configure Color Space Settings?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "4cbc515e6a9f791e.txt",
+      "85d019ce2d2e97eb.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "To configure Color Space Settings, go to Settings > Picture > Expert Settings > Color Space Settings.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_225"
+  },
+  {
+    "question": "How can I schedule any program?",
+    "relevant_sources": [
+      "015b002c4f822424.txt",
+      "5f328c98668e77dc.txt"
+    ],
+    "documents": [
+      "015b002c4f822424.txt",
+      "5f328c98668e77dc.txt",
+      "2a15e581d3c131b4.txt"
+    ],
+    "claims": [
+      {
+        "text": "To schedule any program, you can follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "On the Guide screen, select the program you would like to view. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the Select button. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Schedule Viewing\" in the pop-up menu that appears. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can also schedule a program by pressing the Select button while watching TV, selecting the program in the Program Info window, and choosing \"Schedule Viewing.\" 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Finally, you can use the Live TV Schedule Manager to add a viewing by setting the values for Antenna Channel, Repeat Date, and Start Time of the program you want to watch, then saving the schedule.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_139"
+  },
+  {
+    "question": "How to surf internet on my TV?",
+    "relevant_sources": [
+      "54a24bdb39aa1701.txt",
+      "a8b190a312486c14.txt"
+    ],
+    "documents": [
+      "c9d92da21b26db62.txt",
+      "54a24bdb39aa1701.txt",
+      "a8b190a312486c14.txt"
+    ],
+    "claims": [
+      {
+        "text": "To surf the internet on your TV, you first need to connect to the internet network.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can do this by establishing either a wired or wireless internet connection.",
+        "hallucinated": false
+      },
+      {
+        "text": "If connecting wired, use a CAT 7 (*STP type) cable and ensure your network speed is above 10 Mbps.",
+        "hallucinated": false
+      },
+      {
+        "text": "If connecting wirelessly, make sure you have your wireless router's SSID and password settings, then follow the on-screen directions.",
+        "hallucinated": false
+      },
+      {
+        "text": "After connecting to the internet, you can access the internet function on your TV and view recently viewed websites or featured recommendations.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can select a desired website for immediate access, scroll web pages using the Directional Pad, and enhance your experience by connecting a keyboard and mouse.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_98"
+  },
+  {
+    "question": "I am not getting full display picture. How do I do that?",
+    "relevant_sources": [
+      "bda67637d9d6f0a9.txt",
+      "1cd07d35a0559997.txt"
+    ],
+    "documents": [
+      "bda67637d9d6f0a9.txt",
+      "1cd07d35a0559997.txt",
+      "e73498f4e017afaa.txt"
+    ],
+    "claims": [
+      {
+        "text": "To ensure you are getting a full display picture on your TV screen, you can try adjusting the Picture Size settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "Navigate to Settings, then Picture, and then Picture Size.",
+        "hallucinated": false
+      },
+      {
+        "text": "From there, you can choose between options such as 16:9, Standard, Custom, and 4:3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure to avoid watching your TV in 4:3 mode for extended periods to prevent damage to the screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "Keep in mind that supported picture sizes can differ depending on the input signal.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, there is a function called \"Fit to Screen\" that may help fit the picture to the screen, but note that this function may not be supported depending on the Picture Size setting or broadcast signals.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_101"
+  },
+  {
+    "question": "How do I open the accessibility Shortcuts menu?",
+    "relevant_sources": [
+      "2e1a7f0305733a11.txt",
+      "ecf5f0400837c0b6.txt"
+    ],
+    "documents": [
+      "2e1a7f0305733a11.txt",
+      "ecf5f0400837c0b6.txt",
+      "7be8f641eae93758.txt"
+    ],
+    "claims": [
+      {
+        "text": "To open the Accessibility Shortcuts menu, you need to press and hold the Volume button on the Samsung Smart Remote for 1 second or more.",
+        "hallucinated": false
+      },
+      {
+        "text": "The Volume button is located slightly below the middle of the remote.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_125"
+  },
+  {
+    "question": "How do I select and view channels from favorite list only ?",
+    "relevant_sources": [
+      "1a25650d613a40ef.txt"
+    ],
+    "documents": [
+      "1a25650d613a40ef.txt",
+      "df74c22cb8886fe7.txt",
+      "cb35fe933128e4c4.txt"
+    ],
+    "claims": [
+      {
+        "text": "To select and view channels from a favorite list only, you need to press the right directional button on your remote control while in the Live TV Channel List.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, you can select the desired list among the five favorites lists on the screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "The channels in the selected favorites list will appear.",
+        "hallucinated": false
+      },
+      {
+        "text": "Only favorites lists that contain registered channels will display channels.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_325"
+  },
+  {
+    "question": "Where do I find Guide Screen option?",
+    "relevant_sources": [
+      "7376389abf84b6c5.txt",
+      "07b7a6f4c2da10d3.txt"
+    ],
+    "documents": [
+      "7376389abf84b6c5.txt",
+      "07b7a6f4c2da10d3.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "To find the Guide Screen option, you need to access the Accessibility Shortcuts menu by pressing and holding the VOL button on the remote.",
+        "hallucinated": true
+      },
+      {
+        "text": "Then, use the up or down directional buttons on the remote to move to and highlight the Learn Menu Screen option.",
+        "hallucinated": true
+      },
+      {
+        "text": "Press the Select button on the remote to enter and learn about the TV menu.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_146"
+  },
+  {
+    "question": "How do I use virtual numeric pad?",
+    "relevant_sources": [
+      "2f5fd404ecb9e8c0.txt",
+      "69d6bd48da3c2164.txt"
+    ],
+    "documents": [
+      "2f5fd404ecb9e8c0.txt",
+      "69d6bd48da3c2164.txt",
+      "e2d90f676cbf1618.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, there is no specific mention of a virtual numeric pad.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, if your TV has a virtual keyboard, you may be able to access a virtual numeric pad within that keyboard interface.",
+        "hallucinated": true
+      },
+      {
+        "text": "Typically, the virtual keyboard may include numbers along with alphabets, and you can switch between alpha-numeric characters using the directional keys on the remote control.",
+        "hallucinated": true
+      },
+      {
+        "text": "If the virtual numeric pad is available, it should be accessible on the virtual keyboard screen by selecting the appropriate options.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_135"
+  },
+  {
+    "question": "What is the function of 'Learn Menu Screen'?",
+    "relevant_sources": [
+      "07b7a6f4c2da10d3.txt"
+    ],
+    "documents": [
+      "c485f169e8315a6d.txt",
+      "07b7a6f4c2da10d3.txt",
+      "3dc1fccf27ac0fcc.txt"
+    ],
+    "claims": [
+      {
+        "text": "The function of 'Learn Menu Screen' is to help individuals learn the menus on the TV screen by enabling the TV to tell them the structure and features of the menus they select.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_396"
+  },
+  {
+    "question": "Where do I find e-Manual?",
+    "relevant_sources": [
+      "b74a9fb23024813c.txt",
+      "3aa9725c578b4d39.txt"
+    ],
+    "documents": [
+      "7689c71d83b707ef.txt",
+      "b74a9fb23024813c.txt",
+      "3aa9725c578b4d39.txt"
+    ],
+    "claims": [
+      {
+        "text": "You can find the e-Manual on your TV by pressing the E-MANUAL button on the standard remote control to open the menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "Alternatively, you can press the button to open Smart Hub, then navigate to Settings, Support, and select Open e-Manual to access the e-Manual.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_179"
+  },
+  {
+    "question": "My TV screen automatically became black screen. How ?",
+    "relevant_sources": [
+      "855ce3a054606206.txt"
+    ],
+    "documents": [
+      "3a9fa2d5329e3bd4.txt",
+      "115e2b790615350d.txt",
+      "855ce3a054606206.txt"
+    ],
+    "claims": [
+      {
+        "text": "Your TV screen automatically became a black screen due to the Ambient Mode feature.",
+        "hallucinated": false
+      },
+      {
+        "text": "This feature adjusts the brightness and appearance of the screen based on the surroundings.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the surroundings become dark or if there is no external operation, the TV will go into a black screen state, which is a soft-off mode.",
+        "hallucinated": false
+      },
+      {
+        "text": "The screen will return to the Ambient Mode when the surroundings become bright again.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_470"
+  },
+  {
+    "question": "Can I select an external device connected to the TV?",
+    "relevant_sources": [
+      "aed04e883c007f8f.txt"
+    ],
+    "documents": [
+      "3c813959f98ed215.txt",
+      "aed04e883c007f8f.txt",
+      "5bec1c521dbb36d0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can select an external device connected to the TV by using the Source screen and pointing the TV's remote control at the device.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will allow you to control and switch to the output of the selected external device.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_555"
+  },
+  {
+    "question": "How do I do factory reset?",
+    "relevant_sources": [
+      "b56649a5477f74a8.txt",
+      "0b10405e03a4934a.txt"
+    ],
+    "documents": [
+      "b56649a5477f74a8.txt",
+      "6c425bff7ca1edc0.txt",
+      "0b10405e03a4934a.txt"
+    ],
+    "claims": [
+      {
+        "text": "To do a factory reset on your TV, go to the Settings menu and look for the option to reset the TV to the factory defaults.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the reset option and enter your security PIN when prompted.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, the TV will turn off and on again automatically, displaying the Start Setup screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "For more detailed instructions, refer to the user manual that came with your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_405"
+  },
+  {
+    "question": "Can I select Standard sound mode?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt"
+    ],
+    "documents": [
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt",
+      "1f7685640c4134ba.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided information, yes, you can select the Standard sound mode.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_513"
+  },
+  {
+    "question": "How do I edit channels?",
+    "relevant_sources": [
+      "2a1c7967265f3709.txt",
+      "904872db22dedcf2.txt",
+      "1f96cb5c9a22e681.txt"
+    ],
+    "documents": [
+      "2a1c7967265f3709.txt",
+      "904872db22dedcf2.txt",
+      "1f96cb5c9a22e681.txt"
+    ],
+    "claims": [
+      {
+        "text": "To edit channels, you can access the Edit Channels screen on your TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "From there, you can select a channel to either delete it or restore it.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, you can edit your Favorites List by selecting Favorites and then navigating to the Edit Favorites screen.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_318"
+  },
+  {
+    "question": "Can I change the menu language option?",
+    "relevant_sources": [
+      "9f11ec70cb360aea.txt"
+    ],
+    "documents": [
+      "07b7a6f4c2da10d3.txt",
+      "7be8f641eae93758.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, it is mentioned that the Voice Guide function is provided in the language specified on the Language screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, it also states that some languages may not be supported by the Voice Guide even though they are listed in the Language screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is also mentioned that English is always supported.",
+        "hallucinated": false
+      },
+      {
+        "text": "Therefore, the ability to change the menu language option may be limited to the languages supported by the Voice Guide function.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_618"
+  },
+  {
+    "question": "How can I check app details?",
+    "relevant_sources": [
+      "3b451992e704be5a.txt"
+    ],
+    "documents": [
+      "d9a50339356858f7.txt",
+      "3b451992e704be5a.txt",
+      "28b4d0656f146bef.txt"
+    ],
+    "claims": [
+      {
+        "text": "To check app details, you need to select the app you want to check, then choose \"View Details.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "This will bring up the app information screen where you can find details about the app.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_85"
+  },
+  {
+    "question": "I want to change the auto brightness setting. How can I do that?",
+    "relevant_sources": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt"
+    ],
+    "documents": [
+      "1345bc1d9ce358b1.txt",
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt"
+    ],
+    "claims": [
+      {
+        "text": "To change the auto brightness setting, you can go to the Ambient Mode state on your TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "In this state, you can set up and enjoy visual information and design, while less power is consumed and brightness is automatically adjusted by the illuminance sensor.",
+        "hallucinated": false
+      },
+      {
+        "text": "To adjust the auto brightness setting, you can refer to the Ambient Mode settings on your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_478"
+  },
+  {
+    "question": "Explain the steps how to do Schedule Recording from the guide screen?",
+    "relevant_sources": [
+      "5e692515b5e9724a.txt",
+      "f2011071b41cbb14.txt"
+    ],
+    "documents": [
+      "5e692515b5e9724a.txt",
+      "f2011071b41cbb14.txt",
+      "e46db8bc95ca294d.txt"
+    ],
+    "claims": [
+      {
+        "text": "To do Schedule Recording from the guide screen, follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Open the program guide on your TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Move to the program you want to schedule for recording. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button on your remote control while on the program to see a pop-up menu. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the up and down directional buttons to navigate the menu. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Move to the \"Schedule Recording\" option in the menu. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button to choose the \"Schedule Recording\" option. 7.",
+        "hallucinated": false
+      },
+      {
+        "text": "You will hear a message confirming that the program has been set to record, and an icon will visually appear next to the program title indicating it is scheduled for recording. 8.",
+        "hallucinated": false
+      },
+      {
+        "text": "You will then be returned to the program guide with the scheduled recording set up. 9.",
+        "hallucinated": false
+      },
+      {
+        "text": "To find out if a program is set to record or to cancel a scheduled recording, press the Select button on the program.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the program is already set to record, you will see the option to \"Cancel Scheduled Recording\" in the menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press Select to cancel the scheduled recording, or simply press the button to go back to the program guide without cancelling the recording.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_287"
+  },
+  {
+    "question": "How can I record my scheduled program?",
+    "relevant_sources": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt"
+    ],
+    "documents": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt",
+      "5f328c98668e77dc.txt"
+    ],
+    "claims": [
+      {
+        "text": "To record your scheduled program, you can follow the steps below: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Open the program guide and move to the program you want to record. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button and select \"Schedule Recording\" from the pop-up menu. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "A message will confirm that the program has been set to record, and an icon will be displayed next to the program title. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "The program will be recorded at the scheduled time.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_140"
+  },
+  {
+    "question": "How do I fix Weak or No Signal issue?",
+    "relevant_sources": [
+      "d763aedaf08d7a0e.txt",
+      "70f85feb3876dc02.txt"
+    ],
+    "documents": [
+      "d763aedaf08d7a0e.txt",
+      "70f85feb3876dc02.txt",
+      "2bc8e870c48f9e85.txt"
+    ],
+    "claims": [
+      {
+        "text": "To fix the Weak or No Signal issue, you can try the following steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Check the digital channel signal info and strength in the TV settings. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "If your TV is attached to a separate over-the-air antenna, adjust the antenna for increased signal strength. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select high definition (HD) channels or programs to improve picture quality. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure that all cables are securely connected and that your antenna is positioned correctly. 5.",
+        "hallucinated": true
+      },
+      {
+        "text": "Confirm that there are no obstacles blocking the signal to the TV.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_434"
+  },
+  {
+    "question": "How do I reset sound settings?",
+    "relevant_sources": [
+      "0b10405e03a4934a.txt"
+    ],
+    "documents": [
+      "d94e61f248681263.txt",
+      "0b10405e03a4934a.txt",
+      "798ecbd4739dac60.txt"
+    ],
+    "claims": [
+      {
+        "text": "To reset sound settings, you can go to the Sound section in the TV settings and look for an option that allows you to reset sound settings back to their default settings.",
+        "hallucinated": true
+      },
+      {
+        "text": "This can be found under the Sound Support Functions or Expert Settings menu.",
+        "hallucinated": true
+      },
+      {
+        "text": "It should be an option similar to \"Reset Sound\" or \"Initialize Sound Settings.\"",
+        "hallucinated": true
+      },
+      {
+        "text": "By selecting this option, you will reset the sound settings of your TV to the default settings.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_458"
+  },
+  {
+    "question": "From where I can select beautiful screens?",
+    "relevant_sources": [
+      "6d4df35575e9c318.txt",
+      "f9b082517183ea72.txt"
+    ],
+    "documents": [
+      "6d4df35575e9c318.txt",
+      "1f7685640c4134ba.txt",
+      "f9b082517183ea72.txt"
+    ],
+    "claims": [
+      {
+        "text": "You can select beautiful screens from the Ambient Mode by pressing the button.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_196"
+  },
+  {
+    "question": "What can I do if I am getting distorted picture on TV?",
+    "relevant_sources": [
+      "3a9fa2d5329e3bd4.txt"
+    ],
+    "documents": [
+      "e73498f4e017afaa.txt",
+      "d763aedaf08d7a0e.txt",
+      "3a9fa2d5329e3bd4.txt"
+    ],
+    "claims": [
+      {
+        "text": "If you are getting a distorted picture on your TV, you can try the following steps:",
+        "hallucinated": false
+      },
+      {
+        "text": "- Check the video input connectors to ensure they are connected to the correct external device video output connectors.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Confirm that the Pb, Pr, and Y jacks are plugged into their proper connectors if the TV is connected to an external device via a component cable.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Adjust settings such as Contrast, Brightness, Sharpness, Color, and Tint in the Picture Expert Settings menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Use the Auto Motion Plus function to resolve ghosting or blurring on the screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Upgrade to a digital cable box or satellite box if you have an analog cable box or satellite box.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Use HDMI or Component cables to deliver HD picture quality.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Adjust the cable box or satellite box's video output resolution to 1080i or 720p.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Ensure that mobile phones are not used close to the TV to prevent noise on analog and digital channels.",
+        "hallucinated": false
+      },
+      {
+        "text": "- Check for correct and secure Component cable connections to avoid color problems or a blank screen.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_437"
+  },
+  {
+    "question": "Can I do Sound Mirroring?",
+    "relevant_sources": [
+      "150447f8a986b5a0.txt",
+      "9b82c57c4c7d9832.txt"
+    ],
+    "documents": [
+      "150447f8a986b5a0.txt",
+      "7af87ef2874c34af.txt",
+      "9b82c57c4c7d9832.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can do Sound Mirroring using the SmartThings app.",
+        "hallucinated": false
+      },
+      {
+        "text": "Sound Mirroring allows you to share your mobile device's sound using your TV speakers.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, this function may not be supported depending on the specific TV model or mobile device being used.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_522"
+  },
+  {
+    "question": "How to use the sleep timer and turn off the TV using the off timer?",
+    "relevant_sources": [
+      "314b23d6910ed425.txt"
+    ],
+    "documents": [
+      "314b23d6910ed425.txt",
+      "1345bc1d9ce358b1.txt",
+      "6e2270407e0e671e.txt"
+    ],
+    "claims": [
+      {
+        "text": "To use the sleep timer, go to Settings > General > System Manager > Time > Sleep Timer.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can set the sleep timer for up to 180 minutes after which it will automatically turn off the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "To turn off the TV using the off timer, go to Settings > General > System Manager > Time > Off Timer.",
+        "hallucinated": false
+      },
+      {
+        "text": "Set the Off Timer to shut off the TV automatically at a specific time.",
+        "hallucinated": false
+      },
+      {
+        "text": "The Off Timer is only available if the Clock has been set.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_26"
+  },
+  {
+    "question": "How do I configure RGB Only Mode and Color Space Settings?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "4cbc515e6a9f791e.txt",
+      "1f7685640c4134ba.txt",
+      "85d019ce2d2e97eb.txt"
+    ],
+    "claims": [
+      {
+        "text": "To configure RGB Only Mode and Color Space Settings, you would need to access the advanced picture settings on your device.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the settings menu, look for the options for Expert Settings or Picture Expert Settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "Within these settings, you should see the option to configure RGB Only Mode and Color Space Settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the \"Try Now\" function next to RGB Only Mode and Color Space Settings to adjust and customize these specific picture settings to your preferences.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_22"
+  },
+  {
+    "question": "What is Default / CC1 ~ CC4/ Text1 ~ Text4 and Default / Service1 ~ Service6 / CC1 ~ CC4 / Text1 ~ Text4?",
+    "relevant_sources": [
+      "8b90e77410b1a658.txt"
+    ],
+    "documents": [
+      "8b90e77410b1a658.txt",
+      "85a90ad89d1d1a17.txt",
+      "2f5fd404ecb9e8c0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Default / CC1 ~ CC4/ Text1 ~ Text4 and Default / Service1 ~ Service6 / CC1 ~ CC4 / Text1 ~ Text4 refer to the different caption modes available on the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "CC1 ~ CC4 and Text1 ~ Text4 are for analog channels, while Service1 ~ Service6 and CC1 ~ CC4 / Text1 ~ Text4 are for digital channels.",
+        "hallucinated": false
+      },
+      {
+        "text": "These modes allow users to customize caption settings such as font color, background color, size, etc.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_29"
+  },
+  {
+    "question": "Why my screen getting darker and also sometimes in state of black screen?",
+    "relevant_sources": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt"
+    ],
+    "documents": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "Your screen is getting darker in Ambient Mode when the surroundings get dark, as the TV screen changes automatically according to the lighting conditions.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, your screen may go into a black screen state in Ambient Mode when the surroundings reach a specific level of darkness or if there is no external operation.",
+        "hallucinated": false
+      },
+      {
+        "text": "This is a functionality of the TV to save power and provide a more comfortable viewing experience based on the environment.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_3"
+  },
+  {
+    "question": "How do I invert the screen colors?",
+    "relevant_sources": [
+      "303848eeb78325da.txt"
+    ],
+    "documents": [
+      "303848eeb78325da.txt",
+      "115e2b790615350d.txt",
+      "5cc86d870571c829.txt"
+    ],
+    "claims": [
+      {
+        "text": "To invert the screen colors on your TV, go to Settings, then General, Accessibility, and finally Color Inversion.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once there, select \"Try Now\" to invert the colors of the text and background displayed on the TV screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "The function may not be supported depending on the model or geographical area.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_393"
+  },
+  {
+    "question": "What is connection guide?",
+    "relevant_sources": [
+      "5bec1c521dbb36d0.txt",
+      "5bad7f84d9203ccc.txt"
+    ],
+    "documents": [
+      "5bec1c521dbb36d0.txt",
+      "3a224b57210e5515.txt",
+      "5bad7f84d9203ccc.txt"
+    ],
+    "claims": [
+      {
+        "text": "The connection guide is detailed information about external devices that can be connected to the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "It shows how to connect various external devices such as set-top boxes, game consoles, and PCs using pictures.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you select the connection method and an external device, the connection details appear.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_377"
+  },
+  {
+    "question": "Can I configure the IPv6 connection settings?",
+    "relevant_sources": [
+      "cb508948f7fed789.txt"
+    ],
+    "documents": [
+      "cb508948f7fed789.txt",
+      "d61af90e804c3cfe.txt",
+      "a8b190a312486c14.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, it is mentioned that IPv6 connection settings can be configured in the network settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, it is also noted that this function may not be supported depending on the model or geographical area.",
+        "hallucinated": false
+      },
+      {
+        "text": "Therefore, it is possible to configure IPv6 connection settings if the function is supported by your device.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_580"
+  },
+  {
+    "question": "Can I turn off the TV using off timer?",
+    "relevant_sources": [
+      "314b23d6910ed425.txt"
+    ],
+    "documents": [
+      "314b23d6910ed425.txt",
+      "1345bc1d9ce358b1.txt",
+      "c5a91bb405ae87c7.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can turn off the TV using the Off Timer.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_537"
+  },
+  {
+    "question": "How to set Daylight Saving Time (DST)?",
+    "relevant_sources": [
+      "3834cb1f0b88d6cb.txt"
+    ],
+    "documents": [
+      "3834cb1f0b88d6cb.txt",
+      "015b002c4f822424.txt",
+      "2a15e581d3c131b4.txt"
+    ],
+    "claims": [
+      {
+        "text": "To set Daylight Saving Time (DST), you need to access the Settings, then go to General > System Manager > Time.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure the Clock Mode is set to Auto.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, select the option for DST which will automatically adjust for Daylight Saving Time.",
+        "hallucinated": false
+      },
+      {
+        "text": "This function is only available when the Clock Mode is set to Auto.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_256"
+  },
+  {
+    "question": "How to sign out of Samsung account?",
+    "relevant_sources": [
+      "7b8fcc7658b75e1d.txt"
+    ],
+    "documents": [
+      "7b8fcc7658b75e1d.txt",
+      "dc4d7673a4b3d717.txt",
+      "2257fcb10b0d2bfd.txt"
+    ],
+    "claims": [
+      {
+        "text": "To sign out of your Samsung account, move the focus to your account at Settings General System Manager Samsung Account, and then press the Select button.",
+        "hallucinated": false
+      },
+      {
+        "text": "Or move to My Account Settings General System Manager Samsung Account My Account, and then select Sign Out.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_75"
+  },
+  {
+    "question": "Please provide some instructions on how to schedule program and also can you please explain how to schedule recording??",
+    "relevant_sources": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt"
+    ],
+    "documents": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt",
+      "5f328c98668e77dc.txt"
+    ],
+    "claims": [
+      {
+        "text": "To schedule a program, follow these instructions: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "On the Guide screen, select a program you would like to view. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the Select button. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "From the pop-up menu that appears, select \"Schedule Viewing.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "To schedule recording, follow these instructions: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "On the Guide screen, select a program you would like to record. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the Select button. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "From the pop-up menu that appears, select \"Schedule Recording.\" 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Set the values for Antenna Channel, Repeat Date, Start Time, and End Time of the broadcast program to record. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Save\" to schedule the recording.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you need to cancel a scheduled recording, you can press \"Select\" on the program and choose the \"Cancel Scheduled Recording\" option from the menu.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_39"
+  },
+  {
+    "question": "How can I view and select channels on my favorite lists only?",
+    "relevant_sources": [
+      "1a25650d613a40ef.txt"
+    ],
+    "documents": [
+      "1a25650d613a40ef.txt",
+      "103a182caca728c9.txt",
+      "cb35fe933128e4c4.txt"
+    ],
+    "claims": [
+      {
+        "text": "To view and select channels on your favorite lists only, you need to press the right directional button on your remote control while on the Live TV Channel List.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, select \"Favorites\" and choose the desired list among the five favorites lists displayed on the screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "The channels in the selected favorites list will then appear.",
+        "hallucinated": false
+      },
+      {
+        "text": "Only favorites lists that contain registered channels will display channels.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_155"
+  },
+  {
+    "question": "How do I configure Sharpness?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "4cbc515e6a9f791e.txt",
+      "85d019ce2d2e97eb.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "To configure Sharpness, go to the Picture Expert Settings and look for the Sharpness option.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, adjust the Sharpness setting to your preference.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_211"
+  },
+  {
+    "question": "How do I change the menu language option?",
+    "relevant_sources": [
+      "9f11ec70cb360aea.txt"
+    ],
+    "documents": [
+      "07b7a6f4c2da10d3.txt",
+      "7be8f641eae93758.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "To change the menu language option on the TV, you can go to the Language screen in the settings.",
+        "hallucinated": true
+      },
+      {
+        "text": "Select the desired language from the options available.",
+        "hallucinated": true
+      },
+      {
+        "text": "Note that some languages may not be supported by the Voice Guide feature, but English is always supported.",
+        "hallucinated": false
+      },
+      {
+        "text": "For more information about changing the language settings, refer to the menu.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_401"
+  },
+  {
+    "question": "Where do I find sound mode option and how to use it?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt",
+      "798ecbd4739dac60.txt"
+    ],
+    "documents": [
+      "d94e61f248681263.txt",
+      "45e7e235f005319c.txt",
+      "798ecbd4739dac60.txt"
+    ],
+    "claims": [
+      {
+        "text": "The sound mode option can be found in the settings menu of your TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "To use it, go to Settings -> Sound -> Sound Mode.",
+        "hallucinated": false
+      },
+      {
+        "text": "From there, you can select a favorite sound mode that is suitable for the content type or listening environment.",
+        "hallucinated": false
+      },
+      {
+        "text": "Options may include Standard, Optimized, and Amplify.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, please note that this function may not be supported depending on the model of your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_550"
+  },
+  {
+    "question": "Can I select Optimized sound mode?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt"
+    ],
+    "documents": [
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt",
+      "9b82c57c4c7d9832.txt"
+    ],
+    "claims": [
+      {
+        "text": "No, the text states that the Optimized sound mode may not be supported depending on the model.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_514"
+  },
+  {
+    "question": "Can I fix Screen Brightness issues?",
+    "relevant_sources": [
+      "1345bc1d9ce358b1.txt",
+      "3a9fa2d5329e3bd4.txt"
+    ],
+    "documents": [
+      "1345bc1d9ce358b1.txt",
+      "3a9fa2d5329e3bd4.txt",
+      "17e44e596e98ad5c.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can fix screen brightness issues by adjusting the brightness level of the TV, using the Minimum Backlight function, disabling Ambient Light Detection or Power Saving Mode if necessary, and checking connections and settings related to screen brightness in the Picture and Picture Expert Settings.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_634"
+  },
+  {
+    "question": "How can I connect Samsung-Smart-Remote to TV?",
+    "relevant_sources": [
+      "456aad4229d04d46.txt",
+      "64b9f38f0b777ee7.txt"
+    ],
+    "documents": [
+      "456aad4229d04d46.txt",
+      "64b9f38f0b777ee7.txt",
+      "4021bc1fdd7843ad.txt"
+    ],
+    "claims": [
+      {
+        "text": "To connect the Samsung Smart Remote to the TV, you can follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "When you turn on the TV for the first time, the Samsung Smart Remote pairs to the TV automatically.",
+        "hallucinated": false
+      },
+      {
+        "text": "If it does not pair automatically, point it at the remote control sensor of the TV, and press and hold the and buttons simultaneously for 3 seconds or more. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "The Samsung Smart Remote may not be supported depending on the model or geographical area. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "For more information about the Samsung Smart Remote that comes with your specific TV model, refer to the corresponding manual. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can also connect to the TV via the SmartThings app by starting the app on your mobile device, adding the TV as a device, selecting the model, entering the PIN displayed on the TV screen, and registering the TV with your Samsung account.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_182"
+  },
+  {
+    "question": "How to update the TV automatically ?",
+    "relevant_sources": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt"
+    ],
+    "documents": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "To update the TV automatically, ensure it is connected to the internet.",
+        "hallucinated": false
+      },
+      {
+        "text": "Then, go to Settings, Support, Software Update, Auto Update, and use the Select button to turn on the Auto Update function.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will allow the TV to update its software automatically while you are watching it, with the background update being applied the next time the TV is turned on.",
+        "hallucinated": false
+      },
+      {
+        "text": "This function requires an active internet connection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_348"
+  },
+  {
+    "question": "Where do I find accessibility shortcuts functions?",
+    "relevant_sources": [
+      "2e1a7f0305733a11.txt",
+      "ecf5f0400837c0b6.txt"
+    ],
+    "documents": [
+      "2e1a7f0305733a11.txt",
+      "5db564d731c65d32.txt",
+      "ecf5f0400837c0b6.txt"
+    ],
+    "claims": [
+      {
+        "text": "To find accessibility shortcuts functions, you can press and hold the Volume button on the remote control for 1 second or more.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will display the Accessibility Shortcuts menu which allows you to easily turn on or turn off functions such as Voice Guide, Video Description, High Contrast, Enlarge, and more.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_605"
+  },
+  {
+    "question": "How do I establish a wired Internet connection?",
+    "relevant_sources": [
+      "a8b190a312486c14.txt",
+      "d61af90e804c3cfe.txt",
+      "bae501a47dbed543.txt"
+    ],
+    "documents": [
+      "a8b190a312486c14.txt",
+      "d61af90e804c3cfe.txt",
+      "bae501a47dbed543.txt"
+    ],
+    "claims": [
+      {
+        "text": "To establish a wired Internet connection, you need to follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Connect a LAN cable to your TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use a CAT 7 (STP type) shielded twist pair cable for the connection. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure that your network speed is above 10 Mbps. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the LAN cable is plugged in on both ends and the router is turned on, your TV should automatically access the Internet.",
+        "hallucinated": false
+      },
+      {
+        "text": "If not, try turning the router off and then on. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you encounter any issues with the wired connection, you can troubleshoot by checking if the LAN cable is properly connected, the router is turned on, and the DNS values in the IP settings are correct.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_574"
+  },
+  {
+    "question": "Can I configure Color?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "303848eeb78325da.txt",
+      "115e2b790615350d.txt",
+      "4cbc515e6a9f791e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can configure Color in the advanced picture settings.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_489"
+  },
+  {
+    "question": "Can I connect to the bluetooth audio devices to the TV?",
+    "relevant_sources": [
+      "a3a21bc8bb1b9205.txt",
+      "b4f895b88285a9d5.txt"
+    ],
+    "documents": [
+      "a3a21bc8bb1b9205.txt",
+      "b4f895b88285a9d5.txt",
+      "8d2db135f8bcf468.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can connect Bluetooth audio devices to the TV by pairing them using the TV's Bluetooth function.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_527"
+  },
+  {
+    "question": "How do I troubleshoot video issues ?",
+    "relevant_sources": [
+      "3a9fa2d5329e3bd4.txt",
+      "7b3b66bc78a5a2d5.txt"
+    ],
+    "documents": [
+      "e73498f4e017afaa.txt",
+      "3a9fa2d5329e3bd4.txt",
+      "7b3b66bc78a5a2d5.txt"
+    ],
+    "claims": [
+      {
+        "text": "To troubleshoot video issues on the TV, follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Start by running the Start Picture Test to determine if the problem is caused by the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will display a high definition picture for you to examine for flaws or faults. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the color on the TV screen is incorrect or the black and white colors are off, run the Start Picture Test again. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Check the video input connectors to ensure they are connected to the correct external device output connectors. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the colors on the TV screen are too dark or bright, adjust settings such as backlight, contrast, brightness, sharpness, color, and tint in the Picture Expert Settings. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "If there is ghosting or blurring on the screen, use the Auto Motion Plus Settings function to resolve the issue. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the test picture does not appear or there is noise or distortion, the TV may have a problem, and you should contact Samsung's Call Center for assistance.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_411"
+  },
+  {
+    "question": "How to create a Samsung account using a Facebook account?",
+    "relevant_sources": [
+      "2257fcb10b0d2bfd.txt"
+    ],
+    "documents": [
+      "2257fcb10b0d2bfd.txt",
+      "dc4d7673a4b3d717.txt",
+      "7b8fcc7658b75e1d.txt"
+    ],
+    "claims": [
+      {
+        "text": "To create a Samsung account using a Facebook account, you need to go to Settings, select General, then System Manager, and then Samsung Account.",
+        "hallucinated": false
+      },
+      {
+        "text": "From there, choose Add Account and select Create with Facebook.",
+        "hallucinated": false
+      },
+      {
+        "text": "Follow the instructions on the screen to link your Facebook account to your Samsung account.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_69"
+  },
+  {
+    "question": "How do I configure Color?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "303848eeb78325da.txt",
+      "4cbc515e6a9f791e.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "To configure Color on your TV screen, go to Settings, then choose Picture Expert Settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "Under Picture Expert Settings, you will find the option to adjust Color.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_212"
+  },
+  {
+    "question": " I don't know about Ambient Mode. Can you explain briefly?",
+    "relevant_sources": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt",
+      "79dfc750d246a2a5.txt"
+    ],
+    "documents": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt",
+      "79dfc750d246a2a5.txt"
+    ],
+    "claims": [
+      {
+        "text": "Ambient Mode is a feature on the TV that allows you to set up and enjoy visual information and design while consuming less power.",
+        "hallucinated": false
+      },
+      {
+        "text": "It automatically adjusts brightness based on the surroundings, changing the screen when it gets dark and turning off when it gets even darker.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can activate voice guides and process voice commands in Ambient Mode, but not in the black screen state.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can enter Ambient Mode when the TV is turned off by pressing a button on the remote control.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, in Ambient Mode, you can change settings such as brightness, color tone, auto brightness, and background color or pattern.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_468"
+  },
+  {
+    "question": "How to update TV's software through internet?",
+    "relevant_sources": [
+      "6b17f06c2d3aac73.txt"
+    ],
+    "documents": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "To update the TV's software through the internet, follow these steps: 1.",
+        "hallucinated": true
+      },
+      {
+        "text": "Access the TV's Settings menu. 2.",
+        "hallucinated": true
+      },
+      {
+        "text": "Navigate to Support. 3.",
+        "hallucinated": true
+      },
+      {
+        "text": "Select Software Update. 4.",
+        "hallucinated": true
+      },
+      {
+        "text": "Choose Update Now. 5.",
+        "hallucinated": true
+      },
+      {
+        "text": "Ensure that the TV is connected to an active internet connection. 6.",
+        "hallucinated": true
+      },
+      {
+        "text": "The TV will search for and download the latest software update. 7.",
+        "hallucinated": true
+      },
+      {
+        "text": "Follow any on-screen prompts to complete the update process. 8.",
+        "hallucinated": true
+      },
+      {
+        "text": "Do not turn off the TV's power until the update is complete. 9.",
+        "hallucinated": false
+      },
+      {
+        "text": "The TV will turn off and on automatically after the software update is finished. 10.",
+        "hallucinated": false
+      },
+      {
+        "text": "Note that video and audio settings may be reset to their defaults after the update.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_346"
+  },
+  {
+    "question": "What is the use of search option in tne smart hub?",
+    "relevant_sources": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt"
+    ],
+    "documents": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt",
+      "895f674a69993c80.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, the search function in the Smart Hub allows you to use the Internet search function.",
+        "hallucinated": false
+      },
+      {
+        "text": "Specifically, the context states:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"From Smart Hub, you can use the Internet search function, install and use various apps, view photos and videos, or listen to music stored on external storage devices, and perform more functions.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "So the search option in the Smart Hub enables you to search the internet, which allows you to find information, websites, and other content on the internet through the Smart Hub interface on your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_186"
+  },
+  {
+    "question": "Can I select Sound Feedback?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt"
+    ],
+    "documents": [
+      "b50d4b4c38b9b76c.txt",
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, it does not appear that you can directly select \"Sound Feedback\" as a sound mode or setting.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions the ability to choose a \"Sound Mode\" that is suitable for the content type or listening environment, such as \"Standard\", \"Optimized\", and \"Amplify\".",
+        "hallucinated": false
+      },
+      {
+        "text": "However, it does not specifically mention a \"Sound Feedback\" option.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context also talks about being able to \"Change the Sound Mode and adjust Expert Settings\", but it does not indicate that \"Sound Feedback\" is one of the available expert settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "So, from the information given, there is no clear indication that you can select a \"Sound Feedback\" option.",
+        "hallucinated": false
+      },
+      {
+        "text": "The focus seems to be on choosing appropriate sound modes and customizing expert sound settings, but \"Sound Feedback\" is not explicitly listed as a selectable option.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_524"
+  },
+  {
+    "question": "What do I do if the channel is not found?",
+    "relevant_sources": [
+      "d4271cbac14d3dbe.txt",
+      "cd2330ccfebf3090.txt"
+    ],
+    "documents": [
+      "d763aedaf08d7a0e.txt",
+      "d4271cbac14d3dbe.txt",
+      "cd2330ccfebf3090.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, if the channel is not found, you can try the following steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Scan for available channels:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to the Settings menu and select \"Broadcasting\" or \"Auto Program\".",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This will scan for and save the available channels on your TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Change the broadcast signal:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Press the right directional button on your remote control to move the focus to \"Air\" or \"Cable\".",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Then, press the Select button.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This will change the broadcast signal that the TV is looking for.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context notes that you do not need to use the \"Changing the broadcast signal\" step if your TV is connected to a cable box or satellite box, as the box will handle the signal source.",
+        "hallucinated": false
+      },
+      {
+        "text": "So, in summary, if a channel is not found, try scanning for available channels using the Auto Program or Broadcasting settings, and if that doesn't work, try changing the broadcast signal to \"Air\" or \"Cable\" to see if that resolves the issue.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_423"
+  },
+  {
+    "question": "Can I set the current time on the TV?",
+    "relevant_sources": [
+      "3834cb1f0b88d6cb.txt"
+    ],
+    "documents": [
+      "3834cb1f0b88d6cb.txt",
+      "314b23d6910ed425.txt",
+      "015b002c4f822424.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can set the current time on the TV in the following ways: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Setting the Clock Manually:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > System Manager > Time > Clock",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Set the Clock Mode to Manual",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Directly enter the current date and time using the directional buttons on the remote control. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Setting the Clock Automatically:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > System Manager > Time > Clock",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Set the Clock Mode to Auto",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This will automatically set the clock based on the TV's internet connection or digital broadcast signals, as long as the TV is connected to the internet or receiving digital broadcasts. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjusting the Clock for Daylight Saving Time (DST) and Time Zone:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > System Manager > Time > Clock",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Adjust the Time Zone and enable DST (if available) to ensure the clock is set correctly for your location. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjusting the Time Offset:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > System Manager > Time > Clock",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If the TV fails to receive accurate time information through normal digital broadcast signals, you can use the Time Offset option to manually adjust the time.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, yes, you can set the current time on the TV either manually or automatically, and adjust it for your location and daylight saving time.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_529"
+  },
+  {
+    "question": "What are the steps to connect my mobile device to the TV?",
+    "relevant_sources": [
+      "4021bc1fdd7843ad.txt",
+      "4c2047501adea39a.txt"
+    ],
+    "documents": [
+      "4021bc1fdd7843ad.txt",
+      "4c2047501adea39a.txt",
+      "f49762dd895ae9c0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the given context, here are the steps to connect your mobile device to the TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure your TV supports the SmartThings app and that you are signed in to your Samsung account on the TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Start the SmartThings app on your mobile device. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Tap \"Add Device\" on the dashboard of the SmartThings app. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "The app will search for connectable TVs.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the model of your TV from the search results. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Enter the PIN number displayed on your TV screen to register the TV with your Samsung account. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once the TV is registered, you can use the SmartThings app to control the TV. 7.",
+        "hallucinated": false
+      },
+      {
+        "text": "Connect your mobile device to the same network as the TV. 8.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the SmartThings app on your mobile device to quickly and easily connect to the TV and control its main settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "Additionally, the context mentions that you can remotely check and control the status of various devices registered to the SmartThings server, including Samsung smart devices, home appliances, and speakers.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_590"
+  },
+  {
+    "question": "How do I get better audio quality. What are the connections guidelines for it?",
+    "relevant_sources": [
+      "ce7008ff51e31330.txt"
+    ],
+    "documents": [
+      "ce7008ff51e31330.txt",
+      "32427016bb1d7072.txt",
+      "9bbddb4d4a005e48.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the key points on how to get better audio quality and the connection guidelines: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "For better audio quality, it is recommended to use an AV (Audio-Visual) receiver. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "To connect an external audio device, use an optical (digital) cable.",
+        "hallucinated": false
+      },
+      {
+        "text": "When you connect an external audio device using an optical cable, the Sound Output setting is automatically changed to the connected device. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, to ensure the automatic switching of the Sound Output setting, you must turn on the external audio device before connecting the optical cable. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can also manually change the Sound Output setting:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Use the Quick Settings screen and select \"Audio Out/Optical\" on the Sound Output menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Or go to the Settings > Sound > Sound Output menu and select \"Audio Out/Optical\". 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Digital audio is only available with 5.1 channel broadcasts, so if you have a 5.1 channel audio setup, you can take advantage of the better audio quality. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you hear any unusual noises from the connected audio device, it may indicate a problem with the audio device itself, and you should contact the manufacturer for assistance.",
+        "hallucinated": false
+      },
+      {
+        "text": "In summary, the key to getting better audio quality is to use an AV receiver and connect the external audio device using an optical (digital) cable, ensuring the external device is turned on before connecting the cable.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_599"
+  },
+  {
+    "question": "How do I update TV’s software through Internet?",
+    "relevant_sources": [
+      "6b17f06c2d3aac73.txt"
+    ],
+    "documents": [
+      "56e9627d42622eab.txt",
+      "73201c76382dcbcc.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the given context, here are the steps to update the TV's software through the Internet: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure the TV is connected to the Internet. 2.",
+        "hallucinated": true
+      },
+      {
+        "text": "Go to the TV's settings and navigate to the \"Support\" menu. 3.",
+        "hallucinated": true
+      },
+      {
+        "text": "Select \"Software Update\" and then choose the \"Update Now\" or \"Try Now\" option. 4.",
+        "hallucinated": true
+      },
+      {
+        "text": "The TV will then automatically check for and download the latest software update from the Internet. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once the update is complete, the TV will automatically turn off and on to apply the new software version.",
+        "hallucinated": true
+      },
+      {
+        "text": "The key points are:",
+        "hallucinated": false
+      },
+      {
+        "text": "- The TV must be connected to the Internet to update through the Internet.",
+        "hallucinated": true
+      },
+      {
+        "text": "- The update process is initiated from the TV's settings menu under \"Software Update\".",
+        "hallucinated": true
+      },
+      {
+        "text": "- The TV will download and install the update automatically in the background.",
+        "hallucinated": false
+      },
+      {
+        "text": "- The TV will reboot to complete the software update process.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_267"
+  },
+  {
+    "question": "How do I enable audio for video description function?",
+    "relevant_sources": [
+      "60e82097b74c8ca7.txt",
+      "7376389abf84b6c5.txt"
+    ],
+    "documents": [
+      "60e82097b74c8ca7.txt",
+      "7376389abf84b6c5.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to enable the audio for the video description function: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the VOL button on the remote control. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "The Accessibility Shortcuts menu will appear. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the up or down directional buttons to move to and highlight the \"Video Description\" option. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button on the remote to turn Video Description on or off. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Close the menu either by pressing the Back button on the remote or by pressing the right directional button to highlight \"Close\" and then pressing the Select button.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states that the video description audio guide is \"an audio description of video scenes for the visually impaired\" and is only available when the broadcast provides this service.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_390"
+  },
+  {
+    "question": "I want to update the TV automatically. How can I do that ?",
+    "relevant_sources": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt"
+    ],
+    "documents": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to update the TV's software automatically: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure the TV is connected to the internet. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the TV's Settings > Support > Software Update > Auto Update. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Turn on the \"Auto Update\" function.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will enable the TV to automatically update its software in the background while you are watching TV. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure you have agreed to the Smart Hub terms and conditions, as this enables the Auto Update feature to be set to automatic. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you want to disable the Auto Update function later, you can use the Select button to turn it off.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key points are:",
+        "hallucinated": false
+      },
+      {
+        "text": "- Auto Update allows the TV to update its software automatically in the background.",
+        "hallucinated": false
+      },
+      {
+        "text": "- It requires an internet connection and agreement to the Smart Hub terms.",
+        "hallucinated": false
+      },
+      {
+        "text": "- You can enable/disable the Auto Update function in the TV's settings.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_567"
+  },
+  {
+    "question": "What are the precautions for bixby?",
+    "relevant_sources": [
+      "60acce3c67103645.txt",
+      "60acce3c67103645.txt"
+    ],
+    "documents": [
+      "60acce3c67103645.txt",
+      "60acce3c67103645.txt",
+      "90bdc24e3174ac68.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the key precautions for using Bixby on Samsung TVs: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "The supported voice interaction languages and features may differ depending on the geographical area.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the language set differs from the language of your country, some features may not be available. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Bixby is only available when the TV is connected to the Internet.",
+        "hallucinated": false
+      },
+      {
+        "text": "Even with an Internet connection, there may be no response due to a Bixby server error. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "The existing functional specifications of Bixby may change if it is updated. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Bixby is only available on TVs that support it and have remote controls with a microphone. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Symbols, including special characters, are not supported.",
+        "hallucinated": false
+      },
+      {
+        "text": "If a word or sentence contains numeric values or symbols, the function may not operate properly. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Searched results may not provide complete results. 7.",
+        "hallucinated": false
+      },
+      {
+        "text": "You may be required to pay for some apps, and you may encounter a service application or contract. 8.",
+        "hallucinated": false
+      },
+      {
+        "text": "To change the current channel using voice commands, you must complete the \"Set Up Your Service Provider\" setup. 9.",
+        "hallucinated": false
+      },
+      {
+        "text": "To use the voice text input and Smart Search functions, you must consent to provisions allowing third parties to collect and use your voice data. 10.",
+        "hallucinated": false
+      },
+      {
+        "text": "To use Bixby, you must agree to the Smart Hub's Terms of Use, the guidance regarding the collection and use of personal information, and consent to the collection and use of personal information for the voice interaction-based service.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_275"
+  },
+  {
+    "question": "I want to know about settings option in smart hub. What is it?",
+    "relevant_sources": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt"
+    ],
+    "documents": [
+      "e89bc662ef0cd8b0.txt",
+      "826257fae97a868e.txt",
+      "051b3de8ab2667da.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, there is no specific mention of a \"Settings\" option within the Smart Hub interface.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context focuses on the main features and functions of the Smart Hub, such as:",
+        "hallucinated": false
+      },
+      {
+        "text": "- Accessing the internet, apps, photos, videos, and music",
+        "hallucinated": false
+      },
+      {
+        "text": "- Paid services that may be available through Smart Hub",
+        "hallucinated": false
+      },
+      {
+        "text": "- Requirement to have an internet connection to use Smart Hub",
+        "hallucinated": false
+      },
+      {
+        "text": "- Limitations on availability of certain features based on service provider, language, or geographic area",
+        "hallucinated": false
+      },
+      {
+        "text": "- Interruptions in internet service can impact Smart Hub",
+        "hallucinated": false
+      },
+      {
+        "text": "- The ability to view the Terms & Policy document",
+        "hallucinated": false
+      },
+      {
+        "text": "- The ability to cancel the Smart Hub service agreement by resetting the Smart Hub settings",
+        "hallucinated": false
+      },
+      {
+        "text": "However, the context does not go into detail about any specific \"Settings\" option within the Smart Hub itself.",
+        "hallucinated": false
+      },
+      {
+        "text": "The only mention of settings is in the context of resetting the Smart Hub to cancel the service agreement, which is done by navigating to \"Settings > Support > Self Diagnosis > Reset Smart Hub\".",
+        "hallucinated": false
+      },
+      {
+        "text": "But there is no further information provided about what settings options may be available within the Smart Hub interface.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_461"
+  },
+  {
+    "question": "Explain the procedure to adjust HDMI black level?",
+    "relevant_sources": [
+      "17e44e596e98ad5c.txt"
+    ],
+    "documents": [
+      "17e44e596e98ad5c.txt",
+      "4cbc515e6a9f791e.txt",
+      "c05c3a8368499805.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, the procedure to adjust the HDMI black level is as follows: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the TV's settings menu. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Navigate to the \"General\" section and select \"External Device Manager\". 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Look for the \"HDMI Black Level\" option and select it. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Choose the \"Try Now\" option to adjust the HDMI black level.",
+        "hallucinated": false
+      },
+      {
+        "text": "The HDMI black level adjustment is used to compensate for low black levels, low contrast, or dull colors generated by external devices connected to the TV via an HDMI cable.",
+        "hallucinated": false
+      },
+      {
+        "text": "This function is only available when the input signal connected to the TV via an HDMI connector is set to RGB444.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states that this feature is used to adjust the black level to improve the picture quality when the connected external device is not providing optimal black levels or contrast.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjusting the HDMI black level can help improve the overall image quality and make the picture more vibrant.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_507"
+  },
+  {
+    "question": "What is picture mode?",
+    "relevant_sources": [
+      "1f7685640c4134ba.txt"
+    ],
+    "documents": [
+      "1f7685640c4134ba.txt",
+      "85d019ce2d2e97eb.txt",
+      "4cbc515e6a9f791e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, picture mode refers to the different display settings or presets available on the device.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context describes several different picture mode options: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Dynamic - Makes the picture brighter and clearer in bright viewing environments. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Standard - The default mode suitable for general viewing environments. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Natural - Reduces eye strain for a comfortable viewing experience. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Movie - Suitable for watching TV or movies in a dark room.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states that the user can \"select the Picture Mode that provides the best viewing experience\" based on the different environment and content being viewed.",
+        "hallucinated": false
+      },
+      {
+        "text": "Picture mode allows the user to optimize the display settings for different usage scenarios.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_50"
+  },
+  {
+    "question": "How do I configure Color Space Settings?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "4cbc515e6a9f791e.txt",
+      "85d019ce2d2e97eb.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "According to the context provided, you can configure the Color Space Settings by following these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the Picture Settings menu. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Look for the \"Color Space Settings\" option and select it. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will allow you to adjust the color space settings to your preference.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions that the \"Color Space Settings\" is one of the available picture settings that you can configure to customize the screen to your taste.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_225"
+  },
+  {
+    "question": "How can I schedule any program?",
+    "relevant_sources": [
+      "015b002c4f822424.txt",
+      "5f328c98668e77dc.txt"
+    ],
+    "documents": [
+      "015b002c4f822424.txt",
+      "5f328c98668e77dc.txt",
+      "2a15e581d3c131b4.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, there are a few ways to schedule the viewing of a program: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Using the Guide Screen:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - On the Guide screen, select the program you want to view.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Press and hold the Select button.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - In the pop-up menu, select \"Schedule Viewing\". 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Using the Program Info Window:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - While watching TV, press the Select button to bring up the Program Info window.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Use the left or right directional buttons to select the program you want to schedule.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Press the Select button, and then select \"Schedule Viewing\" to schedule the viewing of that program. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Using the Live TV Schedule Manager:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > System Manager > Time Clock to ensure the TV's clock is set correctly.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - In the Live TV Schedule Manager, select the \"Add Viewing\" option (for U.S.A. and Canada) or \"Recordings Schedules Add Viewing\" (for other countries).",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Set the values for the Antenna Channel, Repeat Date, and Start Time of the program you want to schedule.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Select \"Save\" to save the scheduled viewing.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key steps are to first set the TV's clock correctly, then use either the Guide screen, the Program Info window, or the Live TV Schedule Manager to select the program and schedule its viewing.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_139"
+  },
+  {
+    "question": "How to surf internet on my TV?",
+    "relevant_sources": [
+      "54a24bdb39aa1701.txt",
+      "a8b190a312486c14.txt"
+    ],
+    "documents": [
+      "c9d92da21b26db62.txt",
+      "54a24bdb39aa1701.txt",
+      "a8b190a312486c14.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to surf the internet on your TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Connect your TV to the internet:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Establish a wired internet connection by connecting a LAN cable to your TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Establish a wireless internet connection by connecting to your wireless router.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure you have the SSID (network name) and password before connecting. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Access the internet function on your TV:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to the Settings > General > Network menu and open the \"Internet\" function.",
+        "hallucinated": true
+      },
+      {
+        "text": "   - You can then browse recently viewed websites or featured recommendations. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the TV's interface to navigate the internet:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - You can use the Directional Pad on your TV remote to scroll through web pages.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Connecting a keyboard and mouse can make navigating the internet easier. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Keep in mind:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The web pages on your TV may differ from those on a PC.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If your network speed is below 10 Mbps, your TV may not be able to connect to the internet.",
+        "hallucinated": false
+      },
+      {
+        "text": "In summary, by connecting your TV to the internet, either wired or wirelessly, you can access the internet function and surf the web directly on your TV using the provided navigation tools.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_98"
+  },
+  {
+    "question": "I am not getting full display picture. How do I do that?",
+    "relevant_sources": [
+      "bda67637d9d6f0a9.txt",
+      "1cd07d35a0559997.txt"
+    ],
+    "documents": [
+      "bda67637d9d6f0a9.txt",
+      "1cd07d35a0559997.txt",
+      "e73498f4e017afaa.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps you can take to get the full display picture: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Check the Picture Size Settings:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > Picture > Picture Size Settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Select the \"Fit to Screen\" option.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will adjust the picture to fit the entire screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If the \"Fit to Screen\" option is not available, try other picture size options like \"16:9 Standard\" or \"Custom\" to see if they provide a better fit. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust the Picture Size:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > Picture > Picture Size Settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Select the \"Picture Size\" option and choose a different aspect ratio (e.g., 16:9 or Custom) to see if it fits the screen better. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure the TV supports the input signal:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The supported picture sizes may differ depending on the input signal.",
+        "hallucinated": false
+      },
+      {
+        "text": "Refer to the information about supported picture sizes for your specific input. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Avoid using the 4:3 mode for extended periods:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The context warns against using the 4:3 mode for long periods, as it can cause temporary or permanent burn-in effects on the screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "By adjusting the picture size settings and checking the supported input signals, you should be able to get the full display picture on your TV screen.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_101"
+  },
+  {
+    "question": "How do I open the accessibility Shortcuts menu?",
+    "relevant_sources": [
+      "ecf5f0400837c0b6.txt"
+    ],
+    "documents": [
+      "2e1a7f0305733a11.txt",
+      "ecf5f0400837c0b6.txt",
+      "7be8f641eae93758.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, to open the Accessibility Shortcuts menu: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "On the Samsung Smart Remote, there are two thin horizontal rocker buttons next to each other located slightly below the middle of the remote. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "The one on the left is the volume rocker button. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the volume rocker button (the left button) for 1 second or more to open the Accessibility Shortcuts menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key steps are: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Locate the volume rocker buttons on the left side of the Samsung Smart Remote. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the left volume rocker button for 1 second or more. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will open the Accessibility Shortcuts menu on the TV screen.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_125"
+  },
+  {
+    "question": "How do I select and view channels from favorite list only ?",
+    "relevant_sources": [
+      "1a25650d613a40ef.txt"
+    ],
+    "documents": [
+      "1a25650d613a40ef.txt",
+      "df74c22cb8886fe7.txt",
+      "cb35fe933128e4c4.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to select and view channels from a favorites list only: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the right directional button on your remote control to access the Live TV Channel List. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the \"Favorites\" option. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the desired favorites list from the five available lists on the screen. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "The channels in the selected favorites list will now be displayed.",
+        "hallucinated": false
+      },
+      {
+        "text": "Only favorites lists that contain registered channels will show channels.",
+        "hallucinated": false
+      },
+      {
+        "text": "To summarize, you can view and select channels from your favorites lists by: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Accessing the Live TV Channel List 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Selecting the \"Favorites\" option 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Choosing the desired favorites list from the available options",
+        "hallucinated": false
+      },
+      {
+        "text": "This will allow you to view and select channels only from the chosen favorites list.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_325"
+  },
+  {
+    "question": "Where do I find Guide Screen option?",
+    "relevant_sources": [
+      "07b7a6f4c2da10d3.txt"
+    ],
+    "documents": [
+      "7376389abf84b6c5.txt",
+      "07b7a6f4c2da10d3.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, there is no specific mention of a \"Guide Screen\" option.",
+        "hallucinated": false
+      },
+      {
+        "text": "The instructions cover the following accessibility features: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Turning on Voice Guide 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Turning on Video Description 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Learning the TV Remote 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Accessing the main Accessibility menu to change Voice Guide settings 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Learning about the TV menu, including Settings > General > Accessibility > Learn Menu Screen",
+        "hallucinated": false
+      },
+      {
+        "text": "The \"Learn Menu Screen\" option allows you to learn the structure and features of the TV menus when Voice Guide is enabled.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, there is no direct reference to a \"Guide Screen\" option.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_146"
+  },
+  {
+    "question": "How do I use virtual numeric pad?",
+    "relevant_sources": [],
+    "documents": [
+      "2f5fd404ecb9e8c0.txt",
+      "69d6bd48da3c2164.txt",
+      "e2d90f676cbf1618.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, there does not appear to be any information about using a virtual numeric pad.",
+        "hallucinated": false
+      },
+      {
+        "text": "The information focuses on using the on-screen virtual keyboard, entering text using the remote control's microphone, and using a keyboard and mouse with the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "There is no mention of a virtual numeric pad or how to use it.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context does not provide enough information to answer the question \"How do I use virtual numeric pad? \".",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_135"
+  },
+  {
+    "question": "What is the function of 'Learn Menu Screen'?",
+    "relevant_sources": [
+      "c485f169e8315a6d.txt",
+      "07b7a6f4c2da10d3.txt"
+    ],
+    "documents": [
+      "c485f169e8315a6d.txt",
+      "07b7a6f4c2da10d3.txt",
+      "3dc1fccf27ac0fcc.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, the function of 'Learn Menu Screen' is to enable the TV to tell the user the structure and features of the menus they select. Specifically:",
+        "hallucinated": false
+      },
+      {
+        "text": "- The first piece of context states: \"Learn the Menu Screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "Learn the menus on the TV screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once enabled, your TV will tell you the structure and features of the menus you select.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "- The second piece of context further clarifies: \"Learning about the TV menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "Settings General Accessibility Learn Menu Screen Try Now Learn the menus on the TV screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once enabled, your TV will tell you the structure and features of the menus you select.",
+        "hallucinated": false
+      },
+      {
+        "text": "This function is only available when Voice Guide is enabled.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "So the 'Learn Menu Screen' function allows the user to have the TV's menu structure and features described to them, which is useful for visually impaired users.",
+        "hallucinated": false
+      },
+      {
+        "text": "This function is only available when the TV's Voice Guide feature is enabled.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_396"
+  },
+  {
+    "question": "Where do I find e-Manual?",
+    "relevant_sources": [
+      "b74a9fb23024813c.txt",
+      "3aa9725c578b4d39.txt"
+    ],
+    "documents": [
+      "7689c71d83b707ef.txt",
+      "b74a9fb23024813c.txt",
+      "3aa9725c578b4d39.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, there are two ways to access the e-Manual: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the E-MANUAL button on the standard remote control to open the e-Manual menu. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Alternatively, you can open the Smart Hub, navigate to Settings > Support, and then select \"Open e-Manual\" to open the e-manual.",
+        "hallucinated": false
+      },
+      {
+        "text": "The e-Manual contains information about your TV's key features and can be viewed on the TV itself.",
+        "hallucinated": false
+      },
+      {
+        "text": "It also mentions that you can download a copy of the e-Manual from Samsung's website as an alternative.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_179"
+  },
+  {
+    "question": "Can I select an external device connected to the TV?",
+    "relevant_sources": [
+      "3c813959f98ed215.txt",
+      "aed04e883c007f8f.txt"
+    ],
+    "documents": [
+      "3c813959f98ed215.txt",
+      "aed04e883c007f8f.txt",
+      "5bec1c521dbb36d0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, based on the context provided, you can select an external device connected to the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key points are: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can switch between TV programs and the content of external devices connected to the TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "When you select a connected external device on the Source screen, the output of the selected device is displayed on the TV's screen. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "To control a device (like a Blu-ray player or game console) that supports universal remote control, you can connect it to an HDMI port on the TV and then turn on the device.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can then switch to the output of the device automatically or configure universal remote control for the device automatically. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "When a USB device is connected to the USB port, a pop-up message appears that lets you switch easily to the media content listed on the device.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, the context indicates that you can select and switch between various external devices connected to the TV, whether through HDMI, USB, or other connection methods.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_555"
+  },
+  {
+    "question": "How do I do factory reset?",
+    "relevant_sources": [
+      "b56649a5477f74a8.txt",
+      "6c425bff7ca1edc0.txt",
+      "0b10405e03a4934a.txt"
+    ],
+    "documents": [
+      "b56649a5477f74a8.txt",
+      "6c425bff7ca1edc0.txt",
+      "0b10405e03a4934a.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to do a factory reset on the TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > Support > Self Diagnosis > Reset. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Reset\" to restore all TV settings (excluding the internet and network settings) to the factory defaults. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "The security PIN entry window will appear.",
+        "hallucinated": false
+      },
+      {
+        "text": "Enter the security PIN, and then select \"Yes\". 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "All settings will then be reset.",
+        "hallucinated": false
+      },
+      {
+        "text": "The TV will turn off and on again automatically and display the Start Setup screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "To reset the network settings specifically: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > General > Network > Reset Network. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will restore the network settings to the factory default.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context also mentions other reset options like \"Reset Smart Hub\", \"Reset Picture\", and \"Reset Sound\", which can be used to reset those specific settings to the factory defaults.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_405"
+  },
+  {
+    "question": "Can I select Standard sound mode?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt"
+    ],
+    "documents": [
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt",
+      "1f7685640c4134ba.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, yes, you can select the Standard sound mode.",
+        "hallucinated": true
+      },
+      {
+        "text": "The context states that when \"Choosing a sound mode\", one of the available options is \"Standard\".",
+        "hallucinated": false
+      },
+      {
+        "text": "It is described as the \"default mode suitable for general listening environments\".",
+        "hallucinated": true
+      },
+      {
+        "text": "Since the context indicates that you can \"select a favorite sound mode suitable for the content type or the listening environment\", and Standard is listed as one of the available options, you can choose the Standard sound mode.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_513"
+  },
+  {
+    "question": "How do I edit channels?",
+    "relevant_sources": [
+      "2a1c7967265f3709.txt",
+      "904872db22dedcf2.txt",
+      "1f96cb5c9a22e681.txt"
+    ],
+    "documents": [
+      "2a1c7967265f3709.txt",
+      "904872db22dedcf2.txt",
+      "1f96cb5c9a22e681.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to edit channels: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Access the \"Edit Channels\" screen:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - From the Live TV Channel List, select \"Edit Channels\". 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Edit channel properties:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - On the \"Edit Channels\" screen, you can see the following icons:",
+        "hallucinated": false
+      },
+      {
+        "text": "     - A favorite channel",
+        "hallucinated": false
+      },
+      {
+        "text": "     - A locked channel",
+        "hallucinated": false
+      },
+      {
+        "text": "   - You can edit the channels stored on your TV from this screen. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Edit the Favorites list:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - From the Live TV Channel List, press the right directional button on your remote.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Select \"Favorites\" to navigate to the \"Edit Favorites\" screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Here, you can edit the Favorites channel list. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Re-register and delete channels:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - To remove a channel, select it from the \"Edit Channels\" screen and then select \"Delete\".",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Removed channels do not appear in the Channel List, but they are displayed in gray in the \"Edit Channels\" screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - To add back a removed channel, select it from the \"Edit Channels\" screen and then select \"Restore\".",
+        "hallucinated": false
+      },
+      {
+        "text": "In summary, you can access the \"Edit Channels\" and \"Edit Favorites\" screens to manage the channels stored on your TV, including editing, deleting, and restoring channels.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_318"
+  },
+  {
+    "question": "Can I change the menu language option?",
+    "relevant_sources": [
+      "7be8f641eae93758.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "documents": [
+      "07b7a6f4c2da10d3.txt",
+      "7be8f641eae93758.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, it seems that you can change the language of the Voice Guide, but the menu language options may be limited depending on the model or geographical area.",
+        "hallucinated": false
+      },
+      {
+        "text": "The relevant information from the context is:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"The Voice Guide is provided in the language that is specified on the Language screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, some languages are not supported by Voice Guide even though they are listed in the Language screen.",
+        "hallucinated": false
+      },
+      {
+        "text": "English is always supported.",
+        "hallucinated": false
+      },
+      {
+        "text": "For more information about the TV language settings, refer to the menu\"",
+        "hallucinated": false
+      },
+      {
+        "text": "This suggests that you can change the language of the Voice Guide, which provides audio descriptions of the menu options.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, the actual menu language options may be restricted, with some languages not being supported even if they are listed in the language settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, you can likely change the language of the Voice Guide, but the available menu language options may be limited based on your TV model and location.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_618"
+  },
+  {
+    "question": "How can I check app details?",
+    "relevant_sources": [
+      "3b451992e704be5a.txt"
+    ],
+    "documents": [
+      "d9a50339356858f7.txt",
+      "3b451992e704be5a.txt",
+      "28b4d0656f146bef.txt"
+    ],
+    "claims": [
+      {
+        "text": "According to the provided context, you can check the app information details by following these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the app you want to check. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"View Details\". 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "The app information screen will then appear, providing the details about the selected app.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"Checking the app information details",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the app to check.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select View Details",
+        "hallucinated": false
+      },
+      {
+        "text": "The app information screen appears.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "So to check the details of an app, you need to navigate to the app, select it, and then choose the \"View Details\" option.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_85"
+  },
+  {
+    "question": "I want to change the auto brightness setting. How can I do that?",
+    "relevant_sources": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt"
+    ],
+    "documents": [
+      "1345bc1d9ce358b1.txt",
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, to change the auto brightness setting for Ambient Mode, you can do the following: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the Ambient Mode state, you can change the auto brightness setting for Ambient Mode. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "For more information on how to change the auto brightness setting, refer to the section that says \"For more information, refer to up the Ambient Mode\".",
+        "hallucinated": false
+      },
+      {
+        "text": "The context indicates that in the Ambient Mode state, the TV's brightness is automatically adjusted by the illuminance sensor.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you want to manually adjust the minimum screen brightness, you can use the \"Minimum Backlight\" setting.",
+        "hallucinated": true
+      },
+      {
+        "text": "So in summary, to change the auto brightness setting for Ambient Mode, you need to access the Ambient Mode settings and look for the option to adjust the auto brightness.",
+        "hallucinated": false
+      },
+      {
+        "text": "The exact steps may vary depending on your TV model, but the context suggests you can find this setting within the Ambient Mode configuration.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_478"
+  },
+  {
+    "question": "Explain the steps how to do Schedule Recording from the guide screen?",
+    "relevant_sources": [
+      "5e692515b5e9724a.txt",
+      "f2011071b41cbb14.txt"
+    ],
+    "documents": [
+      "5e692515b5e9724a.txt",
+      "f2011071b41cbb14.txt",
+      "e46db8bc95ca294d.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to schedule a recording from the program guide screen: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Open the program guide by pressing the appropriate button on your remote control. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Navigate to the program you want to record using the up/down and left/right directional buttons. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once you have selected the program, press and hold the \"Select\" button on your remote. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will bring up a pop-up menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the up/down directional buttons to move to the \"Schedule Recording\" option. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the \"Select\" button to choose the \"Schedule Recording\" option. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "You will hear a confirmation message that the program has been set to record, and you will be returned to the program guide. 7.",
+        "hallucinated": false
+      },
+      {
+        "text": "The program you scheduled to record will now have a visual icon next to it in the guide, indicating that it is set to record.",
+        "hallucinated": false
+      },
+      {
+        "text": "To cancel a scheduled recording, you can follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Navigate back to the program you had scheduled to record in the guide. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the \"Select\" button on your remote. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the pop-up menu, the option will now be \"Cancel Scheduled Recording.\" 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select this option to cancel the scheduled recording.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_287"
+  },
+  {
+    "question": "How can I record my scheduled program?",
+    "relevant_sources": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt"
+    ],
+    "documents": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt",
+      "5f328c98668e77dc.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to record a scheduled program: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "From the program guide:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Locate the program you want to record in the guide.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Press and hold the Select button.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - In the pop-up menu, select \"Schedule Recording\".",
+        "hallucinated": false
+      },
+      {
+        "text": "   - You will see a message that the program has been set to record, and the recording icon will appear next to the program title in the guide. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "From the program info window:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - While watching TV, press the Select button to bring up the program info window.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Use the left/right directional buttons to select the program you want to record.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Press the Select button, then select \"Schedule Recording\" from the menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The program will be set to record. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Using the Live TV Recordings Schedules menu:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to the Live TV Recordings Schedules menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Select \"Add Recording\".",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Set the values for Antenna Channel, Repeat, Date, Start Time, and End Time for the program you want to record.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Select \"Save\" to schedule the recording.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key steps are to either select \"Schedule Recording\" from the program guide or program info window, or to use the Live TV Recordings Schedules menu to manually set up a recording.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_140"
+  },
+  {
+    "question": "How do I fix Weak or No Signal issue?",
+    "relevant_sources": [
+      "d763aedaf08d7a0e.txt",
+      "70f85feb3876dc02.txt"
+    ],
+    "documents": [
+      "d763aedaf08d7a0e.txt",
+      "70f85feb3876dc02.txt",
+      "2bc8e870c48f9e85.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to fix the \"Weak or No Signal\" issue on your TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Check the digital channel signal info and strength:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to the TV's settings and select \"Self Diagnosis\" or \"Signal Information\".",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This will show you the signal strength of the digital channels. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust the TV antenna (if using a separate, over-the-air antenna):",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If the signal strength is weak, try adjusting the position or orientation of the TV antenna to improve the signal.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This can help increase the signal strength and improve the reception of HD channels. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select high definition (HD) channels or programs:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If the picture quality is low, try switching to high definition (HD) channels or programs, as they should provide better image quality. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Check for weak wireless network signal:",
+        "hallucinated": true
+      },
+      {
+        "text": "   - If the TV is connected to the internet wirelessly, ensure that the wireless network signal is strong enough.",
+        "hallucinated": true
+      },
+      {
+        "text": "   - Try moving the TV closer to the wireless modem/router or improving the wireless network coverage in the area.",
+        "hallucinated": true
+      },
+      {
+        "text": "By following these steps, you should be able to resolve the \"Weak or No Signal\" issue and improve the TV's channel reception and picture quality.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_434"
+  },
+  {
+    "question": "How do I reset sound settings?",
+    "relevant_sources": [
+      "0b10405e03a4934a.txt"
+    ],
+    "documents": [
+      "d94e61f248681263.txt",
+      "0b10405e03a4934a.txt",
+      "798ecbd4739dac60.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, to reset the sound settings on your TV, you can follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the \"Sound Expert Settings\" section. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the \"Reset Sound\" option to reset the current sound settings to the default settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions that the \"Reset Sound\" option resets the current sound settings to the default settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "This is the direct way to reset the sound settings on your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_458"
+  },
+  {
+    "question": "From where I can select beautiful screens?",
+    "relevant_sources": [
+      "6d4df35575e9c318.txt",
+      "f9b082517183ea72.txt"
+    ],
+    "documents": [
+      "6d4df35575e9c318.txt",
+      "1f7685640c4134ba.txt",
+      "f9b082517183ea72.txt"
+    ],
+    "claims": [
+      {
+        "text": "According to the context, you can select beautiful screens and various visual information in the Ambient Mode.",
+        "hallucinated": false
+      },
+      {
+        "text": "The text states:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"Ambient Mode, you can view beautiful screens, various visual information, and notifications.",
+        "hallucinated": false
+      },
+      {
+        "text": "To enter Ambient Mode, press the button.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "So you can access and select the beautiful screen options through the Ambient Mode feature on your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_196"
+  },
+  {
+    "question": "What can I do if I am getting distorted picture on TV?",
+    "relevant_sources": [
+      "3a9fa2d5329e3bd4.txt"
+    ],
+    "documents": [
+      "e73498f4e017afaa.txt",
+      "d763aedaf08d7a0e.txt",
+      "3a9fa2d5329e3bd4.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to try if you are getting a distorted picture on your TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Run the \"Start Picture Test\" to determine if the issue is caused by the TV or an external device.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will help isolate the problem. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the test indicates the issue is not caused by the TV, check the video input connections:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Confirm the video input connectors are connected to the correct external device video output connectors.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If using a component cable, ensure the Pb, Pr, and Y jacks are plugged into the proper connectors. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust the picture settings:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to the Picture settings and adjust the Brightness, Contrast, Sharpness, and Color settings.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Try turning off any energy efficiency features like Ambient Light Detection, Power Saving Mode, or Motion Lighting, as these can cause flickering or dimming. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the Auto Motion Plus Settings function to resolve any issues with ghosting or blurring. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the signal reception is weak or poor, the distortion may be due to that.",
+        "hallucinated": false
+      },
+      {
+        "text": "Try improving the antenna or cable connection. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the issue persists, you may need to reset the picture settings or try a different input/connection type.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key is to first test the TV to determine if the issue is with the TV itself or an external device, then troubleshoot the picture settings and connections accordingly.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_437"
+  },
+  {
+    "question": "Can I do Sound Mirroring?",
+    "relevant_sources": [
+      "9b82c57c4c7d9832.txt"
+    ],
+    "documents": [
+      "150447f8a986b5a0.txt",
+      "7af87ef2874c34af.txt",
+      "9b82c57c4c7d9832.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the information provided in the context, the answer to the question \"Can I do Sound Mirroring?\" is:",
+        "hallucinated": false
+      },
+      {
+        "text": "Yes, you can do Sound Mirroring using the SmartThings app.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"Sound Mirroring When the Sound Mirroring function is set to , you can share your mobile device's sound using your TV speakers.",
+        "hallucinated": false
+      },
+      {
+        "text": "This function may not be supported depending on the TV model or mobile device.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "So the SmartThings app allows you to mirror the sound from your mobile device to your TV speakers, as long as your TV model and mobile device support this functionality.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_522"
+  },
+  {
+    "question": "How to use the sleep timer and turn off the TV using the off timer?",
+    "relevant_sources": [
+      "314b23d6910ed425.txt"
+    ],
+    "documents": [
+      "314b23d6910ed425.txt",
+      "1345bc1d9ce358b1.txt",
+      "6e2270407e0e671e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to use the sleep timer and turn off the TV using the off timer:",
+        "hallucinated": false
+      },
+      {
+        "text": "Using the Sleep Timer: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > General > System Manager > Time > Sleep Timer. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can set the sleep timer for up to 180 minutes, after which the TV will automatically turn off.",
+        "hallucinated": false
+      },
+      {
+        "text": "Turning off the TV using the Off Timer: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > General > System Manager > Time > Off Timer. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can set the Off Timer to shut off the TV automatically at a specific time. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Note that the Off Timer is only available if the Clock has been set on the TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_26"
+  },
+  {
+    "question": "How do I configure RGB Only Mode and Color Space Settings?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "4cbc515e6a9f791e.txt",
+      "1f7685640c4134ba.txt",
+      "85d019ce2d2e97eb.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to configure RGB Only Mode and Color Space Settings:",
+        "hallucinated": false
+      },
+      {
+        "text": "RGB Only Mode: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > Picture 2.",
+        "hallucinated": true
+      },
+      {
+        "text": "Select \"RGB Only Mode\" and try it out. 3.",
+        "hallucinated": true
+      },
+      {
+        "text": "This mode displays only the red, green, and blue color channels, which can be useful for calibrating the display.",
+        "hallucinated": true
+      },
+      {
+        "text": "Color Space Settings: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > Picture 2.",
+        "hallucinated": true
+      },
+      {
+        "text": "Select \"Color Space Settings\" and try out the different options. 3.",
+        "hallucinated": true
+      },
+      {
+        "text": "Changing the color space can affect the overall color representation on the display.",
+        "hallucinated": true
+      },
+      {
+        "text": "Experiment with the different settings to find the one that looks best to you.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions that these settings may not be supported depending on the model or geographical area, so the exact steps may vary.",
+        "hallucinated": false
+      },
+      {
+        "text": "But in general, you can find these options under the Picture or Display settings menu and adjust them to your preference.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_22"
+  },
+  {
+    "question": "What is Default / CC1 ~ CC4/ Text1 ~ Text4 and Default / Service1 ~ Service6 / CC1 ~ CC4 / Text1 ~ Text4?",
+    "relevant_sources": [
+      "8b90e77410b1a658.txt"
+    ],
+    "documents": [
+      "8b90e77410b1a658.txt",
+      "85a90ad89d1d1a17.txt",
+      "2f5fd404ecb9e8c0.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, Default / CC1 ~ CC4/ Text1 ~ Text4 and Default / Service1 ~ Service6 / CC1 ~ CC4 / Text1 ~ Text4 refer to different caption/subtitle options available on the TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Default / CC1 ~ CC4/ Text1 ~ Text4 (Analog channels only):",
+        "hallucinated": false
+      },
+      {
+        "text": "   - These are the caption modes that work with analog TV channels or signals from external devices.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - CC1 to CC4 and Text1 to Text4 are different caption services/tracks that can be selected.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The analog caption function may or may not work with digital channels. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Default / Service1 ~ Service6 / CC1 ~ CC4 / Text1 ~ Text4 (Digital channels only):",
+        "hallucinated": false
+      },
+      {
+        "text": "   - These are the caption modes that work with digital TV channels.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Service1 to Service6 are different caption services/tracks that can be selected.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - CC1 to CC4 and Text1 to Text4 are also available as additional caption options.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The availability of Service1 to Service6 may depend on the broadcast.",
+        "hallucinated": false
+      },
+      {
+        "text": "In summary, these options provide different caption/subtitle tracks that the user can select from, depending on whether they are watching analog or digital TV channels.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_29"
+  },
+  {
+    "question": "Why my screen getting darker and also sometimes in state of black screen?",
+    "relevant_sources": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt"
+    ],
+    "documents": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, the screen can get darker and sometimes enter a black screen state in Ambient Mode due to the following reasons: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Getting dark state:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - When the surroundings get darker, the TV screen in Ambient Mode will automatically become darker to adjust to the ambient light conditions. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Black screen state:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If the surroundings get to a specific level of darkness or there is no external operation (such as remote control or Bixby), the TV in Ambient Mode will enter a black screen state, also known as a \"soft-off\" state.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - In this black screen state, the TV screen turns off, and the TV cannot activate voice guides or process voice commands.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The TV will then return to the Ambient Mode when the surroundings get brighter.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key points are that the screen darkening and black screen state are features of the Ambient Mode, designed to conserve power and adjust the display based on the ambient light conditions.",
+        "hallucinated": false
+      },
+      {
+        "text": "This helps provide a visually pleasing and energy-efficient experience when the TV is in Ambient Mode.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_3"
+  },
+  {
+    "question": "How do I invert the screen colors?",
+    "relevant_sources": [
+      "303848eeb78325da.txt"
+    ],
+    "documents": [
+      "303848eeb78325da.txt",
+      "115e2b790615350d.txt",
+      "5cc86d870571c829.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, to invert the screen colors, you can go to:",
+        "hallucinated": false
+      },
+      {
+        "text": "Settings > General > Accessibility > Color Inversion > Try Now",
+        "hallucinated": false
+      },
+      {
+        "text": "The text states that by enabling Color Inversion, \"You can invert the colors of the text and background displayed on the TV screen to make it easier to read them.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "However, it also notes that with Color Inversion enabled, \"some Accessibility menus are not available\" and that this function \"may not be supported depending on the model or geographical area.\"",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_393"
+  },
+  {
+    "question": "What is connection guide?",
+    "relevant_sources": [
+      "5bec1c521dbb36d0.txt",
+      "5bad7f84d9203ccc.txt"
+    ],
+    "documents": [
+      "5bec1c521dbb36d0.txt",
+      "3a224b57210e5515.txt",
+      "5bad7f84d9203ccc.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, the connection guide is a feature on the TV that allows users to view detailed information about how to connect various external devices to the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key points are: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "The connection guide shows you how to connect devices like set-top boxes, game consoles, and PCs to the TV using pictures. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "If you select the connection method and the external device, the connection details will appear. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "The image on the TV may differ depending on the model and geographical area.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, the connection guide is a tool provided by the TV to help users properly connect their external devices to the television.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_377"
+  },
+  {
+    "question": "Can I configure the IPv6 connection settings?",
+    "relevant_sources": [
+      "cb508948f7fed789.txt"
+    ],
+    "documents": [
+      "cb508948f7fed789.txt",
+      "d61af90e804c3cfe.txt",
+      "a8b190a312486c14.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, it seems that the ability to configure the IPv6 connection settings is dependent on the model and geographical area.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"This function may not be supported depending on the model or geographical area.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "This indicates that the option to configure the IPv6 connection settings may or may not be available, depending on the specific TV model and the region where it is being used.",
+        "hallucinated": false
+      },
+      {
+        "text": "So, the answer is that whether you can configure the IPv6 connection settings or not depends on the model of your TV and the geographical area you are in.",
+        "hallucinated": false
+      },
+      {
+        "text": "It is a feature that may or may not be supported.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_580"
+  },
+  {
+    "question": "Can I turn off the TV using off timer?",
+    "relevant_sources": [
+      "314b23d6910ed425.txt"
+    ],
+    "documents": [
+      "314b23d6910ed425.txt",
+      "1345bc1d9ce358b1.txt",
+      "c5a91bb405ae87c7.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, you can turn off the TV using the Off Timer feature.",
+        "hallucinated": false
+      },
+      {
+        "text": "According to the context provided:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"Off Timer You can set Off Timer to shut off the TV automatically at a specific time.",
+        "hallucinated": false
+      },
+      {
+        "text": "Off Timer is only available if the Clock has been set.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "This indicates that you can set the TV to turn off automatically at a specific time using the Off Timer feature, as long as the clock on the TV has been set.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_537"
+  },
+  {
+    "question": "How to set Daylight Saving Time (DST)?",
+    "relevant_sources": [
+      "3834cb1f0b88d6cb.txt"
+    ],
+    "documents": [
+      "3834cb1f0b88d6cb.txt",
+      "015b002c4f822424.txt",
+      "2a15e581d3c131b4.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to set Daylight Saving Time (DST) on the TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > General > System Manager > Time > Clock 2.",
+        "hallucinated": true
+      },
+      {
+        "text": "Ensure that the Clock Mode is set to Auto.",
+        "hallucinated": false
+      },
+      {
+        "text": "This is required for the DST setting to be available. 3.",
+        "hallucinated": true
+      },
+      {
+        "text": "Scroll down to the DST (Daylight Saving Time) option. 4.",
+        "hallucinated": true
+      },
+      {
+        "text": "Select DST and enable it.",
+        "hallucinated": true
+      },
+      {
+        "text": "This will automatically adjust the clock for Daylight Saving Time.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states that the DST setting is only available when the Clock Mode is set to Auto.",
+        "hallucinated": false
+      },
+      {
+        "text": "This allows the TV to automatically adjust the time for Daylight Saving Time based on the time zone information.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_256"
+  },
+  {
+    "question": "How to sign out of Samsung account?",
+    "relevant_sources": [
+      "7b8fcc7658b75e1d.txt"
+    ],
+    "documents": [
+      "7b8fcc7658b75e1d.txt",
+      "dc4d7673a4b3d717.txt",
+      "2257fcb10b0d2bfd.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, there are two ways to sign out of a Samsung account on the TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Move the focus to your account at Settings > General > System Manager > Samsung Account, and then press the Select button. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > General > System Manager > Samsung Account > My Account, and then select \"Sign Out\".",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states that to sign out of your Samsung account, you can follow either of these steps.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_75"
+  },
+  {
+    "question": "Please provide some instructions on how to schedule program and also can you please explain how to schedule recording??",
+    "relevant_sources": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt"
+    ],
+    "documents": [
+      "f2011071b41cbb14.txt",
+      "5e692515b5e9724a.txt",
+      "5f328c98668e77dc.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the instructions for scheduling a program and scheduling a recording:",
+        "hallucinated": false
+      },
+      {
+        "text": "Scheduling a Program: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "From the Guide screen, select the program you want to schedule for viewing. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the Select button to bring up the pop-up menu. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Schedule Viewing\" from the menu. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Alternatively, while watching TV, press the Select button to bring up the Program Info window. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the left/right directional buttons to select the program you want to schedule. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button and choose \"Schedule Viewing\" to set up the scheduled viewing.",
+        "hallucinated": false
+      },
+      {
+        "text": "Scheduling a Recording: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "From the Guide screen, select the program you want to record. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the Select button to bring up the pop-up menu. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Schedule Recording\" from the menu to set up a scheduled recording for that program. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Alternatively, while watching a program, press the Select button to display the program info window. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use the left/right directional buttons to select the program you want to record. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the Select button and choose \"Schedule Recording\" to set up the scheduled recording.",
+        "hallucinated": false
+      },
+      {
+        "text": "To schedule a recording manually: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the \"Live TV Recordings Schedules\" menu. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Add Recording\". 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Set the values for Antenna Channel, Repeat Date, Start Time, and End Time for the program you want to record. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Save\" to confirm the scheduled recording.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context also mentions that you can check the current time in the \"Settings > General > System Manager > Time Clock\" menu.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_39"
+  },
+  {
+    "question": "How can I view and select channels on my favorite lists only?",
+    "relevant_sources": [
+      "1a25650d613a40ef.txt"
+    ],
+    "documents": [
+      "1a25650d613a40ef.txt",
+      "103a182caca728c9.txt",
+      "cb35fe933128e4c4.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to view and select channels on your favorite lists only: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press the right directional button on your remote control to access the Live TV Channel List. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the \"Favorites\" option. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Choose the desired favorites list among the five available lists on the screen. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "The channels included in the selected favorites list will now be displayed.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can only view and select channels that are part of the chosen favorites list.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key points are:",
+        "hallucinated": false
+      },
+      {
+        "text": "- Access the Live TV Channel List",
+        "hallucinated": false
+      },
+      {
+        "text": "- Select the \"Favorites\" option",
+        "hallucinated": false
+      },
+      {
+        "text": "- Choose the specific favorites list you want to view",
+        "hallucinated": false
+      },
+      {
+        "text": "- The channels in that selected favorites list will be displayed and available for selection.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_155"
+  },
+  {
+    "question": "How do I configure Sharpness?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "4cbc515e6a9f791e.txt",
+      "85d019ce2d2e97eb.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "According to the context provided, you can configure the Sharpness setting by following these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the \"Picture Expert Settings\" section. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Locate the \"Sharpness\" option. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select the \"Try Now\" button next to the \"Sharpness\" option to adjust the sharpness setting to your desired level.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context indicates that the \"Sharpness\" setting is one of the available functions under the \"Picture Expert Settings\" section, where you can configure the screen settings to your taste.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_211"
+  },
+  {
+    "question": "How do I change the menu language option?",
+    "relevant_sources": [
+      "9f11ec70cb360aea.txt"
+    ],
+    "documents": [
+      "07b7a6f4c2da10d3.txt",
+      "7be8f641eae93758.txt",
+      "9f11ec70cb360aea.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, the menu language option can be changed by following these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the Settings menu on your TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Navigate to the General > Accessibility menu. 3.",
+        "hallucinated": true
+      },
+      {
+        "text": "In the Accessibility menu, locate the \"Voice Guide Settings\" option. 4.",
+        "hallucinated": true
+      },
+      {
+        "text": "In the Voice Guide Settings, you can specify the language for the voice guide.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions that \"The Voice Guide is provided in the language that is specified on the Language screen.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "This indicates that the menu language can be changed by adjusting the language settings in the Voice Guide Settings, which will then be reflected in the voice guide.",
+        "hallucinated": true
+      },
+      {
+        "text": "The context also notes that \"some languages are not supported by Voice Guide even though they are listed in the Language screen.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "So while you can select a language in the settings, it may not be available for the voice guide feature if it is not supported by the TV.",
+        "hallucinated": true
+      }
+    ],
+    "ragbench_id": "emanual_401"
+  },
+  {
+    "question": "Where do I find sound mode option and how to use it?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt",
+      "798ecbd4739dac60.txt"
+    ],
+    "documents": [
+      "d94e61f248681263.txt",
+      "45e7e235f005319c.txt",
+      "798ecbd4739dac60.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to find and use the sound mode option: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the Settings menu on your TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Navigate to the Sound section. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Look for the \"Sound Mode\" or \"Sound Mode Settings\" option. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "In the Sound Mode settings, you can select from different sound modes such as Standard, Optimized, or Amplify. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "The different sound modes are optimized for different content types or listening environments.",
+        "hallucinated": false
+      },
+      {
+        "text": "Try out the various modes to see which one suits your preferences best.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions that the availability of the Amplify sound mode may depend on the specific TV model.",
+        "hallucinated": false
+      },
+      {
+        "text": "So the exact options and names of the sound modes may vary slightly depending on your TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key is to look for the Sound Mode or Sound Settings section within the TV's overall Settings menu, and then experiment with the different sound mode options to find the one that provides the best audio experience for your needs.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_550"
+  },
+  {
+    "question": "Can I select Optimized sound mode?",
+    "relevant_sources": [
+      "45e7e235f005319c.txt"
+    ],
+    "documents": [
+      "45e7e235f005319c.txt",
+      "d94e61f248681263.txt",
+      "9b82c57c4c7d9832.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, based on the context provided, you can select the Optimized sound mode.",
+        "hallucinated": false
+      },
+      {
+        "text": "The information states that \"You can select a favorite sound mode suitable for the content type or the listening environment.",
+        "hallucinated": false
+      },
+      {
+        "text": "Standard Optimized Amplify\".",
+        "hallucinated": false
+      },
+      {
+        "text": "This indicates that the Optimized sound mode is one of the available options that can be selected.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_514"
+  },
+  {
+    "question": "Can I fix Screen Brightness issues?",
+    "relevant_sources": [
+      "1345bc1d9ce358b1.txt",
+      "3a9fa2d5329e3bd4.txt"
+    ],
+    "documents": [
+      "1345bc1d9ce358b1.txt",
+      "3a9fa2d5329e3bd4.txt",
+      "17e44e596e98ad5c.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, it seems you can fix screen brightness issues in the following ways: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust the Minimum Backlight setting:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > Eco Solution > Minimum Backlight",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This allows you to manually adjust the minimum screen brightness when Ambient Light Detection is turned on. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Disable Ambient Light Detection:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > Eco Solution > Ambient Light Detection",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Disable this setting if the automatic brightness adjustment is making the screen too bright or too dark. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust the picture settings:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > Picture > Expert Settings",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Adjust the Backlight, Brightness, Contrast, and other picture settings to find the optimal brightness level. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Disable Power Saving Mode:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > Eco Solution > Power Saving Mode",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Disable this setting if it is causing the screen to appear too dim. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Disable Motion Lighting:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > General > Eco Solution > Motion Lighting",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This feature adjusts brightness in response to on-screen movements, which could potentially cause brightness issues.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, you can adjust the minimum backlight, disable the various energy-saving features, and manually tweak the picture settings to fix any screen brightness problems you may be experiencing.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_634"
+  },
+  {
+    "question": "How can I connect Samsung-Smart-Remote to TV?",
+    "relevant_sources": [
+      "456aad4229d04d46.txt",
+      "64b9f38f0b777ee7.txt"
+    ],
+    "documents": [
+      "456aad4229d04d46.txt",
+      "64b9f38f0b777ee7.txt",
+      "4021bc1fdd7843ad.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, there are a few ways to connect the Samsung Smart Remote to the TV: 1. Automatic Pairing:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - When you turn on the TV for the first time, the Samsung Smart Remote should pair to the TV automatically. 2. Manual Pairing:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - If the Samsung Smart Remote does not pair automatically, you can manually pair it by:",
+        "hallucinated": false
+      },
+      {
+        "text": "     - Pointing the remote at the remote control sensor on the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "     - Pressing and holding the \"Play/Pause\" and \"Return\" buttons simultaneously for 3 seconds or more. 3. Compatibility:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - The Samsung Smart Remote may not be supported depending on the TV model or geographical area. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Refer to the specific user manual:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - For more information on connecting the Samsung Smart Remote to a QLED TV or UHD TV, refer to the corresponding Samsung Smart Remote user manual.",
+        "hallucinated": false
+      },
+      {
+        "text": "In summary, the main ways to connect the Samsung Smart Remote to the TV are automatic pairing when first turning on the TV, and manual pairing by pressing the specific buttons on the remote while pointing it at the TV's remote sensor.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_182"
+  },
+  {
+    "question": "How to update the TV automatically ?",
+    "relevant_sources": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt"
+    ],
+    "documents": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to update the TV automatically: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ensure the TV is connected to the Internet. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the TV's Settings > Support > Software Update menu. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Locate the \"Auto Update\" option and make sure it is set to \"Automatically\". 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the \"Auto Update\" is not set to automatically, use the Select button to turn it on.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key points are:",
+        "hallucinated": false
+      },
+      {
+        "text": "- With \"Auto Update\" set to automatically, the TV will update its software automatically while you are watching TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "- The software update will be applied the next time the TV is turned on after the background update is completed.",
+        "hallucinated": false
+      },
+      {
+        "text": "- This automatic update function requires an active Internet connection.",
+        "hallucinated": false
+      },
+      {
+        "text": "- If another network function is running concurrently, the automatic update may take longer.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, to enable automatic TV software updates, make sure \"Auto Update\" is set to automatically in the TV's settings menu.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_348"
+  },
+  {
+    "question": "Where do I find accessibility shortcuts functions?",
+    "relevant_sources": [
+      "2e1a7f0305733a11.txt",
+      "ecf5f0400837c0b6.txt"
+    ],
+    "documents": [
+      "2e1a7f0305733a11.txt",
+      "5db564d731c65d32.txt",
+      "ecf5f0400837c0b6.txt"
+    ],
+    "claims": [
+      {
+        "text": "According to the context provided, you can find the Accessibility Shortcuts functions in the following ways: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the Volume button for 1 second or more on the standard remote control to display the Accessibility Shortcuts menu. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "On the Samsung Smart Remote, there are two thin horizontal rocker buttons next to each other located slightly below the middle of the remote.",
+        "hallucinated": false
+      },
+      {
+        "text": "Press and hold the left volume rocker button to open the Accessibility Shortcuts menu. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the Voice Guide is turned off, pressing and holding the VOL button will also display the Accessibility Shortcuts menu and start the Voice Guide. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "The Accessibility Shortcuts menu allows you to turn on or off functions like Voice Guide, Video Description, High Contrast, Enlarge, Grayscale, Color Inversion, Caption, and Multi-output Audio.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can also access the \"Learn TV Remote\" and \"Learn Menu Screen\" pages from this menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, the Accessibility Shortcuts functions can be accessed by pressing and holding the Volume button on the standard remote or the left volume rocker button on the Samsung Smart Remote.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_605"
+  },
+  {
+    "question": "How do I establish a wired Internet connection?",
+    "relevant_sources": [
+      "a8b190a312486c14.txt"
+    ],
+    "documents": [
+      "a8b190a312486c14.txt",
+      "d61af90e804c3cfe.txt",
+      "bae501a47dbed543.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to establish a wired Internet connection on the TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Connect a LAN (Ethernet) cable to the Ethernet/LAN port on the back of the TV. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "The TV will automatically detect the wired connection and access the Internet. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use a CAT 7 (STP type) LAN cable for the connection. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure the network speed is at least 10 Mbps, as the TV will not be able to connect if the speed is below that. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the TV is not able to connect, check the following:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Ensure the LAN cable is plugged in properly at both the TV and router/modem ends.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Verify that the router/modem is powered on.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Try restarting the router/modem by turning it off and on again.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, the key steps are to connect the Ethernet cable, ensure it's a compatible CAT 7 cable, and check the network speed and router/modem status if the connection is not established automatically.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_574"
+  },
+  {
+    "question": "Can I configure Color?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "303848eeb78325da.txt",
+      "115e2b790615350d.txt",
+      "4cbc515e6a9f791e.txt"
+    ],
+    "claims": [
+      {
+        "text": "Yes, according to the given context, you can configure the Color setting under the \"Expert Settings\" menu.",
+        "hallucinated": false
+      },
+      {
+        "text": "The passage states:",
+        "hallucinated": false
+      },
+      {
+        "text": "\"Configure the screen settings to your taste by using the following functions: [...] Color Try Now\"",
+        "hallucinated": false
+      },
+      {
+        "text": "This indicates that the Color setting is one of the advanced picture settings that can be adjusted in the Expert Settings menu.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_489"
+  },
+  {
+    "question": "Can I connect to the bluetooth audio devices to the TV?",
+    "relevant_sources": [
+      "a3a21bc8bb1b9205.txt",
+      "b4f895b88285a9d5.txt"
+    ],
+    "documents": [
+      "a3a21bc8bb1b9205.txt",
+      "b4f895b88285a9d5.txt",
+      "8d2db135f8bcf468.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, yes, you can connect Bluetooth audio devices to the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions the following: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "\"You can connect Bluetooth audio devices to the TV.",
+        "hallucinated": false
+      },
+      {
+        "text": "They must be paired using the TV's Bluetooth function.\" 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "\"When you turn on a paired Bluetooth audio device, the TV detects it automatically, and then displays a pop-up window.",
+        "hallucinated": false
+      },
+      {
+        "text": "Use this pop-up window to activate/deactivate the Bluetooth audio device.\" 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "\"When you connect Bluetooth devices to the TV, Multi-output Audio is activated.\"",
+        "hallucinated": false
+      },
+      {
+        "text": "The context also mentions some restrictions and potential issues when using Bluetooth devices with the TV, such as compatibility issues, lip-sync errors, and Bluetooth device disconnection depending on the distance.",
+        "hallucinated": false
+      },
+      {
+        "text": "However, the overall information suggests that you can connect Bluetooth audio devices to the TV, as long as you follow the pairing process and are aware of the potential limitations.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_527"
+  },
+  {
+    "question": "How do I troubleshoot video issues ?",
+    "relevant_sources": [
+      "3a9fa2d5329e3bd4.txt",
+      "7b3b66bc78a5a2d5.txt"
+    ],
+    "documents": [
+      "e73498f4e017afaa.txt",
+      "3a9fa2d5329e3bd4.txt",
+      "7b3b66bc78a5a2d5.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, here are the steps to troubleshoot video issues with your TV: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Run the Picture Test:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > Support > Self Diagnosis > Start Picture Test",
+        "hallucinated": false
+      },
+      {
+        "text": "   - This will display a test picture that you can examine for any flaws or faults. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Troubleshoot specific video issues:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Flickering or dimming screen: Disable features like Ambient Light Detection, Power Saving Mode, or Motion Lighting.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Incorrect screen colors: Check the HDMI/component cable connections and adjust picture settings like Brightness, Contrast, Sharpness, and Color.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Ghosting or blurring: Use the Auto Motion Plus Settings function to resolve the issue. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Check external device connections:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Confirm the video input connectors are connected to the correct external device output connectors.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - For component connections, ensure the Pb, Pr, and Y jacks are plugged into the proper connectors. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Adjust picture settings:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Go to Settings > Picture > Picture Mode, Brightness, Sharpness, and Color to fine-tune the picture quality.",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Try resetting the picture settings to the default values. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Disable power-saving modes:",
+        "hallucinated": false
+      },
+      {
+        "text": "   - Check if Power Saving Mode is enabled and disable it. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "If the issue persists, contact Samsung's Call Center for further assistance.",
+        "hallucinated": false
+      },
+      {
+        "text": "The key steps are to run the Picture Test, troubleshoot specific issues, check external device connections, adjust picture settings, and disable power-saving features to diagnose and resolve video problems with your TV.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_411"
+  },
+  {
+    "question": "How to create a Samsung account using a Facebook account?",
+    "relevant_sources": [
+      "2257fcb10b0d2bfd.txt"
+    ],
+    "documents": [
+      "2257fcb10b0d2bfd.txt",
+      "dc4d7673a4b3d717.txt",
+      "7b8fcc7658b75e1d.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the context provided, to create a Samsung account using a Facebook account, you can follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > General > System Manager > Samsung Account > Add Account. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Create with Facebook\" under the \"Create Account\" option. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Follow the on-screen instructions to sign in to your Facebook account and create a new Samsung account using your Facebook account.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context states that one of the ways to create a new Samsung account is by selecting \"Create with Facebook\" under the \"Add Account\" section.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_69"
+  },
+  {
+    "question": "How do I configure Color?",
+    "relevant_sources": [
+      "4cbc515e6a9f791e.txt"
+    ],
+    "documents": [
+      "303848eeb78325da.txt",
+      "4cbc515e6a9f791e.txt",
+      "115e2b790615350d.txt"
+    ],
+    "claims": [
+      {
+        "text": "According to the context provided, to configure the Color setting, you can follow these steps: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to Settings > Picture > Expert Settings. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Locate the \"Color\" option and select \"Try Now\" to access the Color setting. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can then adjust the Color setting to your desired level.",
+        "hallucinated": false
+      },
+      {
+        "text": "The context mentions that the \"Color\" setting is one of the advanced picture settings that you can configure to customize the screen to your taste.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_212"
+  },
+  {
+    "question": " I don't know about Ambient Mode. Can you explain briefly?",
+    "relevant_sources": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt",
+      "79dfc750d246a2a5.txt"
+    ],
+    "documents": [
+      "55b25a4965d23677.txt",
+      "855ce3a054606206.txt",
+      "79dfc750d246a2a5.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, Ambient Mode is a feature on certain TVs that allows the TV to display visual information and designs while consuming less power and automatically adjusting the screen brightness based on the surrounding light conditions.",
+        "hallucinated": false
+      },
+      {
+        "text": "Here are the key points about Ambient Mode: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "In Ambient Mode, the TV screen can display various content like decorative screens, information like weather and news, and photos from your mobile device. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "The brightness of the screen is automatically adjusted by the TV's illuminance sensor to adapt to the surrounding light levels.",
+        "hallucinated": false
+      },
+      {
+        "text": "The screen becomes darker when the surroundings get darker. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "The TV can also enter a \"black screen state\" if the surroundings get very dark or there is no user input, and then return to Ambient Mode when the surroundings get brighter. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "In Ambient Mode, the TV can activate voice guides and process voice commands, but this functionality is lost when the TV goes into the \"black screen state\". 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "Ambient Mode can be accessed when the TV is turned off by pressing a button on the remote control.",
+        "hallucinated": false
+      },
+      {
+        "text": "From there, you can browse and select the content to display in Ambient Mode. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "You can also customize the Ambient Mode settings like brightness, color tone, auto brightness, and background color/pattern.",
+        "hallucinated": false
+      },
+      {
+        "text": "In summary, Ambient Mode allows the TV to display useful and decorative information while conserving power and adapting to the ambient lighting conditions.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_468"
+  },
+  {
+    "question": "How to update TV's software through internet?",
+    "relevant_sources": [
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "documents": [
+      "73201c76382dcbcc.txt",
+      "56e9627d42622eab.txt",
+      "6b17f06c2d3aac73.txt"
+    ],
+    "claims": [
+      {
+        "text": "Based on the provided context, here are the steps to update the TV's software through the internet: 1.",
+        "hallucinated": false
+      },
+      {
+        "text": "Make sure the TV is connected to the internet. 2.",
+        "hallucinated": false
+      },
+      {
+        "text": "Go to the TV's Settings > Support > Software Update. 3.",
+        "hallucinated": false
+      },
+      {
+        "text": "Select \"Auto Update\" and turn it on.",
+        "hallucinated": false
+      },
+      {
+        "text": "This will allow the TV to automatically update its software when a new version is available. 4.",
+        "hallucinated": false
+      },
+      {
+        "text": "Alternatively, you can select \"Update Now\" or \"Try Now\" to manually initiate the software update. 5.",
+        "hallucinated": false
+      },
+      {
+        "text": "The TV will download and install the latest software update in the background while you are watching TV. 6.",
+        "hallucinated": false
+      },
+      {
+        "text": "Once the update is complete, the TV will automatically turn off and on again to apply the changes. 7.",
+        "hallucinated": false
+      },
+      {
+        "text": "Note that video and audio settings may be reset to default after the software update.",
+        "hallucinated": false
+      },
+      {
+        "text": "So in summary, the key steps are to enable automatic updates or manually trigger the update process through the TV's software update menu, as long as the TV is connected to the internet.",
+        "hallucinated": false
+      }
+    ],
+    "ragbench_id": "emanual_346"
+  }
+]

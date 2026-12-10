@@ -1,0 +1,45 @@
+{
+  "config": [
+    "expertqa",
+    "covidqa",
+    "hotpotqa",
+    "msmarco",
+    "techqa",
+    "emanual"
+  ],
+  "max_examples_per_config": 800,
+  "base_model": "cross-encoder/nli-deberta-v3-base",
+  "split": "train",
+  "holdout_fraction": 0.1,
+  "train_pairs": 46010,
+  "pair_labels": {
+    "entailment": 30744,
+    "neutral": 15266
+  },
+  "holdout_claims": 2157,
+  "skipped_examples": 40,
+  "epochs": 2,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "max_len": 256,
+  "top_n": 4,
+  "window_size": 2,
+  "history": [
+    {
+      "epoch": 0,
+      "holdout_auroc": 0.7153
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.3537,
+      "holdout_auroc": 0.7909
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1528,
+      "holdout_auroc": 0.7819
+    }
+  ],
+  "best_holdout_auroc": 0.7909,
+  "saved": "/Users/ab45979/Downloads/main project/hallucination-control-rag-master/models/finetuned/nli-deberta-v3-base-ragbench-6configs"
+}
