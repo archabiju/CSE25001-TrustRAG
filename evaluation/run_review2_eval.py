@@ -24,7 +24,6 @@ from evaluation.metrics import (precision_recall_f1, auroc, recall_at_k, mrr, nd
 
 OUT = ROOT / "evaluation" / "results"
 OUT.mkdir(parents=True, exist_ok=True)
-TEST = json.loads((ROOT / "evaluation" / "test_set.json").read_text())
 parser = argparse.ArgumentParser()
 parser.add_argument(
     "--output-prefix",
@@ -38,9 +37,18 @@ parser.add_argument(
     help="Override the number of evidence windows verified per claim.",
 )
 parser.add_argument("--nli-model", help="Override the configured NLI checkpoint.")
+parser.add_argument("--test-set", type=Path, default=ROOT / "evaluation" / "test_set.json")
+parser.add_argument("--corpus-dir", help="Corpus to index instead of the configured one.")
+parser.add_argument("--index-dir", help="Index directory to use instead of the configured one.")
+parser.add_argument("--title", default="Review 2 — measured results")
 ARGS = parser.parse_args()
+TEST = json.loads(ARGS.test_set.read_text())
 
 p = RAGHallucinationPipeline()
+if ARGS.corpus_dir is not None:
+    p.corpus_dir = ARGS.corpus_dir
+if ARGS.index_dir is not None:
+    p.index_dir = ARGS.index_dir
 if ARGS.top_k is not None:
     p.top_k = ARGS.top_k
 if ARGS.window_top_n is not None:
@@ -61,12 +69,13 @@ for item in TEST:
     chunks = p.faiss_store.search(qv, k=p.top_k)
     ranked_src = [c["source_file"] for c in chunks]
     rel = item["relevant_sources"]
-    retr.append({
-        "recall@5": recall_at_k(rel, ranked_src, 5),
-        "mrr": mrr(rel, ranked_src),
-        "ndcg@5": ndcg_at_k(rel, ranked_src, 5),
-        "hit@5": float(bool(set(rel) & set(ranked_src[:5]))),
-    })
+    if rel:  # a question with no annotated relevant document has no retrieval target
+        retr.append({
+            "recall@5": recall_at_k(rel, ranked_src, 5),
+            "mrr": mrr(rel, ranked_src),
+            "ndcg@5": ndcg_at_k(rel, ranked_src, 5),
+            "hit@5": float(bool(set(rel) & set(ranked_src[:5]))),
+        })
     cv = p.embedder.embed([c["text"] for c in chunks])
     xai = generate_xai_report(query=qtext, chunks=chunks, query_vector=qv, chunk_vectors=cv,
                               sentences=texts, embedder=p.embedder)
@@ -137,7 +146,9 @@ report = {
              "nli_model": p.nli_model, "nli_label_mapping": p.nli_detector.label_to_idx,
              "top_k": p.top_k, "window_size": p.win_size, "window_top_n": p.win_top_n,
              "weights_nli_bert_cos": w, "thresholds": [p.high_thr, p.medium_thr],
-             "eval_seconds": round(elapsed, 1), "timestamp": time.strftime("%Y-%m-%d %H:%M:%S")},
+             "eval_seconds": round(elapsed, 1), "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"),
+             "test_set": str(ARGS.test_set.resolve().relative_to(ROOT)),
+             "retrieval_questions": len(retr)},
     "overall": overall,
     "ablation": ablation,
     "chunk_level_baseline": baseline_chunk,
@@ -152,7 +163,7 @@ report = {
 plot_roc_curve(y.tolist(), (1 - S["support"]).tolist(), str(OUT / f"{ARGS.output_prefix}_roc.png"))
 plot_support_score_distribution(S["support"].tolist(), y.tolist(), str(OUT / f"{ARGS.output_prefix}_score_dist.png"))
 
-md = ["# Review 2 — measured results\n",
+md = [f"# {ARGS.title}\n",
       f"{len(TEST)} questions / {len(rows)} labelled claims ({int(y.sum())} hallucinated) · "
       f"{p.faiss_store.num_chunks}-chunk index · weights {w} · thresholds {p.high_thr}/{p.medium_thr}\n",
       "## Overall (positive class = hallucinated)\n", "| P | R | F1 | AUC-ROC | Acc |", "|---|---|---|---|---|",
