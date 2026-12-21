@@ -37,6 +37,7 @@ parser.add_argument(
     help="Override the number of evidence windows verified per claim.",
 )
 parser.add_argument("--nli-model", help="Override the configured NLI checkpoint.")
+parser.add_argument("--nli-device", help="Force the NLI device (cpu, mps, cuda).")
 parser.add_argument("--weights", type=float, nargs=3, metavar=("NLI", "BERT", "COS"),
                     help="Override the fusion weights.")
 parser.add_argument("--thresholds", type=float, nargs=2, metavar=("HIGH", "MEDIUM"),
@@ -62,6 +63,8 @@ if ARGS.window_top_n is not None:
     p.win_top_n = ARGS.window_top_n
 if ARGS.nli_model is not None:
     p.nli_model = ARGS.nli_model
+if ARGS.nli_device is not None:
+    p.nli_device = ARGS.nli_device
 if ARGS.weights is not None:
     p.w_nli, p.w_bert, p.w_cos = ARGS.weights
 if ARGS.thresholds is not None:
@@ -70,6 +73,12 @@ p.index_documents()
 p._load_models()
 if not p.faiss_store.is_loaded():
     p.faiss_store.load()
+
+if p.nli_detector.model is None:
+    sys.exit(f"NLI model '{p.nli_model}' failed to load; refusing to report heuristic-fallback scores.")
+p.nli_detector.model.predict([("Warm-up premise sentence.", "Warm-up claim.")] * 8,
+                             show_progress_bar=False)
+nli_window_seconds = 0.0
 
 rows, retr = [], []
 t0 = time.time()
@@ -100,7 +109,9 @@ for item in TEST:
     verd_c = p.hall_engine.analyze(texts, nli_c, bs_c, xai["attributions"])
     # sentence-level evidence windows (the shipped configuration)
     ev = EvidenceWindows(chunks, p.embedder, p.win_size)
+    t_nli = time.perf_counter()
     nli = p.nli_detector.score_sentences(texts, chunks, xai["attributions"], evidence=ev, top_n=p.win_top_n)
+    nli_window_seconds += time.perf_counter() - t_nli
     bs = p.bert_detector.score_sentences(texts, chunks, evidence=ev, top_n=p.win_top_n)
     verd = p.hall_engine.analyze(texts, nli, bs, xai["attributions"])
     prov = xai["provenance"]["provenance_score"]
@@ -160,6 +171,8 @@ report = {
     "meta": {"questions": len(TEST), "claims": len(rows), "hallucinated": int(y.sum()),
              "supported": int((1 - y).sum()), "corpus_chunks": p.faiss_store.num_chunks,
              "nli_model": p.nli_model, "nli_label_mapping": p.nli_detector.label_to_idx,
+             "nli_device": str(p.nli_detector.model.device),
+             "nli_window_ms_per_claim": round(1000 * nli_window_seconds / len(rows), 1),
              "top_k": p.top_k, "window_size": p.win_size, "window_top_n": p.win_top_n,
              "weights_nli_bert_cos": w, "thresholds": [p.high_thr, p.medium_thr],
              "eval_seconds": round(elapsed, 1), "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"),

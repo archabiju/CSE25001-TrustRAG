@@ -45,18 +45,23 @@ class NLIDetector:
     def __init__(
         self,
         model_name: str = "cross-encoder/nli-deberta-v3-small",
+        device: Optional[str] = None,
     ):
         print(f"[INFO] Loading NLI model: {model_name}")
         try:
             import torch
             from sentence_transformers import CrossEncoder
-            if torch.backends.mps.is_available():
-                device = "mps"
-            elif torch.cuda.is_available():
-                device = "cuda"
-            else:
-                device = "cpu"
+            if not device:
+                if torch.backends.mps.is_available():
+                    device = "mps"
+                elif torch.cuda.is_available():
+                    device = "cuda"
+                else:
+                    device = "cpu"
             self.model = CrossEncoder(model_name, device=device)
+            if device == "cpu":
+                # float16 checkpoints run about 5x slower on CPU than float32.
+                self.model.model.float()
             print(f"[INFO] NLI device: {device}")
             self.model_name = model_name
             self.label_to_idx = self._resolve_label_mapping(

@@ -42,6 +42,10 @@ generation:
 # ── NLI Entailment Detector ──────────────────────────────────────────────────
 nli:
   model: "cross-encoder/nli-deberta-v3-small"
+  # Larger alternatives (download into models/nli/ and give the folder path):
+  #   models/nli/cross-encoder_nli-deberta-v3-large
+  #   models/nli/MoritzLaurer_DeBERTa-v3-large-mnli-fever-anli-ling-wanli
+  device: null   # null = auto (mps > cuda > cpu); "cpu" forces CPU
   # The detector reads id2label from the checkpoint. For this model:
   # CONTRADICTION=0, ENTAILMENT=1, NEUTRAL=2.
   entailment_label_idx: 1

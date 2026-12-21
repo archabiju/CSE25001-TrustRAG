@@ -128,6 +128,7 @@ class RAGHallucinationPipeline:
         self.llm_temp    = gen.get("temperature", 0.1)
         self.llm_tokens  = gen.get("max_tokens", 400)
         self.nli_model   = nli.get("model", "cross-encoder/nli-deberta-v3-small")
+        self.nli_device  = nli.get("device")
         self.bs_lang     = bs.get("lang", "en")
         self.bs_model    = bs.get("model_type", "distilbert-base-uncased")
         self.use_windows = det.get("use_evidence_windows", True)
@@ -158,7 +159,7 @@ class RAGHallucinationPipeline:
             self.llm_url, self.llm_model, self.llm_temp, self.llm_tokens,
             backend=self.llm_backend,
         )
-        self.nli_detector   = NLIDetector(self.nli_model)
+        self.nli_detector   = NLIDetector(self.nli_model, self.nli_device)
         self.bert_detector  = BERTScoreDetector(self.bs_lang, self.bs_model)
         self.hall_engine    = HallucinationEngine(
             self.w_nli, self.w_bert, self.w_cos,

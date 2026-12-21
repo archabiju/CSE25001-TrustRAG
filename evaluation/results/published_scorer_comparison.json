@@ -1,0 +1,94 @@
+{
+  "configs": {
+    "expertqa": {
+      "responses": 195,
+      "with_hallucination": 104,
+      "of_total": 199,
+      "auroc": {
+        "TrustRAG deployed (retrieved context)": 0.7465,
+        "TrustRAG adapted (fine-tuned, own documents)": 0.7881,
+        "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.7295,
+        "ragas_faithfulness": 0.5655,
+        "trulens_groundedness": 0.6882,
+        "gpt3_adherence": 0.5529
+      }
+    },
+    "techqa": {
+      "responses": 299,
+      "with_hallucination": 126,
+      "of_total": 311,
+      "auroc": {
+        "TrustRAG deployed (retrieved context)": 0.5874,
+        "TrustRAG adapted (fine-tuned, own documents)": 0.6891,
+        "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.7026,
+        "ragas_faithfulness": 0.5194,
+        "trulens_groundedness": 0.5766,
+        "gpt3_adherence": 0.5133
+      }
+    },
+    "covidqa": {
+      "responses": 242,
+      "with_hallucination": 39,
+      "of_total": 246,
+      "auroc": {
+        "TrustRAG deployed (retrieved context)": 0.609,
+        "TrustRAG adapted (fine-tuned, own documents)": 0.6536,
+        "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.7289,
+        "ragas_faithfulness": 0.6272,
+        "trulens_groundedness": 0.6592,
+        "gpt3_adherence": 0.5873
+      }
+    },
+    "hotpotqa": {
+      "responses": 389,
+      "with_hallucination": 31,
+      "of_total": 389,
+      "auroc": {
+        "TrustRAG deployed (retrieved context)": 0.5342,
+        "TrustRAG adapted (fine-tuned, own documents)": 0.643,
+        "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.6217,
+        "ragas_faithfulness": 0.616,
+        "trulens_groundedness": 0.6596,
+        "gpt3_adherence": 0.5836
+      }
+    },
+    "msmarco": {
+      "responses": 418,
+      "with_hallucination": 54,
+      "of_total": 422,
+      "auroc": {
+        "TrustRAG deployed (retrieved context)": 0.6579,
+        "TrustRAG adapted (fine-tuned, own documents)": 0.5922,
+        "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.6928,
+        "ragas_faithfulness": 0.6413,
+        "trulens_groundedness": 0.6245,
+        "gpt3_adherence": 0.6514
+      }
+    },
+    "emanual": {
+      "responses": 132,
+      "with_hallucination": 14,
+      "of_total": 132,
+      "auroc": {
+        "TrustRAG deployed (retrieved context)": 0.7651,
+        "TrustRAG adapted (fine-tuned, own documents)": 0.7582,
+        "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.6653,
+        "ragas_faithfulness": 0.5681,
+        "trulens_groundedness": 0.609,
+        "gpt3_adherence": 0.5357
+      }
+    }
+  },
+  "pooled": {
+    "responses": 1675,
+    "with_hallucination": 368,
+    "auroc": {
+      "TrustRAG deployed (retrieved context)": 0.7299,
+      "TrustRAG adapted (fine-tuned, own documents)": 0.7738,
+      "MiniCheck-DeBERTa-v3-Large (zero-shot)": 0.7913,
+      "ragas_faithfulness": 0.5757,
+      "trulens_groundedness": 0.7004,
+      "gpt3_adherence": 0.6189
+    }
+  }
+}
