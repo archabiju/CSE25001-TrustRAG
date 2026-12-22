@@ -18,6 +18,7 @@ retrieval:
   embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
   top_k: 8               # Top-K chunks retrieved per query (raised from 5 so there is
                          # more real material to draw a longer grounded answer from)
+  hybrid_alpha: 1.0     # 1.0 = dense FAISS only; < 1 fuses alpha*cosine + (1-alpha)*BM25/max(BM25)
   embedding_dim: 384    # Output dim of all-MiniLM-L6-v2
   min_similarity: 0.20  # Below this top-1 cosine the question is out of scope and is blocked
                         # before generation. On the 37 test questions the lowest top-1 is 0.229.

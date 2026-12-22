@@ -1,0 +1,120 @@
+{
+  "variant": "mnlil",
+  "configs": {
+    "expertqa": {
+      "threshold_from_validation": 0.56,
+      "validation_f1": 0.6134,
+      "test": {
+        "precision": 0.5271,
+        "recall": 0.7453,
+        "f1": 0.6175,
+        "accuracy": 0.6723,
+        "tp": 360,
+        "fp": 323,
+        "fn": 123,
+        "tn": 555,
+        "support": 1361,
+        "auroc": 0.7614
+      },
+      "test_majority_class_accuracy": 0.6451
+    },
+    "covidqa": {
+      "threshold_from_validation": 0.48,
+      "validation_f1": 0.3566,
+      "test": {
+        "precision": 0.1935,
+        "recall": 0.4186,
+        "f1": 0.2647,
+        "accuracy": 0.7436,
+        "tp": 18,
+        "fp": 75,
+        "fn": 25,
+        "tn": 272,
+        "support": 390,
+        "auroc": 0.7078
+      },
+      "test_majority_class_accuracy": 0.8897
+    },
+    "hotpotqa": {
+      "threshold_from_validation": 0.46,
+      "validation_f1": 0.1569,
+      "test": {
+        "precision": 0.122,
+        "recall": 0.6061,
+        "f1": 0.203,
+        "accuracy": 0.644,
+        "tp": 20,
+        "fp": 144,
+        "fn": 13,
+        "tn": 264,
+        "support": 441,
+        "auroc": 0.6911
+      },
+      "test_majority_class_accuracy": 0.9252
+    },
+    "msmarco": {
+      "threshold_from_validation": 0.51,
+      "validation_f1": 0.2145,
+      "test": {
+        "precision": 0.1281,
+        "recall": 0.5,
+        "f1": 0.204,
+        "accuracy": 0.7362,
+        "tp": 36,
+        "fp": 245,
+        "fn": 36,
+        "tn": 748,
+        "support": 1065,
+        "auroc": 0.6681
+      },
+      "test_majority_class_accuracy": 0.9324
+    },
+    "techqa": {
+      "threshold_from_validation": 0.62,
+      "validation_f1": 0.5382,
+      "test": {
+        "precision": 0.4449,
+        "recall": 0.837,
+        "f1": 0.581,
+        "accuracy": 0.6087,
+        "tp": 755,
+        "fp": 942,
+        "fn": 147,
+        "tn": 939,
+        "support": 2783,
+        "auroc": 0.7212
+      },
+      "test_majority_class_accuracy": 0.6759
+    },
+    "emanual": {
+      "threshold_from_validation": 0.52,
+      "validation_f1": 0.2455,
+      "test": {
+        "precision": 0.127,
+        "recall": 0.6316,
+        "f1": 0.2115,
+        "accuracy": 0.7911,
+        "tp": 24,
+        "fp": 165,
+        "fn": 14,
+        "tn": 654,
+        "support": 857,
+        "auroc": 0.7457
+      },
+      "test_majority_class_accuracy": 0.9557
+    }
+  },
+  "pooled_test": {
+    "precision": 0.3904,
+    "recall": 0.7721,
+    "f1": 0.5186,
+    "accuracy": 0.6735,
+    "tp": 1213,
+    "fp": 1894,
+    "fn": 358,
+    "tn": 3432,
+    "support": 6897,
+    "auroc": 0.7704,
+    "majority_class_accuracy": 0.7722
+  }
+}

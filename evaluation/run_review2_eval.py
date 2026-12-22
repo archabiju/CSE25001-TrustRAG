@@ -38,6 +38,8 @@ parser.add_argument(
 )
 parser.add_argument("--nli-model", help="Override the configured NLI checkpoint.")
 parser.add_argument("--nli-device", help="Force the NLI device (cpu, mps, cuda).")
+parser.add_argument("--hybrid-alpha", type=float,
+                    help="Dense weight for hybrid FAISS+BM25 retrieval; 1.0 is dense only.")
 parser.add_argument("--weights", type=float, nargs=3, metavar=("NLI", "BERT", "COS"),
                     help="Override the fusion weights.")
 parser.add_argument("--thresholds", type=float, nargs=2, metavar=("HIGH", "MEDIUM"),
@@ -65,6 +67,8 @@ if ARGS.nli_model is not None:
     p.nli_model = ARGS.nli_model
 if ARGS.nli_device is not None:
     p.nli_device = ARGS.nli_device
+if ARGS.hybrid_alpha is not None:
+    p.hybrid_alpha = ARGS.hybrid_alpha
 if ARGS.weights is not None:
     p.w_nli, p.w_bert, p.w_cos = ARGS.weights
 if ARGS.thresholds is not None:
@@ -86,7 +90,7 @@ for item in TEST:
     qtext, claims = item["question"], item["claims"]
     texts = [c["text"] for c in claims]
     qv = p.embedder.embed_query(qtext)
-    chunks = p.faiss_store.search(qv, k=p.top_k)
+    chunks = p.faiss_store.search(qv, k=p.top_k, query_text=qtext, alpha=p.hybrid_alpha)
     ranked_src = [c["source_file"] for c in chunks]
     rel = item["relevant_sources"]
     if rel:  # a question with no annotated relevant document has no retrieval target
@@ -173,7 +177,7 @@ report = {
              "nli_model": p.nli_model, "nli_label_mapping": p.nli_detector.label_to_idx,
              "nli_device": str(p.nli_detector.model.device),
              "nli_window_ms_per_claim": round(1000 * nli_window_seconds / len(rows), 1),
-             "top_k": p.top_k, "window_size": p.win_size, "window_top_n": p.win_top_n,
+             "top_k": p.top_k, "hybrid_alpha": p.hybrid_alpha, "window_size": p.win_size, "window_top_n": p.win_top_n,
              "weights_nli_bert_cos": w, "thresholds": [p.high_thr, p.medium_thr],
              "eval_seconds": round(elapsed, 1), "timestamp": time.strftime("%Y-%m-%d %H:%M:%S"),
              "test_set": str(ARGS.test_set.resolve().relative_to(ROOT)),

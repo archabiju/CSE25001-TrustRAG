@@ -1,0 +1,212 @@
+{
+  "variant": "mnlil",
+  "configs": [
+    "expertqa",
+    "covidqa",
+    "hotpotqa",
+    "msmarco",
+    "techqa",
+    "emanual"
+  ],
+  "test_claims": 6897,
+  "test_hallucinated": 1571,
+  "never_flag_accuracy": 0.7722,
+  "rows": {
+    "NLI only": {
+      "best_f1": {
+        "precision": 0.3722,
+        "recall": 0.7906,
+        "f1": 0.5061,
+        "accuracy": 0.6485,
+        "tp": 1242,
+        "fp": 2095,
+        "fn": 329,
+        "tn": 3231,
+        "support": 6897,
+        "auroc": 0.7362,
+        "threshold": 0.48
+      },
+      "best_accuracy": {
+        "precision": 0.4093,
+        "recall": 0.2915,
+        "f1": 0.3405,
+        "accuracy": 0.7428,
+        "tp": 458,
+        "fp": 661,
+        "fn": 1113,
+        "tn": 4665,
+        "support": 6897,
+        "auroc": 0.7362,
+        "threshold": 0.01
+      }
+    },
+    "BERTScore only": {
+      "best_f1": {
+        "precision": 0.3621,
+        "recall": 0.7899,
+        "f1": 0.4966,
+        "accuracy": 0.6352,
+        "tp": 1241,
+        "fp": 2186,
+        "fn": 330,
+        "tn": 3140,
+        "support": 6897,
+        "auroc": 0.7156,
+        "threshold": 0.81
+      },
+      "best_accuracy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.7722,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1571,
+        "tn": 5326,
+        "support": 6897,
+        "auroc": 0.7156,
+        "threshold": 0.01
+      }
+    },
+    "Cosine only": {
+      "best_f1": {
+        "precision": 0.3234,
+        "recall": 0.7473,
+        "f1": 0.4515,
+        "accuracy": 0.5863,
+        "tp": 1174,
+        "fp": 2456,
+        "fn": 397,
+        "tn": 2870,
+        "support": 6897,
+        "auroc": 0.678,
+        "threshold": 0.61
+      },
+      "best_accuracy": {
+        "precision": 0.8125,
+        "recall": 0.0083,
+        "f1": 0.0164,
+        "accuracy": 0.7737,
+        "tp": 13,
+        "fp": 3,
+        "fn": 1558,
+        "tn": 5323,
+        "support": 6897,
+        "auroc": 0.678,
+        "threshold": 0.01
+      }
+    },
+    "NLI + BERTScore (fixed weights)": {
+      "best_f1": {
+        "precision": 0.3758,
+        "recall": 0.7874,
+        "f1": 0.5087,
+        "accuracy": 0.6536,
+        "tp": 1237,
+        "fp": 2055,
+        "fn": 334,
+        "tn": 3271,
+        "support": 6897,
+        "auroc": 0.7598,
+        "threshold": 0.6
+      },
+      "best_accuracy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.7722,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1571,
+        "tn": 5326,
+        "support": 6897,
+        "auroc": 0.7598,
+        "threshold": 0.01
+      }
+    },
+    "TrustRAG, all three (fixed weights)": {
+      "best_f1": {
+        "precision": 0.465,
+        "recall": 0.5716,
+        "f1": 0.5128,
+        "accuracy": 0.7526,
+        "tp": 898,
+        "fp": 1033,
+        "fn": 673,
+        "tn": 4293,
+        "support": 6897,
+        "auroc": 0.7704,
+        "threshold": 0.43
+      },
+      "best_accuracy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.7722,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1571,
+        "tn": 5326,
+        "support": 6897,
+        "auroc": 0.7704,
+        "threshold": 0.23
+      }
+    },
+    "TrustRAG, all three (learned fusion)": {
+      "best_f1": {
+        "precision": 0.5347,
+        "recall": 0.6919,
+        "f1": 0.6032,
+        "accuracy": 0.7927,
+        "tp": 1087,
+        "fp": 946,
+        "fn": 484,
+        "tn": 4380,
+        "support": 6897,
+        "auroc": 0.8288,
+        "threshold": 0.3
+      },
+      "best_accuracy": {
+        "precision": 0.6364,
+        "recall": 0.4558,
+        "f1": 0.5312,
+        "accuracy": 0.8167,
+        "tp": 716,
+        "fp": 409,
+        "fn": 855,
+        "tn": 4917,
+        "support": 6897,
+        "auroc": 0.8288,
+        "threshold": 0.5
+      }
+    },
+    "TrustRAG + MiniCheck (learned fusion)": {
+      "best_f1": {
+        "precision": 0.5483,
+        "recall": 0.697,
+        "f1": 0.6138,
+        "accuracy": 0.8002,
+        "tp": 1095,
+        "fp": 902,
+        "fn": 476,
+        "tn": 4424,
+        "support": 6897,
+        "auroc": 0.8375,
+        "threshold": 0.3
+      },
+      "best_accuracy": {
+        "precision": 0.6468,
+        "recall": 0.4825,
+        "f1": 0.5527,
+        "accuracy": 0.8221,
+        "tp": 758,
+        "fp": 414,
+        "fn": 813,
+        "tn": 4912,
+        "support": 6897,
+        "auroc": 0.8375,
+        "threshold": 0.49
+      }
+    }
+  }
+}

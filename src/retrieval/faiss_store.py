@@ -86,13 +86,20 @@ class FAISSStore:
         self,
         query_vector: np.ndarray,
         k: int = 5,
+        query_text: Optional[str] = None,
+        alpha: float = 1.0,
     ) -> List[Dict[str, Any]]:
         """
         Retrieve the top-K most similar chunks to a query vector.
 
+        With alpha < 1 and a query_text, chunks are ranked by the hybrid score
+        alpha * cosine + (1 - alpha) * BM25 / max(BM25); similarity_score stays the cosine.
+
         Args:
             query_vector: np.ndarray of shape (1, embedding_dim) or (embedding_dim,).
             k: Number of results to return.
+            query_text: Query string for the BM25 half of hybrid retrieval.
+            alpha: Dense weight; 1.0 is dense-only retrieval.
 
         Returns:
             List of result dicts, each containing:
@@ -109,6 +116,9 @@ class FAISSStore:
         query_vector = query_vector.astype(np.float32)
         k = min(k, self.index.ntotal)
 
+        if alpha < 1.0 and query_text:
+            return self._hybrid_search(query_vector, k, query_text, alpha)
+
         distances, indices = self.index.search(query_vector, k)
 
         results = []
@@ -120,6 +130,29 @@ class FAISSStore:
             result["rank"] = rank + 1
             results.append(result)
 
+        return results
+
+    def _hybrid_search(self, query_vector, k, query_text, alpha):
+        from src.retrieval.bm25 import BM25Index
+
+        if getattr(self, "_bm25_chunks", None) is not self.chunks:
+            self._bm25 = BM25Index([c["text"] for c in self.chunks])
+            self._bm25_chunks = self.chunks
+        n = self.index.ntotal
+        scores, ids = self.index.search(query_vector, n)
+        dense = np.full(n, -1e9)
+        dense[ids[0][ids[0] >= 0]] = scores[0][ids[0] >= 0]
+        sparse = self._bm25.score(query_text)
+        if sparse.max() > 0:
+            sparse = sparse / sparse.max()
+        fused = alpha * dense + (1.0 - alpha) * sparse
+        results = []
+        for rank, idx in enumerate(np.argsort(-fused, kind="stable")[:k]):
+            result = dict(self.chunks[idx])
+            result["similarity_score"] = float(max(0.0, min(1.0, dense[idx])))
+            result["hybrid_score"] = float(fused[idx])
+            result["rank"] = rank + 1
+            results.append(result)
         return results
 
     # ──────────────────────────────────────────────────────────────────────────

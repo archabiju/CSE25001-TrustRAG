@@ -119,6 +119,7 @@ class RAGHallucinationPipeline:
         self.chunk_size  = ingest.get("chunk_size", 512)
         self.chunk_overlap = ingest.get("chunk_overlap", 50)
         self.top_k       = ret.get("top_k", 5)
+        self.hybrid_alpha = ret.get("hybrid_alpha", 1.0)
         self.emb_dim     = ret.get("embedding_dim", 384)
         self.emb_model   = ret.get("embedding_model", "sentence-transformers/all-MiniLM-L6-v2")
         self.min_sim     = ret.get("min_similarity", 0.0)
@@ -285,7 +286,8 @@ class RAGHallucinationPipeline:
             step("Retrieving relevant passages")
 
             query_vec = self.embedder.embed_query(user_query)
-            retrieved = self.faiss_store.search(query_vec, k=top_k)
+            retrieved = self.faiss_store.search(query_vec, k=top_k, query_text=user_query,
+                                                alpha=self.hybrid_alpha)
             result.retrieved_chunks = retrieved
 
             print(f"[PIPELINE] Retrieved {len(retrieved)} chunks.")
